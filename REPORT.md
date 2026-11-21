@@ -1000,6 +1000,7 @@
 - **麦MUGI** — суши-омакасе, лучше в обед · отель Yangtze Radisson — [alena_muteva](https://www.instagram.com/p/DZA2agNOmxj/)
 - **SOYFISH** ⚠️ `название по логотипу в видео` — суши-бар: сеты, роллы, мисо-суп, боулы с лососем · по желанию · 439-6 Yuyuan Rd (Цзинъань) · NX258, 258 West Nanjing Rd (Народная площадь) · 189 Changshou Rd (Путо) · пн–пт 11:00–14:30 и 17:00–22:00, сб–вс 11:00–22:00 — [mikachova_anya](https://www.instagram.com/p/Ddi65gPOUKj/)
 - **Lawson** — онигири на быстрый перекус — [leva_cheng](https://www.instagram.com/p/De62Q_ms5B7/)
+- **Безлимит-буфет в ТЦ Mosaic** — **безлимит**: шведский стол ~139 ¥ на человека, суши, гриль, десерты ⚠️ `название не указано, искать по адресу в Amap` · 353 East Nanjing Rd, ТЦ Mosaic, 5 этаж, L5-501B/501C, Нанкинская улица — [lorastories_](https://www.instagram.com/p/DfzPSHRAfFJ/)
 
 **С детскими зонами**
 
