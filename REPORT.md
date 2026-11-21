@@ -1037,7 +1037,8 @@
 **Азиатские сети и недорогая еда**
 
 - **Sushiro**, **Sushi Express** — суши на ленте
-- **肉肉大米** — японские котлеты с рисом · ТЦ Metro City, Сюйцзяхуэй — [Rachel Gouk](https://rachelgouk.com/?p=19407)
+- **肉肉大米** (Rou Rou Da Mi) — **обязательно** · **котлеты, как наши котлетки**, с рисом — если надоела китайская еда
+	- ТЦ Metro City, B1-28, 1111 Zhaojiabang Rd, Сюйцзяхуэй, `上海市徐汇区肇嘉浜路1111号美罗城B1层` · ТЦ Jing'an Joy City, 166 Xizang North Rd, Цзинъань, `上海市静安区西藏北路166号静安大悦城` · ТЦ TODTOWN, Миньхан — [haihai_shanghai](https://www.instagram.com/p/Dd_dDNtSukY/), [Rachel Gouk](https://rachelgouk.com/?p=19407)
 - **米村拌饭** (Micun Banfan) — китайско-корейская сеть, рис с мясом и суп от 15 ¥, средний чек ~35 ¥, есть по всему городу — [babich_china](https://www.instagram.com/p/Dd3uH-nPmMn/), [medvedveter](https://www.instagram.com/p/DdyysSnOugk/)
 - **金犟** — корейская уличная еда · Yuyuan Rd 280 — [alena_muteva](https://www.instagram.com/p/DZ0JLoqsQII/)
 - **Simian Tai** — тайская кухня · Jing'an Kerry Centre, 3 этаж — [alena_muteva](https://www.instagram.com/p/DafOdjipUc6/)
