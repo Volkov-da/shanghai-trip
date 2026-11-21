@@ -1093,6 +1093,10 @@
 - **Pane** — второй магазин, флагман на Yongyuan Rd ⚠️ `номер дома искать в Amap` — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - **Arc'teryx Museum** — West Nanjing Rd, открыт в январе 2025 ⚠️ `номер дома искать в Amap` — [GDR](https://gdruk.com/inspire/gdrs-top-10-shanghai-retail-openings/)
 
+**Север: Путо**
+
+- **BENLAI** (本来) `аналог Uniqlo` — базовая одежда из технологичных тканей: дышащих, быстросохнущих, непромокаемых, немнущихся. Есть детская линия · ТЦ 1000 Trees (天安千树), уровень L, 600 Moganshan Rd — [elenaotuk_](https://www.instagram.com/p/DdEaRJZtobO/), [Winshang](https://m.winshang.com/news734056.html). ⚠️ `магазин в Шанхае не один, ближайший к жилью искать в Amap`
+
 **Адреса для брендов из основного списка**
 
 - **Harmay** — 55 Wukang Rd, у Anfu Rd `переехал с Anfu Rd в июле 2026, старые гиды ведут не туда` — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
