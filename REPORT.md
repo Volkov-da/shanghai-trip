@@ -1033,7 +1033,7 @@
 - **Gaga** — боулы, салаты, фри · ТЦ Raffles City, L1 — [korotych.ksenia](https://www.instagram.com/p/Dfv427sxjES/)
 - **Alimentari** — шанхайская сеть итальянских кафе-гастрономов: паста, пицца, бранчи, «вкусно всё» · главный и самый большой — Alimentari Grande, 20 Donghu Rd, French Concession, `东湖路20号`, 8:30–00:00. Ещё: Mulino `пекарня` — 241 Maoming North Rd, Цзинъань; Grill — 358 Kangding Rd, Цзинъань — [iamalena.ch](https://www.instagram.com/p/DdWSgHNuiqg/), [City News Service](https://www.citynewsservice.cn/service/png5p8kv), [SmartShanghai](https://www.smartshanghai.com/listings/all/?chain=alimentari)
 - **KOSMOS** (东欧斯拉夫酒馆) — русская и славянская кухня, `если захочется домашнего`: селёдка с чёрным хлебом, оливье, драники со сметаной · 819 North Shaanxi Rd, Цзинъань, `陕西北路819号` · 12:00–00:00 — [baglaeva_adisa](https://www.instagram.com/p/DfeR7zwRWPF/), [kosmos_in_shanghai](https://www.instagram.com/kosmos_in_shanghai/)
-- **DOPASTTA** — паста · Xintiandi Plaza B1 — [arischenka.m](https://www.instagram.com/p/Dd69iUnPM2n/)
+- **DOPASTTA** (帕萨朵手工意面) — паста ручной работы, сеть. Можно попросить бесплатную добавку, чек ~70–100 ¥ · Синьтяньди: Xintiandi Plaza B1, 32, `淮海中路333号新天地广场B1层32室` · Сюйцзяхуэй: `天钥桥路333号腾飞大厦1层` · Цзинъань: `胶州路669-1号` — [arischenka.m](https://www.instagram.com/p/Dd69iUnPM2n/), [alexrostov.pro](https://www.instagram.com/p/DfM4FeKOm_u/)
 - **Bella Napoli** — итальянская кухня · Changle Rd 946
 - **Bottega** — неаполитанская пицца · Shaanxi North Rd 457
 - **Mercato** — итальянский, Мишлен, вид на Шанхай · Three on the Bund, 3 этаж
