@@ -754,8 +754,9 @@
 
 **Достопримечательности**
 
-- **Shanghai Greenhouse** — ~98 ¥ · с малышом: ✅, тепло · будни
+- **Shanghai Greenhouse Garden** — 98 ¥ в будни, 128 ¥ в выходные · с малышом: ✅, тепло · будни
 	- Expo Culture Park, стеклянные «облака» с пустыней, тропическим лесом и водопадами. Билеты онлайн, в будни почти пусто. Рядом China Art Museum и Mercedes-Benz Arena с вечерней подсветкой — [mishel_cheshko](https://www.instagram.com/p/DdBzoL8yb5R/)
+	- 199 Jiming Rd, Пудун · 9:00–21:00, пн выходной — [filatova_ale](https://www.instagram.com/p/Df-JsjjSE18/)
 
 **Для детей**
 
