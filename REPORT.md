@@ -726,7 +726,9 @@
 	- [Nomado](https://www.nomadotravel.app/en/attractions/shanghai-natural-history-museum)
 - **Храм Цзинъань** — 50 ¥, до 17:00 · с малышом: ✅ · снаружи бесплатно
 - **Starbucks Reserve Roastery** — с малышом: ✅ · будни
-- **Louis Vuitton «The Louis»** — бесплатная выставка в здании-корабле напротив Starbucks Reserve. ⚠️ Нужна регистрация, по словам блогера — через WeChat `проверить, можно ли через сайт`
+- **Louis Vuitton «The Louis»** — бесплатная выставка Visionary Journeys в здании-корабле напротив Starbucks Reserve · ежедневно 10:00–22:00, до середины 2027 · в Amap: `LV路易威登(兴业太古汇专卖店)`
+	- **Регистрация** через WeChat: мини-программа `我的专属LV路易威登` → Visionary Journeys `非凡之旅` → `展览` (выставка) → дата, личные данные → QR-код на вход. В праздники регистрироваться заранее обязательно — [adelya_711](https://www.instagram.com/p/DeFSt0ARUdp/)
+	- ⚠️ У нас WeChat нет `проверить, пускают ли без регистрации в будни, или зарегистрироваться через знакомых с WeChat`
 
 **Для детей**
 
