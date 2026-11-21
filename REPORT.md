@@ -965,6 +965,7 @@
 - **喜家德** — сеть пельменных, пельмени с креветкой · Wujiang Rd 269 — [leva_cheng](https://www.instagram.com/p/DR6obWnDLJk/)
 - **Shang Tang** (云南小馆) — юньнаньская кухня · Jiujiang Rd 686
 - **Haidilao** (海底捞) — хот-пот, славится сервисом, есть детские стулья — [alena_muteva](https://www.instagram.com/p/DarxIExpZlc/)
+- **山缓缓** (Shan Huanhuan) — сеть хот-потов в «горном» стиле: дикие травы, грибы, говядина, от ~150 ¥ на человека · по желанию · несколько ресторанов в Шанхае, ближайший искать в Amap — [il520li](https://www.instagram.com/p/DfRcHp2xutv/), [Jiemian](https://www.jiemian.com/article/11286800.html)
 - **Canton 8** (喜粤8号) ⚠️ — дим-самы, 2 звезды Мишлен, без брони не попасть `название по описанию, проверить` — [YouTube](https://www.youtube.com/watch?v=IyoRgO_kPR0)
 - **Taste of China** — иммерсивный ресторан с театральной подачей ⚠️ `адрес уточнить`
 - **1192** — фуд-корт в стиле Шанхая 1930-х ⚠️ `вероятно, 1192 Century Ave`
