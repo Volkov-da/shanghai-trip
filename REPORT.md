@@ -981,8 +981,8 @@
 
 **Европейская кухня**
 
-- **Wagas** и пекарня **Baker & Spice** — понятная западная еда, ~100–130 ¥. Ребёнку понравилась паста с курицей · Jiujiang Rd 288 — [nataly_shanghai](https://www.instagram.com/p/DeWcfESzYGT/)
-- **Gaga** — боулы, салаты, фри · ТЦ Raffles City, L1
+- **Wagas** и пекарня **Baker & Spice** — понятная западная еда, ~100–130 ¥. Ребёнку понравилась паста с курицей · Jiujiang Rd 288 — [nataly_shanghai](https://www.instagram.com/p/DeWcfESzYGT/), [korotych.ksenia](https://www.instagram.com/p/Dfv427sxjES/)
+- **Gaga** — боулы, салаты, фри · ТЦ Raffles City, L1 — [korotych.ksenia](https://www.instagram.com/p/Dfv427sxjES/)
 - **KOSMOS** (东欧斯拉夫酒馆) — русская и славянская кухня, `если захочется домашнего`: селёдка с чёрным хлебом, оливье, драники со сметаной · 819 North Shaanxi Rd, Цзинъань, `陕西北路819号` · 12:00–00:00 — [baglaeva_adisa](https://www.instagram.com/p/DfeR7zwRWPF/), [kosmos_in_shanghai](https://www.instagram.com/kosmos_in_shanghai/)
 - **DOPASTTA** — паста · Xintiandi Plaza B1 — [arischenka.m](https://www.instagram.com/p/Dd69iUnPM2n/)
 - **Bella Napoli** — итальянская кухня · Changle Rd 946
