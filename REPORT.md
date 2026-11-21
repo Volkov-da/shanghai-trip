@@ -753,7 +753,7 @@
 
 - Игровая зона в ТЦ IAPM
 
-**Шопинг:** Pane, BLACKHEAD, MUVA, Niko and..., All your colors, Queen G, Adidas Originals, магазины на Wulumuqi Rd, ТЦ IAPM → [[#Шопинг по районам]]
+**Шопинг:** Pane, BLACKHEAD, MUVA, Niko and..., All your colors, Queen G, Adidas Originals `обязательно`, магазины на Wulumuqi Rd, ТЦ IAPM → [[#Шопинг по районам]]
 
 **Еда рядом:** Money Shops, ALOHA COFFEE, CUBIC 3, 13 de Marzo, 兔月屋, Matcha Wang, чайная на Урумчи, Bella Napoli, 味香斋, Apoli Itabakery, I'm snack → [[#Еда]]
 
@@ -1093,7 +1093,7 @@
 - Магазин сапог, очков и рюкзаков · Wulumuqi Middle Rd 336
 - Шоколадный магазин с домом из шоколада · Wulumuqi Middle Rd 328
 - **Queen G** (Qingzhi) — крем для рук «по дате рождения», гравировка · через дорогу от Gentle Monster
-- **Adidas Originals** во FC — один из трёх таких в мире, лимитированные коллаборации
+- **Adidas Originals** — обязательно. Главный флагман линии Originals, один из трёх в Китае. Сюда первыми привозят новинки, лимитированные коллаборации и местные модели только для Китая — например, кроссовки ANFU с надписью «安福», вещи от шанхайского дизайн-центра Adidas. Ассортимент обновляется чаще, чем в других магазинах · 322 Anfu Rd, `安福路322号`, у Wukang Rd, в здании бывшего кинотеатра Yongle · 10:00–22:00 `данные 07.2025` — [gabril_irina](https://www.instagram.com/p/Dfl6usfoBd5/), [City News Service](https://www.citynewsservice.cn/articles/cns/lifestyle/first-in-china/7kr5dd8n), [36Kr](https://eu.36kr.com/en/p/3301856504699656), [HBX](https://hbx.com/women/brands/adidas-originals/adidas-anfu-trainers-core-white-core-black-silver-metallic), [adidas News](https://news.adidas.com/BRANDS/adidas-presents--power-of-three-at-shanghai-fashion-week/s/d9b9f2c6-053c-4382-9fe2-78e27289eb6f)
 - **Tamburins** — парфюмерия, есть в HAUS NOWHERE
 - ТЦ **IAPM** — рядом с Huaihai Road
 
@@ -1159,6 +1159,7 @@
 
 - **Pane** — второй магазин, флагман на Yongyuan Rd ⚠️ `номер дома искать в Amap` — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - **Arc'teryx Museum** — West Nanjing Rd, открыт в январе 2025 ⚠️ `номер дома искать в Amap` — [GDR](https://gdruk.com/inspire/gdrs-top-10-shanghai-retail-openings/)
+- **Adidas Originals, концепт-стор в Zhangyuan** (张园) — вещи в новом китайском стиле, открыт в декабре 2025 ⚠️ `номер дома искать в Amap` — [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TrendyStores/20251230/205e7ec5808f4f12a950019b6e577136.html)
 
 **Север: Путо**
 
@@ -1172,7 +1173,6 @@
 **Адреса для брендов из основного списка**
 
 - **Harmay** — 55 Wukang Rd, у Anfu Rd `переехал с Anfu Rd в июле 2026, старые гиды ведут не туда` — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
-- **Adidas Originals** — 322 Anfu Rd, 10:00–22:00 `данные 07.2025` — [City News Service](https://www.citynewsservice.cn/service/Grand-openings-of-LV-adidas-stores-in-Shanghai-redefine-luxury-and-lifestyle-yn65l3m3)
 - **Masonprince** — 528 Huaihai Middle Rd ⚠️ `данные 06.2024` — [sww.sh.gov.cn](https://en.sww.sh.gov.cn/2024-06/06/c_426820.htm)
 
 # На месте
