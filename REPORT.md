@@ -994,7 +994,7 @@
 
 - **Sushiro**, **Sushi Express** — суши на ленте
 - **肉肉大米** — японские котлеты с рисом · ТЦ Metro City, Сюйцзяхуэй — [Rachel Gouk](https://rachelgouk.com/?p=19407)
-- **米村拌饭** — корейская сеть, рис с мясом и суп от 15 ¥ — [babich_china](https://www.instagram.com/p/Dd3uH-nPmMn/)
+- **米村拌饭** (Micun Banfan) — китайско-корейская сеть, рис с мясом и суп от 15 ¥, средний чек ~35 ¥, есть по всему городу — [babich_china](https://www.instagram.com/p/Dd3uH-nPmMn/), [medvedveter](https://www.instagram.com/p/DdyysSnOugk/)
 - **金犟** — корейская уличная еда · Yuyuan Rd 280 — [alena_muteva](https://www.instagram.com/p/DZ0JLoqsQII/)
 - **Simian Tai** — тайская кухня · Jing'an Kerry Centre, 3 этаж — [alena_muteva](https://www.instagram.com/p/DafOdjipUc6/)
 - **麦MUGI** — суши-омакасе, лучше в обед · отель Yangtze Radisson — [alena_muteva](https://www.instagram.com/p/DZA2agNOmxj/)
