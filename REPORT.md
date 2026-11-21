@@ -1049,6 +1049,7 @@
 - **金犟** — корейская уличная еда · Yuyuan Rd 280 — [alena_muteva](https://www.instagram.com/p/DZ0JLoqsQII/)
 - **Simian Tai** — тайская кухня · Jing'an Kerry Centre, 3 этаж — [alena_muteva](https://www.instagram.com/p/DafOdjipUc6/)
 - **麦MUGI** — суши-омакасе, лучше в обед · отель Yangtze Radisson — [alena_muteva](https://www.instagram.com/p/DZA2agNOmxj/)
+- **呆板日式料理** (Dai Ban) — японская кухня: суши, сашими, рисовые боулы · ТЦ CP Jing'an, 6 этаж, 8 Yuyuan Rd, Цзинъань, `静安寺街道愚园路8号(上海CP静安购物中心)` · 11:00–14:00, 17:00–21:00 — [lisavshanghae](https://www.instagram.com/p/Dexwh0wI980/)
 - **SOYFISH** (海瞬) — суши-бар: роллы, мисо-суп, боулы с лососем. Сет из 6 роллов на двоих 178 ¥: тунец торо, тигровая креветка, лосось с кунжутом, вагю с сыром, фуа-гра, ролл дня · по желанию · 439-6 Yuyuan Rd (Цзинъань) · NX258, 258 West Nanjing Rd (Народная площадь) · 189 Changshou Rd (Путо) · пн–пт 11:00–14:30 и 17:00–22:00, сб–вс 11:00–22:00 — [mikachova_anya](https://www.instagram.com/p/Ddi65gPOUKj/), [elviravalkova](https://www.instagram.com/p/DfrjgToREov/)
 - **Lawson** — онигири на быстрый перекус — [leva_cheng](https://www.instagram.com/p/De62Q_ms5B7/)
 - **Безлимит-буфет в ТЦ Mosaic** — **безлимит**: шведский стол ~139 ¥ на человека, суши, гриль, десерты ⚠️ `название не указано, искать по адресу в Amap` · 353 East Nanjing Rd, ТЦ Mosaic, 5 этаж, L5-501B/501C, Нанкинская улица — [lorastories_](https://www.instagram.com/p/DfzPSHRAfFJ/)
