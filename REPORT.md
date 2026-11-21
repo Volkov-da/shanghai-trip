@@ -956,7 +956,7 @@
 
 **Китайская кухня**
 
-- **No. 3 Warehouse** (3号仓库) — креативная китайская кухня, десерты-«ёжики», ~50 € на двоих · ТЦ New World City, 4 этаж, 2-68 West Nanjing Rd — [vasya.talks](https://www.instagram.com/p/DfKjzWthWkf/)
+- **No. 3 Warehouse** (3号仓库) — креативная китайская кухня, необычный интерьер, десерты-«ёжики», пекинская утка с дыней, фуа-гра и чёрной икрой, ~50 € на двоих · ТЦ New World City, 4 этаж, 2-68 West Nanjing Rd — [vasya.talks](https://www.instagram.com/p/DfKjzWthWkf/), [baglaeva_adisa](https://www.instagram.com/p/DdUEreAqUU2/)
 - **京云华** — китайский ресторан в том же ТЦ, 9F-12 — [janettv__](https://www.instagram.com/p/DdVn1bPRajA/)
 - **四季民福** (Peking Chamber) — утка по-пекински у моста Вайбайду · `虹口区吴淞路130号`, 3 этаж, до 22:30 — [arina.fits](https://www.instagram.com/p/DfF7UicKLQD/)
 - **味香斋** — лапша 麻酱面 с кунжутно-арахисовым соусом, Мишлен · ⚠️ `雁荡路14号, Yandang Rd 14, у Fuxing Park — проверить`
