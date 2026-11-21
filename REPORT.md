@@ -970,6 +970,7 @@
 - **Lailai Xiaolong** — пельменная, Мишлен, огромные порции · Tianjin Rd 506 — [lapalapeich](https://www.instagram.com/p/Dd_9mosAFtj/?img_index=1)
 - **阿娘面馆** — лапшичная, Мишлен, лапша с икрой краба `адрес в Amap` — [tadddddyy](https://www.instagram.com/p/DTHs4cADAcl/)
 - **喜家德** — сеть пельменных, пельмени с креветкой · Wujiang Rd 269 — [leva_cheng](https://www.instagram.com/p/DR6obWnDLJk/)
+- **鑫月咖啡馆** — кафе с традиционными китайскими пельменями ⚠️ `адреса нет в посте, искать в Amap по названию` — [marytravelekb](https://www.instagram.com/p/Df1CzV_oJxc/)
 - **Shang Tang** (云南小馆) — юньнаньская кухня · Jiujiang Rd 686
 - **Haidilao** (海底捞) — хот-пот, славится сервисом, есть детские стулья — [alena_muteva](https://www.instagram.com/p/DarxIExpZlc/)
 - **山缓缓** (Shan Huanhuan) — сеть хот-потов в «горном» стиле: дикие травы, грибы, говядина, от ~150 ¥ на человека · по желанию · несколько ресторанов в Шанхае, ближайший искать в Amap — [il520li](https://www.instagram.com/p/DfRcHp2xutv/), [Jiemian](https://www.jiemian.com/article/11286800.html)
