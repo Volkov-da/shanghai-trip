@@ -304,6 +304,7 @@
 **Инструкции**
 
 - QR-код в метро — [inst](https://www.instagram.com/reel/DYuQIpQwOwo/?dlrf=MTJ6cGhiMmd6emo2Mg==)
+- Ещё вариант: электронный проездной в Alipay → Transport, транспортный QR-код для турникетов, билеты покупать не нужно — [roman_in_china](https://www.instagram.com/p/Dfu78b5BP0j/)
 - Как ориентироваться на китайском вокзале — [inst](https://www.instagram.com/reel/DXYzdq7jGRJ/?psln=bW1yY2w3ZTZ1bm15)
 
 # Жильё
