@@ -1025,6 +1025,10 @@
 
 **French Concession и Хуайхай-роуд**
 
+Маршрут по магазинам Huaihai Middle Rd: Songmont, Gentle Monster + Tamburins, Uniqlo, VS + Charles & Keith, H&M, Muva, Masonprince, Pane, Flower Knows — [zhenyachka_cn](https://www.instagram.com/p/Df8-9IUIKoB/?img_index=2)
+
+![[_img/huaihai_shopping_map.jpg|600]]
+
 - **Pane** — обувь · Huaihai Middle Rd 523 — [alena_muteva](https://www.instagram.com/p/DasuifvKdp5/)
 - **BLACKHEAD** (黑头) — местный бренд. Флагман с гигантской металлической змеёй — Huaihai Middle Rd 523. Ещё: Xintiandi Plaza, Xintiandi Fashion, Yuyuan Rd 1173, ТЦ Réel B1 — [alena_muteva](https://www.instagram.com/p/DZ4NQ-xMt6u/)
 - **MUVA** — кожаные сумки, можно собрать под себя, втрое дешевле, чем в России · TX Huaihai — [mariyapavv](https://www.instagram.com/p/DcWcCgYqZpZ/)
