@@ -1117,7 +1117,7 @@
 
 **Адрес уточнить в Amap**
 
-- **Old Order** — модные кроссовки, основан в 2019, много моделей из разных материалов и в разных стилях, хит — SKATER-001 ⚠️ `адрес в Шанхае не нашёлся, искать в Amap` — [elizavetachaika](https://www.instagram.com/p/Df7qoTnKNOa/), [old-order.com](https://old-order.com/pages/about-us)
+- **Old Order** — модные кроссовки, основан в 2019, много моделей из разных материалов и в разных стилях, хит — SKATER-001 ⚠️ `адрес в Шанхае не нашёлся, искать в Amap` — [elizavetachaika](https://www.instagram.com/p/Df7qoTnKNOa/), [minaeva.anna](https://www.instagram.com/p/DY5ATy5tCxL/), [old-order.com](https://old-order.com/pages/about-us)
 
 **Адреса для брендов из основного списка**
 
