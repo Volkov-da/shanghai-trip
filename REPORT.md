@@ -1052,7 +1052,7 @@
 **Синьтяньди и Тяньцзыфан**
 
 - **Gentle Monster** — очки · Xintiandi и HAUS NOWHERE
-- **Blan Bunny** — чай и сухофрукты, магазин в стиле «Алисы в Стране чудес», везде зайцы. Чай в красивых жестяных банках ~50–100 ¥, сервизы, бесплатная дегустация, сувениры и магниты · Тяньцзыфан, 3–6 Lane 210 Taikang Rd, `泰康路210弄3-6号`. Ещё: Panlong Tiandi и ТЦ EKA в Цзиньцяо, 535 Jinqiao Rd `рядом с Green Court` — [mishlentoday](https://www.instagram.com/p/DfzNULTP09e/), [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-SpecialtyShoppingAreas/20250806/744a5d61cd9644279abbac8f34678416.html), [SmartShanghai](https://www.smartshanghai.com/listings/tea)
+- **Blan Bunny** — чай и сухофрукты, магазин в стиле «Алисы в Стране чудес», везде зайцы. Чай в красивых жестяных банках ~50–100 ¥, сервизы, бесплатная дегустация, сувениры и магниты · Тяньцзыфан, 3–6 Lane 210 Taikang Rd, `泰康路210弄3-6号`. Ещё: Panlong Tiandi и ТЦ EKA в Цзиньцяо, 535 Jinqiao Rd `тот же район, что Green Court, расстояние проверить в Amap` — [mishlentoday](https://www.instagram.com/p/DfzNULTP09e/), [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-SpecialtyShoppingAreas/20250806/744a5d61cd9644279abbac8f34678416.html), [SmartShanghai](https://www.smartshanghai.com/listings/tea)
 
 **Бунд и Нанкинская улица**
 
