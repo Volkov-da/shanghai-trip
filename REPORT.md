@@ -648,7 +648,11 @@
 - **Рождественская ярмарка, Bund Source** — бесплатно ⚠️ · с малышом: ✅ · до 27.12
 	- 25.11–27.12, Yuanmingyuan Road, квартал Bund Source `上海市黄浦区圆明园路·外滩源` ⚠️ `часы проверить` — [rimma_zi](https://www.instagram.com/p/DfOgcGSBVrI/)
 - **Паром Bund ↔ Луцзяцзуй** — 2 ¥ · с малышом: ✅ · любое время
-- **Bund Sightseeing Tunnel** — тоннель под рекой со световым шоу, хватит одной поездки
+- **Bund Sightseeing Tunnel** (外滩观光隧道) — 50 ¥ в одну сторону, 70 ¥ туда-обратно · с малышом: ✅, до 100 см или до 3 лет бесплатно с взрослым · хватит одной поездки
+	- Вагончик под рекой со световым шоу, ~5 мин в одну сторону. Билет в одну сторону продают только на стороне Пуси — удобно ехать с Бунда в Луцзяцзуй и не возвращаться
+	- **Вход Пуси:** касса B1, 349 Zhongshan East 1st Rd, на набережной у East Nanjing Rd · метро East Nanjing Road, линия 2
+	- **Вход Пудун:** касса B1, 2789 Binjiang Ave, к югу от телебашни Oriental Pearl · метро Lujiazui
+	- ⚠️ Часы по источникам расходятся: 9:00–22:30 или зимой 9:30–21:30 `перепроверить перед поездкой`. Fast pass нет, в пик очередь до 10+ мин — проверено 21.11.2026, [TravelChinaGuide](https://www.travelchinaguide.com/attraction/shanghai/bund-sightseeing-tunnel.htm), [Waug](https://www.waug.com/en/activities/170125), [Pelago](https://www.pelago.com/en-AU/activity/po0acr2s5-china-shanghai-bund-sightseeing-tunnel-ticket-shanghai/)
 - **ТЦ с животными** в Bund Financial Center — котята и щенки
 
 **Шопинг:** White Rabbit, M&M's World → [[#Шопинг по районам]]
