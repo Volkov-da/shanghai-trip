@@ -1168,6 +1168,7 @@
 
 - **Pane** — второй магазин, флагман на Yongyuan Rd ⚠️ `номер дома искать в Amap` — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - **Arc'teryx Museum** — West Nanjing Rd, открыт в январе 2025 ⚠️ `номер дома искать в Amap` — [GDR](https://gdruk.com/inspire/gdrs-top-10-shanghai-retail-openings/)
+- **Shushu/Tong** — китайский дизайнерский бренд: женственная одежда с рюшами и огромными бантами, её носят Оливия Родриго и Сабрина Карпентер · флагман: 2 этаж, JC Plaza, 1225 West Nanjing Rd. Ещё продаётся в мультибренде Labelhood, 796 Julu Rd — [elizavetachaika](https://www.instagram.com/p/DehRQ_iqwnX/), [FZINE](https://www.fzine.com/fashion/shanghai-clothes-shopping), [Monocle](https://monocle.com/fashion/where-to-shop-in-shanghai-15-retailers-for-fashion-furniture-and-more/)
 - **Adidas Originals, концепт-стор в Zhangyuan** (张园) — вещи в новом китайском стиле, открыт в декабре 2025 ⚠️ `номер дома искать в Amap` — [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TrendyStores/20251230/205e7ec5808f4f12a950019b6e577136.html)
 
 **Север: Путо**
@@ -1177,6 +1178,8 @@
 **Адрес уточнить в Amap**
 
 - **Old Order** — модные кроссовки, основан в 2019, много моделей из разных материалов и в разных стилях, хит — SKATER-001 ⚠️ `адрес в Шанхае не нашёлся, искать в Amap` — [elizavetachaika](https://www.instagram.com/p/Df7qoTnKNOa/), [minaeva.anna](https://www.instagram.com/p/DY5ATy5tCxL/), [old-order.com](https://old-order.com/pages/about-us)
+- **Ao Yes** (凹是) — шанхайский бренд в «новом китайском» стиле: современная одежда с восточными мотивами, коллаборации с Zara, Disney и Nike ⚠️ `магазин в Шанхае не нашёлся, искать в Amap` — [elizavetachaika](https://www.instagram.com/p/DehRQ_iqwnX/), [SSENSE](https://www.ssense.com/en-qa/women/designers/ao-yes), [Jing Daily](https://jingdaily.com/posts/meet-ao-yes-the-brand-leading-neo-chinese-style)
+- **Yirantian** — китайский дизайнерский бренд, его носит Хейли Бибер ⚠️ `магазин в Шанхае не нашёлся, искать в Amap` — [elizavetachaika](https://www.instagram.com/p/DehRQ_iqwnX/)
 - **Dissona** (迪桑娜) — китайский бренд кожаных сумок с 1990 года, по словам автора поста, с ними работает мастер из Hermès. Хорошая кожа, швы и фурнитура, цены честные для такого качества; известны плетёными сумками ⚠️ `адрес в Шанхае не нашёлся, искать в Amap` — [inspolab](https://www.instagram.com/p/DfM93z7uVOm/), [Winshang](https://m.winshang.com/news721441.html)
 
 **Адреса для брендов из основного списка**
