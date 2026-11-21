@@ -984,6 +984,7 @@
 - **Bebacked** — пекарня, очередь, но пекут нон-стоп `адрес в Amap`
 - **Verie** — кондитерская · Xintiandi Fashion Phase 2
 - **芳芳手作麻糍** — моти ручной работы · ТЦ Chuangyi MIX, 2 этаж, 219-1, 897 Luoxiu Rd, Сюйхуэй — [Amap](https://surl.amap.com/71zbzkWEgna), [alena_muteva](https://www.instagram.com/p/DZ4lO2XOgHG/), [amimakhsut](https://www.instagram.com/p/DcEEno1Ns1E/)
+- **Sloopy Gin** — кафе-пекарня, пончики с джемом, популярное место, бывает очередь · 425 Yanping Rd, 1 этаж, 104, Цзинъань, `延平路425号1楼104号底商` — [svoi.shanghai](https://www.instagram.com/p/DfeoK5hx0Al/)
 - **Огромные моти у сада Юйюань** — готовые или на заказ, свой вариант. Без названия, неприметная точка с **синей вывеской** · метро Yuyuan Garden, выход 3 → пройти в арку и идти прямо по главной улице, мимо лавок, никуда не сворачивая: слева пагоды, справа ларьки с едой → в самом конце, на углу базара справа ⚠️ `адреса нет, только описание дороги` — [tumanova_photo](https://www.instagram.com/p/DeCjWKwNFsz/)
 - **I'm snack** — снеки и шоколад · Huaihai Middle Rd 245
 - Кондитерская «с зелёными пакетами» ⚠️ `название неизвестно` — [dm.istomin_](https://www.instagram.com/p/DdTBJWxu8bo/)
