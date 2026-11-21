@@ -1147,7 +1147,7 @@
 - **Lost in Echo** — шанхайский бренд: обувь, сумки, одежда · Anfu Rd ⚠️ `номер дома искать в Amap` — [Jiemian](https://en.jiemian.com/article/13998876.html)
 - **Rest & Recreation** — корейская повседневная одежда · 30 Donghu Rd, корпус 4, у Huaihai Middle Rd — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - **Danxie** (淡写) — сувенирный магазин с очень милыми вещами: 365 цветов, по одному на каждый день года — можно выбрать вещи со «своим» цветком и бесплатной гравировкой. Магниты, блокноты, аксессуары, косметика · 814 Lane 1–7 / 816 Lane 1–58 Huaihai Middle Rd, у Guotai Apartment; 244 Anfu Rd · 9:00–22:00 — [lolapi.me](https://www.instagram.com/p/DftnWZhzgrS/)
-- **Uniqlo** — новый магазин, 1–3 этажи ТЦ Huaihai 755 · 755 Huaihai Middle Rd, для такси: `上海市黄浦区淮海中路755号 淮海755 1-3层` — [mariakadyrova_shanghai](https://www.instagram.com/p/Dfj8hxujkpa/)
+- **Uniqlo** — новый флагман, 1–3 этажи ТЦ Huaihai 755 `переехал в 5 минутах от старого места, старые гиды ведут не туда` · 755 Huaihai Middle Rd, для такси: `上海市黄浦区淮海中路755号 淮海755 1-3层` — [mariakadyrova_shanghai](https://www.instagram.com/p/Dfj8hxujkpa/), [kwustories](https://www.instagram.com/p/DfjTUg_hhHF/)
 
 **Бунд и Нанкинская улица**
 
