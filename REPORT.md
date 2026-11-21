@@ -34,7 +34,7 @@
 > 1. Даты: **19.12.2026 – 11.01.2027**, в Шанхае 20.12 – 10.01, 21 ночь
 > 2. Перелёт: **Gulf Air через Бахрейн** — 2 090,84 € за троих ✅ куплено
 > 3. Жильё: **Green Court Premier Jinqiao, 20–27.12** ✅ → **Citadines Changshou Road, 27.12–03.01** (предварительно) → с 03.01 по 10.01 ещё не забронировано `7 ночей`
-> 4. Только Шанхай, другие города не планируем. Сафари-парк — только при хорошей погоде
+> 4. Только Шанхай, другие города не планируем. 
 > 5. Бюджет: ≈ 6 760–7 850 € из 9 000 € — см. [[#Стоимость поездки: факт и прогноз]]
 
 ## Решения
@@ -44,11 +44,8 @@
 - ✅ Куплены билеты Gulf Air через Бахрейн: сб 19.12 LCA 15:55 → вс 20.12 PVG T2 11:55; вс 10.01 PVG 17:00 → пн 11.01 LCA 04:00 · 2 090,84 € за троих `14.11.2026`
 - ✅ Забронирован Green Court Premier Jinqiao, Люкс «Премьер» с 1 спальней, 20–27.12, без завтрака, ≈ 816 € (6 003 ¥) · бесплатная отмена до 18.12 23:59 `Booking, 14.11.2026`
 - ⚠️ Citadines Changshou Road, Экзекьютив-сьют 70–75 м², 27.12–03.01, без завтрака, 821 € · отмена до 24.12 (предварительно) `Trip.com, 18.11.2026`
-- ❌ Giraffe Manor (Хучжоу) — не едем `14.11.2026`
-- ⚠️ Wild Animal Park (сафари-парк) — только при хорошей погоде, день выбрать по прогнозу `14.11.2026`
 - ✅ Автокресло не берём — трансферы и машины заказываем с детским креслом
 - ✅ Новогоднюю ночь проводим в номере: Bund в эту ночь переполнен
-- ❌ Disneyland, ночная жизнь, другие города
 - ✅ Жильё: смотрим апартаменты и отели, номера от 55 м² `18.11.2026`
 
 ## Стоимость поездки: факт и прогноз
@@ -1076,7 +1073,7 @@
 
 **French Concession и Хуайхай-роуд**
 
-- **Songmont** — кожаные сумки, китайский бренд · 817–821 Huaihai Middle Rd, у Maoming South Rd `тот же квартал, что HAUS NOWHERE и Pane` — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
+- **Songmont** — кожаные сумки, китайский бренд · 817–821 Huaihai Middle Rd, у Maoming South Rd `тот же квартал, что HAUS NOWHERE и Pane` — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai), [inst](https://www.instagram.com/p/DecMWSYS34_/)
 - **to summer** (观夏) — ароматы · 111 Hunan Rd, у Wukang Rd — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - **Labelhood House** — мультибренд китайских дизайнеров: одежда, обувь, украшения · 796 Julu Rd, у Changshu Rd — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - **Hitable** — керамическая посуда · 214 Fumin Rd, у Julu Rd — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
