@@ -1097,6 +1097,7 @@
 
 - **Pop Mart** — игрушки и blind box, два флагмана: HY Plaza, 288 East Nanjing Rd · Shimao Festival City, 829 East Nanjing Rd — [правительство Шанхая](https://english.shanghai.gov.cn/en-TrendyStores/20251205/c6eb98d2b2224f2dbd4d009ac0a5d040.html)
 - **Huawei** — глобальный флагман в историческом здании Hardoon на East Nanjing Rd — [City News Service](https://www.citynewsservice.cn/articles/xm5gb0rk)
+- **Anta** (安踏) — крупнейший китайский спортивный бренд, кроссовки для спорта и на каждый день · флагман на пешеходной East Nanjing Rd ⚠️ `номер дома искать в Amap`. Ещё: ANTAZERO на Wukang Rd, Anta Guanjun в ТЦ IAPM — [elizavetachaika](https://www.instagram.com/p/Df7qoTnKNOa/), [Frame](https://frameweb.com/project/anta-flagship-store-shanghai), [IPE](https://wwwen.ipe.org.cn/GreenSupplyChain/BrandStoryDetail.aspx?id=104), [PRC](https://www.prc-magazine.com/gensler-partners-with-anta-official-sportwear-partner-of-the-beijing-winter-olympics/)
 
 **Цзинъань**
 
@@ -1106,6 +1107,10 @@
 **Север: Путо**
 
 - **BENLAI** (本来) `аналог Uniqlo` — базовая одежда из технологичных тканей: дышащих, быстросохнущих, непромокаемых, немнущихся. Есть детская линия · ТЦ 1000 Trees (天安千树), уровень L, 600 Moganshan Rd — [elenaotuk_](https://www.instagram.com/p/DdEaRJZtobO/), [Winshang](https://m.winshang.com/news734056.html). ⚠️ `магазин в Шанхае не один, ближайший к жилью искать в Amap`
+
+**Адрес уточнить в Amap**
+
+- **Old Order** — модные кроссовки, основан в 2019, много моделей из разных материалов и в разных стилях, хит — SKATER-001 ⚠️ `адрес в Шанхае не нашёлся, искать в Amap` — [elizavetachaika](https://www.instagram.com/p/Df7qoTnKNOa/), [old-order.com](https://old-order.com/pages/about-us)
 
 **Адреса для брендов из основного списка**
 
