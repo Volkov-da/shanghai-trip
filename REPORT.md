@@ -1151,6 +1151,7 @@
 **Адрес уточнить в Amap**
 
 - **Old Order** — модные кроссовки, основан в 2019, много моделей из разных материалов и в разных стилях, хит — SKATER-001 ⚠️ `адрес в Шанхае не нашёлся, искать в Amap` — [elizavetachaika](https://www.instagram.com/p/Df7qoTnKNOa/), [minaeva.anna](https://www.instagram.com/p/DY5ATy5tCxL/), [old-order.com](https://old-order.com/pages/about-us)
+- **Dissona** (迪桑娜) — китайский бренд кожаных сумок с 1990 года, по словам автора поста, с ними работает мастер из Hermès. Хорошая кожа, швы и фурнитура, цены честные для такого качества; известны плетёными сумками ⚠️ `адрес в Шанхае не нашёлся, искать в Amap` — [inspolab](https://www.instagram.com/p/DfM93z7uVOm/), [Winshang](https://m.winshang.com/news721441.html)
 
 **Адреса для брендов из основного списка**
 
