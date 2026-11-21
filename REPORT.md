@@ -936,7 +936,7 @@
 - **Apoli Itabakery** — пекарня в атмосфере «Гарри Поттера», рядом с «нью-йоркским» домом во FC — [inst](https://www.instagram.com/reel/DbphxfkNIFj/?srtk=MTYyaTZ4MmxkbGM5eQ==)
 - **Bebacked** — пекарня, очередь, но пекут нон-стоп `адрес в Amap`
 - **Verie** — кондитерская · Xintiandi Fashion Phase 2
-- **芳芳手作麻糍** — моти ручной работы · Chuangyi MIX, Сюйхуэй — [alena_muteva](https://www.instagram.com/p/DZ4lO2XOgHG/)
+- **芳芳手作麻糍** — моти ручной работы · ТЦ Chuangyi MIX, 2 этаж, 219-1, 897 Luoxiu Rd, Сюйхуэй — [Amap](https://surl.amap.com/71zbzkWEgna), [alena_muteva](https://www.instagram.com/p/DZ4lO2XOgHG/), [amimakhsut](https://www.instagram.com/p/DcEEno1Ns1E/)
 - **I'm snack** — снеки и шоколад · Huaihai Middle Rd 245
 - Кондитерская «с зелёными пакетами» ⚠️ `название неизвестно` — [dm.istomin_](https://www.instagram.com/p/DdTBJWxu8bo/)
 
