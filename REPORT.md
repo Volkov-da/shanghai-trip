@@ -721,6 +721,7 @@
 - **Wukang Road, Anfu Road** — бесплатно · с малышом: коляска ✅ · утро
 - **Магнитики с фото** — обязательно. В Wukang Road Tourist Information Centre делают фото и печатают из него магнит · 393 Wukang Rd `напротив магазина Subdued` · 9:00–17:00, в выходные и праздники до 20:30 — [suhadawang](https://www.instagram.com/p/Dcu9IRcBXji/)
 - **HAUS NOWHERE** — пространство Gentle Monster с роботизированной «таксой», кафе Nudake, Tamburins, галерея на 2 этаже · 798–812 Huaihai Middle Rd — [arischenka.m](https://www.instagram.com/p/Dd69iUnPM2n/)
+- **TX Huaihai** (TX淮海) — ТЦ как арт-пространство: 7-метровый Лего-человечек и интерактивный магазин LEGO, где можно собрать свою игрушку ⚠️ `инсталляция временная, ноябрь 2026` · 523 Huaihai Middle Rd, там же Pane, BLACKHEAD и MUVA — [medvedveter](https://www.instagram.com/p/Df1zZWYtZhK/)
 
 **Для детей**
 
