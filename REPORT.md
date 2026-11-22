@@ -1,7 +1,7 @@
 # Шанхай, зима 2026/27 — отчёт
 
 >[!info] **О файле**
-> Все находки и выводы по поездке. Обновлено 21.11.2026.
+> Все находки и выводы по поездке. Обновлено 22.11.2026.
 > Статусы: ✅ проверено · ⚠️ требует проверки · ❌ не подходит
 
 ## Оглавление
@@ -19,7 +19,7 @@
 6. [[#Еда]]
 	- [[#Как есть с малышом]] · [[#Как искать еду]] · [[#Завтраки]] · [[#Выпечка и сладости]] · [[#Кофе]] · [[#Чай]] · [[#Обеды и ужины]]
 7. [[#Шопинг]]
-	- [[#Tax-free]] · [[#Шопинг по районам]] · [[#Популярные бренды: дополнительно]]
+	- [[#Tax-free]] · [[#Шопинг по районам]] · [[#Популярные бренды: дополнительно]] · [[#Детские концепт-сторы]]
 8. [[#На месте]]
 	- [[#Китайские слова]] · [[#Детские товары]] · [[#Погода и воздух]] · [[#Клиники]] · [[#Безопасность и мошенники]]
 9. [[#Источники]]
@@ -1005,6 +1005,34 @@
 - **Yirantian** — китайский дизайнерский бренд, его носит Хейли Бибер ⚠️ `магазин в Шанхае не нашёлся, искать в Amap` — [elizavetachaika](https://www.instagram.com/p/DehRQ_iqwnX/)
 - **Dissona** (迪桑娜) — китайский бренд кожаных сумок с 1990 года, по словам автора поста, с ними работает мастер из Hermès. Хорошая кожа, швы и фурнитура, цены честные для такого качества; известны плетёными сумками ⚠️ `адрес в Шанхае не нашёлся, искать в Amap` — [inspolab](https://www.instagram.com/p/DfM93z7uVOm/), [Winshang](https://m.winshang.com/news721441.html)
 
+## Детские концепт-сторы
+
+>[!note] Магазины с нишевыми европейскими детскими брендами в духе Mon Chou Concept (Тбилиси) из видео [lovealena_](https://www.instagram.com/p/Df_14pHsCmG/). В видео: ретро-каталки Baghera, часы Mini Kyomo, косметика Minois Paris. Сами эти бренды в Шанхае не нашлись. Проверено 22.11.2026
+
+**Сюйцзяхуэй** `лучшая связка на один выход: оба ТЦ рядом, у метро Xujiahui`
+
+- **Grand Gateway 66, 4 этаж** — детский этаж: **Fine Little Home** (мебель, декор, игрушки: OYOY, Mathy by Bols, Plan Toys, Jellycat), **Moulin Roty** (французские деревянные и мягкие игрушки, куклы, пледы), Bonpoint, Petit Bateau, Reima · 1 Hongqiao Rd, `虹桥路1号` ⚠️ `данные гида 12.2025` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
+- **Bloom and Root** — европейский мультибренд детской одежды 0–16 лет, первый магазин в Китае · ТЦ Neo Young 6, L4, 932 Hengshan Rd — [правительство Шанхая](https://english.shanghai.gov.cn/en-FirstStores/20260602/fedf06e0e111466196c2e21db050fc85.html), [о ТЦ](https://english.shanghai.gov.cn/en-ShoppingCenters/20260518/a206c9bd589042b79d2e8feade770dd2.html)
+
+**Цзинъань**
+
+- **Jing'an Kerry Centre, 4 этаж** — Motherswork (Le Toy Van, Jellycat, Plan Toys, Green Toys, Mustela), I-Lollipop, Mini a Ture, Petit Bateau, книжный BooCup · 1515 West Nanjing Rd ⚠️ `данные гида 12.2025` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
+- **Plaza 66, 4 этаж** — дизайнерская детская одежда: Bonpoint, Baby Dior, Burberry, Fendi, Moncler. У Bonpoint есть линия ухода с ароматом Fleur d'Oranger `ближе всего к Minois Paris` · 1266 West Nanjing Rd — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/), [Jing Daily](https://jingdaily.com/intels/2025-11/24/french-kids-label-bonpoint-marks-50-years-with-shanghai-pop-up)
+- **Redzepi** — подвальный шоурум 1000 м²: мебель, винтаж, игрушки Vilac, Jeujura, Rollis, CandyLab, Playforever `деревянные ретро-машинки — ближе всего к Baghera` · B1, 1590 Kangding Rd, `康定路1590号B1层`: вход в офисное здание справа от China Everbright Bank, на лифте вниз на B1 · 9:00–18:00 ⚠️ `данные 2021, работу проверить` — [SmartShanghai](https://www.smartshanghai.com/venue/13714/redzepi), [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
+
+**French Concession**
+
+- **Modern Littles** — игрушки и детские вещи: куклы Oli & Carol, деревянные звери Holzteiger, Mushie · шоурум The Attic, 228 Anfu Rd, корпус 6, 3 этаж, `安福路228号6幢3层`, по записи. Или заказ через мини-программу WeChat ⚠️ — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/), [SmartShanghai](https://www.smartshanghai.com/venue/26326/the_attic_anfu_lu)
+- **Chloe Chen** — бутик для девочек с уголком игрушек: калейдоскопы, деревянные игрушки, музыкальные инструменты · Ferguson Lane ⚠️ `номер дома искать в Amap` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
+
+**Пудун: Цяньтань**
+
+- **Crystal Plaza** (晶耀前滩): **Wynken** — лондонская детская одежда 0–12 лет, минимализм, экологичные ткани, первый магазин в Китае · 3085 Yaoti Rd, East Zone, 2 этаж, `耀体路3085号东区2楼`. Там же Motherswork и Rolling Kids — мультибренд детской одежды, продаёт французскую детскую косметику Doucea — [City News Service](https://www.citynewsservice.cn/articles/cns/lifestyle/first-in-shanghai-keada-apm-cube-and-wynken-shine-in-shanghai-with-dazzling-new-concepts-3n70d66m), [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
+
+**Бунд**
+
+- **Bund Finance Center (BFC)** — Fine Little Home; Read & Social: детские книги на английском и игрушки Муми-троллей ⚠️ `данные гида 12.2025` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
+
 # На месте
 
 ## Китайские слова
@@ -1082,6 +1110,7 @@
 
 - Знать размер ребёнка **в кг**
 - Слова для поиска — см. [[#Китайские слова]]
+- Нишевые детские магазины — см. [[#Детские концепт-сторы]]
 - Источник: [ChinaOps](https://milesxlab.github.io/ChinaOps/docs/04-Parenting-Patch/diapers-and-stores)
 
 ## Погода и воздух
@@ -1114,4 +1143,5 @@
 - Подборки: [hannaabond](https://www.instagram.com/p/DUZkfzgCLd6/?img_index=1), [lapalapeich](https://www.instagram.com/p/Dd_9mosAFtj/?img_index=1), [polinaloginovaa — Шанхай с детьми](https://www.instagram.com/p/Dcnny99jdXK/?img_index=1)
 - Детские места: [elena_y2405](https://www.instagram.com/p/DWCBC0nEkG3/), [danielrhr](https://www.instagram.com/p/DSxAOhWEWB5/), [tasteofchina.th](https://www.instagram.com/p/DVm0D7cEoQP/?img_index=1), [mariakadyrova_shanghai](https://www.instagram.com/p/DUat_6NDFuY/), [SmartShanghai](https://www.smartshanghai.com/articles/kids-and-family/2026-guide-kids-indoor-activities-for-rainy-days)
 - Необычные места: [sanyu_ch](https://www.instagram.com/p/DS1p5KAEo9u/?img_index=1), [polinaloginovaa](https://www.instagram.com/p/Dcnny99jdXK/?img_index=1), [YouTube](https://www.youtube.com/watch?v=rLlhQdO5AfY)
+- Детские концепт-сторы: [lovealena_](https://www.instagram.com/p/Df_14pHsCmG/), [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
 - Подарки и магазины: [sanyu_ch](https://www.instagram.com/p/DIbpx3utpOu/?img_index=1)
