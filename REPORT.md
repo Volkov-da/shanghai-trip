@@ -535,7 +535,7 @@
 
 **Шопинг:** White Rabbit, M&M's World → [[#Шопинг по районам]]
 
-**Еда рядом:** 四季民福 `утка, у моста Вайбайду`, Lailai Xiaolong, Shang Tang, Wagas, Mercato, 1886 German Auto Restaurant → [[#Еда]]
+**Еда рядом:** 四季民福 `утка, у моста Вайбайду`, Lailai Xiaolong, Yangzhou Fan Dian, Yong Feng Mian Guan, Shang Tang, Wagas, Mercato, 1886 German Auto Restaurant → [[#Еда]]
 
 ## Народная площадь
 
@@ -546,7 +546,7 @@
 - **Парк женихов и невест** — по выходным в Народном парке
 - **Парк на площади Яньчжун** (延中绿地) — световое шоу, смотреть до 19:00
 
-**Еда рядом:** No. 3 Warehouse, 京云华, 麦MUGI → [[#Еда]]
+**Еда рядом:** No. 3 Warehouse, 京云华, 麦MUGI, Gong De Lin `вегетарианский` → [[#Еда]]
 
 ## Старый город: Юйюань
 
@@ -555,7 +555,7 @@
 - **Сад Юйюань + Храм городского бога** — 30–40 ¥ ⚠️ · с малышом: ступени, эргорюкзак · к 9:00, пн закрыт `сад до 16:30 — вечером открыт только базар; спокойная альтернатива — сад Shenyuan, [[#Пудун: Цзиньцяо, Century Park, Экспо]]`
 	- вход до 16:00, гулять ~1 час. Чайный дом Huxinting (~300 ¥ на человека) блогеры считают переплатой. Внутри толпа — архитектуру вокруг сада можно смотреть бесплатно `метро 豫园` — [leva_cheng](https://www.instagram.com/p/De9th_AjARp/). Сувениры в лавках чуть в стороне в разы дешевле. Вечером старый город с подсветкой красивее — [YouTube](https://www.youtube.com/watch?v=o3h_OZvSXkg), [TRVLOGUE](https://www.trvlogue.com/en/yu-garden-shanghai-tickets)
 
-**Еда рядом:** огромные моти на углу базара `синяя вывеска` → [[#Выпечка и сладости]]
+**Еда рядом:** огромные моти на углу базара `синяя вывеска` → [[#Выпечка и сладости]]; Tan `сычуаньская кухня` → [[#Обеды и ужины]]
 
 ## Луцзяцзуй, Пудун
 
@@ -602,7 +602,7 @@
 
 **Шопинг:** ТЦ HKRI Taikoo Hui, Jing'an Kerry Centre → [[#Шопинг по районам]]
 
-**Еда рядом:** Simian Tai, 喜家德, Bottega, 金犟, Bizy Boy, Barbe à Papa → [[#Еда]]
+**Еда рядом:** Simian Tai, Blossom `Plaza 66`, 喜家德, Bottega, 金犟, Bizy Boy, Barbe à Papa → [[#Еда]]
 
 ## French Concession и Хуайхай-роуд
 
@@ -621,7 +621,7 @@
 
 **Шопинг:** Pane, BLACKHEAD, MUVA, Niko and..., All your colors, Queen G, Adidas Originals `обязательно`, магазины на Wulumuqi Rd, ТЦ IAPM → [[#Шопинг по районам]]
 
-**Еда рядом:** Money Shops, ALOHA COFFEE, CUBIC 3, 13 de Marzo, 兔月屋, Matcha Wang, чайная на Урумчи, Bella Napoli, 味香斋, Apoli Itabakery, I'm snack → [[#Еда]]
+**Еда рядом:** Money Shops, ALOHA COFFEE, CUBIC 3, 13 de Marzo, 兔月屋, Matcha Wang, чайная на Урумчи, Bella Napoli, 味香斋, Lan Xin и Chun `Jinxian Rd`, Apoli Itabakery, I'm snack → [[#Еда]]
 
 ## Синьтяньди и Тяньцзыфан
 
@@ -633,7 +633,7 @@
 
 **Шопинг:** Gentle Monster, BLACKHEAD `Xintiandi Plaza, Xintiandi Fashion` → [[#Шопинг по районам]]
 
-**Еда рядом:** DOPASTTA, Verie, Tea Stone → [[#Еда]]
+**Еда рядом:** DOPASTTA, Rong Cuisine, Polux, Verie, Tea Stone → [[#Еда]]
 
 ## Сюйцзяхуэй и West Bund
 
@@ -893,7 +893,6 @@
 - **京云华** — китайский ресторан в том же ТЦ, 9F-12 — [janettv__](https://www.instagram.com/p/DdVn1bPRajA/)
 - **四季民福** (Peking Chamber) — утка по-пекински у моста Вайбайду · `虹口区吴淞路130号`, 3 этаж, до 22:30 — [arina.fits](https://www.instagram.com/p/DfF7UicKLQD/)
 - **味香斋** — лапша 麻酱面 с кунжутно-арахисовым соусом, Мишлен · ⚠️ `雁荡路14号, Yandang Rd 14, у Fuxing Park — проверить`
-- **Lailai Xiaolong** — пельменная, Мишлен, огромные порции · Tianjin Rd 506 — [lapalapeich](https://www.instagram.com/p/Dd_9mosAFtj/?img_index=1)
 - **阿娘面馆** — лапшичная, Мишлен, лапша с икрой краба `адрес в Amap` — [tadddddyy](https://www.instagram.com/p/DTHs4cADAcl/)
 - **喜家德** — сеть пельменных, пельмени с креветкой · Wujiang Rd 269 — [leva_cheng](https://www.instagram.com/p/DR6obWnDLJk/)
 - **鑫月咖啡馆** — кафе с традиционными китайскими пельменями ⚠️ `адреса нет в посте, искать в Amap по названию` — [marytravelekb](https://www.instagram.com/p/Df1CzV_oJxc/)
@@ -906,6 +905,24 @@
 - **Taste of China** — иммерсивный ресторан с театральной подачей ⚠️ `адрес уточнить`
 - **1192** — фуд-корт в стиле Шанхая 1930-х ⚠️ `вероятно, 1192 Century Ave`
 - **疆味儿烤肉** — синьцзянский шашлык · Tianmu Middle Rd 395 — [alena_muteva](https://www.instagram.com/p/DY2FJVNJyIb/)
+
+**Мишлен недорого** `Bib Gourmand и рекомендации Michelin, чек на человека по подборке tati_nechvolod`
+
+>[!info] **Как ходить**
+>Очереди, много местных. Удобнее всего ужин к открытию, 16:30–17:00: без очереди и до отбоя. Часть мест берёт только наличные или не принимает иностранные карты — платить Alipay, держать немного наличных. Блюда сверять с меню.
+
+- **Lailai Xiaolong** (乔艾莱莱小笼) — сяолунбао, Bib Gourmand, огромные порции. Заказать: 蟹粉鲜肉小笼 `с крабом`, 纯鲜肉小笼 `со свининой`, 蟹粉虾仁大馄饨 `вонтоны с креветкой` · 40–70 ¥ (5–9 €) · Народная площадь: 506 Tianjin Rd, `天津路506号` · только наличные, днём перерыв на час, в пик подсаживают за общий стол ✅
+- **Yong Feng Mian Guan** (永豐面馆) — халяльная лапшичная с 1962 года, в гиде Michelin. Заказать: 葱油拌面 `лапша с зелёным луком`, 红烧牛肉面 `с говядиной`, 卤味拼盘 `ассорти закусок`; гид советует добавить яичницу 荷包蛋 · 35–70 ¥ (5–9 €) · у Нанкинской улицы: 320 Hankou Rd, `汉口路320号` · только наличные ✅
+- **Yangzhou Fan Dian** (扬州饭店) — хуайянская кухня, Bib Gourmand, в гиде с пометкой «для семей». Заказать: 大煮干丝 `тофу-лапша в бульоне`, 清炖狮子头 `нежные фрикадельки`, 扬州炒饭 `жареный рис` · 80–160 ¥ (11–22 €) · у Нанкинской улицы: 345 Middle Fujian Rd, `福建中路345号` · 11:00–14:30, 16:30–22:00 · иностранные карты не принимают ✅
+- **Gong De Lin** (功德林) — вегетарианская кухня с 1922 года, Bib Gourmand: «мясо» и «рыба» из сои, грибов и овощей. Заказать: 功德素鸭 `«утка»`, 功德素蟹粉 `«краб»`, 四喜烤麸 `глютен с грибами`. При ресторане лавка с выпечкой · 60–120 ¥ (8–16 €) · Народная площадь: 445 West Nanjing Rd, `南京西路445号` ✅
+- **Lan Xin** (兰心餐厅) — шанхайская домашняя кухня, Bib Gourmand, маленький зал, очередь на улице. Заказать: 红烧肉 `тушёная свинина`, 酱鸭 `утка в соусе`, 糖醋黄鱼 `кисло-сладкая рыба` · 60–110 ¥ (8–15 €) · 130 Jinxian Rd, `进贤路130号` · карты не принимают ✅
+- **Chun** (春) — шанхайская домашняя кухня, Bib Gourmand, через дом от Lan Xin. Заказать: 油爆河虾 `речные креветки`, 田螺塞肉 `улитки с мясом`, 响油鳝糊 `угорь в соусе` · 60–120 ¥ (8–16 €) · 124 Jinxian Rd, `进贤路124号` · 9:30–14:30, 16:00–21:00 · только наличные ✅
+- **Rong Cuisine** (荣小馆) — кухня Тайчжоу, морепродукты, Bib Gourmand. Младший бренд Xin Rong Ji, в гиде с пометкой «для семей». Заказать: 沙蒜豆面 `лапша с морепродуктами`, 脆炸乳鸽 `хрустящий голубь`, 原味仔排 `свиные рёбрышки` · 150–220 ¥ (20–30 €) · Синьтяньди: 128 Taicang Rd, 1–2 этаж, `太仓路128号` · бронь только кабинетов ✅
+- **Polux** — французское бистро Поля Пере, Bib Gourmand. Заказать: луковый суп, тартар, яйца бенедикт · 120–200 ¥ (16–27 €) · Синьтяньди: Xintiandi Beili, дом 5, 181 Taicang Rd · 10:00–22:00, можно и на завтрак · бронь желательна ✅
+- **Tan** (坛) — сычуаньская кухня в историческом здании, Bib Gourmand. Заказать: 川坛尖椒鸡 `курица с перцем`, 沸腾鱼片 `острая рыба`, 红糖冰粉 `холодный десерт` `острое — ребёнку брать отдельно неострое` · 120–250 ¥ (16–34 €) · Юйюань: Songyunlou 106, 1–2 этаж, площадь у моста Цзюцюй, `豫园商城` · +86 180 0170 9223 ✅
+- **Blossom** (瑰禧) — чаошаньская кухня, Bib Gourmand, от группы звёздного Amazing Chinese Cuisine. Заказать: 卤猪脚 `пряная свиная ножка`, 豆酱鲳鱼 `рыба в соевой пасте`, 潮汕卤鹅 `маринованный гусь` · 100–180 ¥ (14–24 €) · Цзинъань: ТЦ Plaza 66, 5 этаж, 1266 West Nanjing Rd, `南京西路1266号5楼` · 11:00–14:00, 17:00–21:30 ✅
+- **Ning Hai Shi Fu** (宁海食府) ⚠️ — нинбоская кухня, морепродукты, Bib Gourmand. Заказать: 秘制十八斩 `маринованный сырой краб`, 家烧鲳鱼 `рыба по-домашнему`, 宁波汤圆 `сладкие рисовые шарики` · 80–160 ¥ (11–22 €) · `далеко от центра`: Миньхан, Vanke Center, T5, LG2, 988 Shenchang Rd, `申长路988号` · +86 21 5793 2777
+- Источники: [tati_nechvolod](https://www.instagram.com/p/DeV6ZOcmJPE/), [lapalapeich](https://www.instagram.com/p/Dd_9mosAFtj/?img_index=1), [гид Michelin](https://guide.michelin.com/en/shanghai-municipality/shanghai/restaurants), [Michelin 2026 — список](https://rachelgouk.com/michelin-guide-shanghai-2026-starred-restaurants-bib-gourmands/), [Blossom](https://rachelgouk.com/listings/blossom-by-amazing-chinese-cuisine/). Проверено 23.11.2026
 
 **Европейская кухня**
 
@@ -1287,5 +1304,6 @@
 - Детские места: [elena_y2405](https://www.instagram.com/p/DWCBC0nEkG3/), [danielrhr](https://www.instagram.com/p/DSxAOhWEWB5/), [tasteofchina.th](https://www.instagram.com/p/DVm0D7cEoQP/?img_index=1), [mariakadyrova_shanghai](https://www.instagram.com/p/DUat_6NDFuY/), [SmartShanghai](https://www.smartshanghai.com/articles/kids-and-family/2026-guide-kids-indoor-activities-for-rainy-days)
 - Необычные места: [sanyu_ch](https://www.instagram.com/p/DS1p5KAEo9u/?img_index=1), [polinaloginovaa](https://www.instagram.com/p/Dcnny99jdXK/?img_index=1), [YouTube](https://www.youtube.com/watch?v=rLlhQdO5AfY)
 - Детские концепт-сторы: [lovealena_](https://www.instagram.com/p/Df_14pHsCmG/), [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
+- Мишлен недорого: [tati_nechvolod](https://www.instagram.com/p/DeV6ZOcmJPE/), [гид Michelin](https://guide.michelin.com/en/shanghai-municipality/shanghai/restaurants)
 - Книжные: [jennaisblonde](https://www.instagram.com/p/DgCuSiTq4LN/), [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
 - Подарки и магазины: [sanyu_ch](https://www.instagram.com/p/DIbpx3utpOu/?img_index=1)
