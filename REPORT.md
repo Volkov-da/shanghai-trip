@@ -839,6 +839,12 @@
 - **Money Shops** — сеть, европейский завтрак до 17:00, бенедикт с лососем · Yongkang Rd 75 — [hannaabond](https://www.instagram.com/p/DUZkfzgCLd6/?img_index=1)
 - **Bizy Boy** — воскресные завтраки · Yuyuan Rd 546
 - **FINE Pancake & Canteen** — «лучшие панкейки в Шанхае» `адрес в Amap`
+- **Papito Pancakes** (可丽饼) — блины-крепы со сладкими и несладкими начинками, любят и местные, и туристы, хорошо для позднего завтрака — [pelkhan](https://www.instagram.com/p/DegL-ngtocz/) `данные 10.2026`
+	- French Concession: 1035 Changle Rd, `长乐路1035号` · 8:00–22:00
+	- Нанкинская улица: 340 East Nanjing Rd, `南京东路340号` · 9:00–22:00
+	- Цзинъань: Xingfuli, 67, `幸福里67号` · 9:00–22:00 ⚠️ `полный адрес искать в Amap`
+	- ТЦ Huanyuhui, L128, `中海环宇荟L128` · 11:00–23:50 ⚠️ `какой из ТЦ — проверить в Amap`
+	- Аутлет Bicester Village, `上海比斯特购物村` · 10:00–21:30
 
 ## Выпечка и сладости
 
