@@ -533,7 +533,7 @@
 	- ⚠️ Часы по источникам расходятся: 9:00–22:30 или зимой 9:30–21:30 `перепроверить перед поездкой`. Fast pass нет, в пик очередь до 10+ мин — проверено 21.11.2026, [TravelChinaGuide](https://www.travelchinaguide.com/attraction/shanghai/bund-sightseeing-tunnel.htm), [Waug](https://www.waug.com/en/activities/170125), [Pelago](https://www.pelago.com/en-AU/activity/po0acr2s5-china-shanghai-bund-sightseeing-tunnel-ticket-shanghai/)
 - **ТЦ с животными** в Bund Financial Center — котята и щенки
 
-**Шопинг:** White Rabbit, M&M's World → [[#Шопинг по районам]]
+**Шопинг:** White Rabbit, M&M's World, LEGO → [[#Шопинг по районам]]
 
 **Еда рядом:** 四季民福 `утка, у моста Вайбайду`, Lailai Xiaolong, Yangzhou Fan Dian, Yong Feng Mian Guan, Shang Tang, Wagas, Mercato, 1886 German Auto Restaurant → [[#Еда]]
 
@@ -771,6 +771,17 @@
 5. Шанхайский музей → 2 станции метро
 6. Сад Юйюань
 
+**Маршрут 4. Один день: Хуайхай → Нанкинская → Бунд → Юйюань** — [leva_cheng](https://www.instagram.com/p/DeT6ZdajPAK/)
+
+1. 12:00 — метро линия 13, станция Middle Huaihai Road (淮海中路站): HAUS NOWHERE, Matcha Wang, STAPLE, Pane → [[#Шопинг по районам]]
+2. 15:00 — обед в 喜家德 `пельмени` → [[#Обеды и ужины]]
+3. 16:00 — метро линия 13 до West Nanjing Road (南京西路站), выход 11: Louis Vuitton «The Louis» и Starbucks Reserve → [[#Цзинъань]]
+4. 17:00 — пешком на Нанкинскую улицу: M&M's World, LEGO, клубника в карамели → [[#Бунд и Нанкинская улица]]
+5. 18:00 — Бунд, огни небоскрёбов
+6. 20:00 — по набережной до Старого города Юйюань
+
+`для нас: начать после дневного сна. Огни в декабре зажигаются раньше — Бунд около 17:00. Юйюань в 20:00 — уже отбой, оставить на отдельное утро → [[#Старый город: Юйюань]]`
+
 ## Не едем
 
 - ❌ **Wangxian Valley** (望仙谷) — «древняя» деревня в бывшем карьере, провинция Цзянси. ~4,5 ч дороги в одну сторону, нужна ночёвка — [lenacheprakova](https://www.instagram.com/p/DXEINDfiEzG/)
@@ -864,6 +875,7 @@
 - **Sloopy Gin** — кафе-пекарня, пончики с джемом, популярное место, бывает очередь · 425 Yanping Rd, 1 этаж, 104, Цзинъань, `延平路425号1楼104号底商` — [svoi.shanghai](https://www.instagram.com/p/DfeoK5hx0Al/)
 - **Огромные моти у сада Юйюань** — готовые или на заказ, свой вариант. Без названия, неприметная точка с **синей вывеской** · метро Yuyuan Garden, выход 3 → пройти в арку и идти прямо по главной улице, мимо лавок, никуда не сворачивая: слева пагоды, справа ларьки с едой → в самом конце, на углу базара справа ⚠️ `адреса нет, только описание дороги` — [tumanova_photo](https://www.instagram.com/p/DeCjWKwNFsz/)
 - **I'm snack** — снеки и шоколад · Huaihai Middle Rd 245
+- **Клубника в карамели** (冰糖草莓, 糖葫芦) — уличная сладость на Нанкинской улице `ребёнку не давать: твёрдая карамель, легко подавиться` — [leva_cheng](https://www.instagram.com/p/DeT6ZdajPAK/)
 - Кондитерская «с зелёными пакетами» ⚠️ `название неизвестно` — [dm.istomin_](https://www.instagram.com/p/DdTBJWxu8bo/)
 
 ## Кофе
@@ -1005,6 +1017,7 @@
 - **Masonprince** — уличная мода, магазин с «огненным» и «ледяным» этажами · 528 Huaihai Middle Rd ⚠️ `данные 06.2024` — [sww.sh.gov.cn](https://en.sww.sh.gov.cn/2024-06/06/c_426820.htm)
 - **Harmay** — косметика и парфюмерия · 55 Wukang Rd, у Anfu Rd `переехал с Anfu Rd в июле 2026, старые гиды ведут не туда` — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - ТЦ **IAPM** — рядом с Huaihai Road
+- **STAPLE** — нью-йоркский стритвир с голубем на логотипе, первый магазин за пределами Нью-Йорка, открыт 30.10.2025 · 538 Huaihai Middle Rd, `淮海中路538号` — [leva_cheng](https://www.instagram.com/p/DeT6ZdajPAK/), [SmartShanghai](https://www.smartshanghai.com/venue/34426/staple_huaihai_zhong_lu)
 
 **Синьтяньди и Тяньцзыфан**
 
@@ -1015,6 +1028,7 @@
 
 - **White Rabbit** — конфеты «Белый кролик» и мороженое за 8 ¥ · Nanjing Road
 - **M&M's World** — Nanjing Road · можно сделать персональные M&M's — хороший сувенир — [patipaco](https://www.instagram.com/p/DdOkz6-yaMt/)
+- **LEGO Store People's Square** — флагман LEGO: модели из миллионов деталей, в том числе Восточная жемчужина и панорама Шанхая `ребёнку посмотреть` · ТЦ Shimao Festival City, 1 этаж, 829 East Nanjing Rd, `南京东路829号` ⚠️ `адрес по SmartShanghai, сверить в Amap` — [leva_cheng](https://www.instagram.com/p/DeT6ZdajPAK/), [LEGO](https://www.lego.com/aboutus/news/2019/october/lego-store-peoples-square), [SmartShanghai](https://www.smartshanghai.com/venue/16997/lego_flagship_shanghai_shimao_festival_city)
 
 **Луцзяцзуй**
 
