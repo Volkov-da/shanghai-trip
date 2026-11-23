@@ -590,7 +590,7 @@
 	- Вокруг — **парк скульптур Цзинъань**: бесплатный, ровные дорожки, удобно для сна в коляске ⚠️ `часы работы проверить`
 	- [Nomado](https://www.nomadotravel.app/en/attractions/shanghai-natural-history-museum)
 - **Храм Цзинъань** — 50 ¥, до 17:00 · с малышом: ✅ · внутри многолюдно — смотреть снаружи бесплатно — [leva_cheng](https://www.instagram.com/p/De9th_AjARp/)
-- **Starbucks Reserve Roastery** — с малышом: ✅ · будни
+- **Starbucks Reserve Roastery** (星巴克臻选上海烘焙工坊) — видно, как обжаривают кофе · `南京西路789号` · с малышом: ✅ · будни — [patipaco](https://www.instagram.com/p/DdOkz6-yaMt/)
 - **Louis Vuitton «The Louis»** — бесплатная выставка Visionary Journeys в здании-корабле напротив Starbucks Reserve · ежедневно 10:00–22:00, до середины 2027 · в Amap: `LV路易威登(兴业太古汇专卖店)`
 	- **Регистрация** через WeChat: мини-программа `我的专属LV路易威登` → Visionary Journeys `非凡之旅` → `展览` (выставка) → дата, личные данные → QR-код на вход. В праздники регистрироваться заранее обязательно — [adelya_711](https://www.instagram.com/p/DeFSt0ARUdp/)
 	- ⚠️ У нас WeChat нет `проверить, пускают ли без регистрации в будни, или зарегистрироваться через знакомых с WeChat`
@@ -609,6 +609,7 @@
 **Достопримечательности**
 
 - **Wukang Road, Anfu Road** — бесплатно · с малышом: коляска ✅ · утро
+- **Wukang Mansion** (武康大楼) — дом-«утюг», одна из главных фотолокаций · `淮海中路1850号` · бесплатно, снаружи — [patipaco](https://www.instagram.com/p/DdOkz6-yaMt/)
 	- В декабре — рождественский декор в кафе и у старых вилл, улица в платанах — [skyewalkhangzhou](https://www.instagram.com/p/DeuE3DeJjmn/)
 - **Магнитики с фото** — обязательно. В Wukang Road Tourist Information Centre делают фото и печатают из него магнит · 393 Wukang Rd `напротив магазина Subdued` · 9:00–17:00, в выходные и праздники до 20:30 — [suhadawang](https://www.instagram.com/p/Dcu9IRcBXji/)
 - **HAUS NOWHERE** — пространство Gentle Monster с роботизированной «таксой», кафе Nudake, Tamburins, галерея на 2 этаже · 798–812 Huaihai Middle Rd — [arischenka.m](https://www.instagram.com/p/Dd69iUnPM2n/)
@@ -869,7 +870,7 @@
 
 - **ALOHA COFFEE** — кофе-лапша · Xiangyang South Rd
 - **CUBIC 3** — кофе в стакане −86 °C · Yongkang Rd
-- **13 de Marzo** — кофе с мишкой на стаканчике · Anfu Rd 322 `по отзывам, кофе так себе — ради фото`
+- **13 de Marzo** — кофе с мишкой на стаканчике · Anfu Rd 322 `по отзывам, кофе так себе — ради фото`. Рядом пространство бренда с огромными мишками — [patipaco](https://www.instagram.com/p/DdOkz6-yaMt/)
 - **兔月屋** — кафе с живыми кроликами · Changle Village
 - **Starbucks Reserve Roastery** — самая большая обжарочная Starbucks · Nanjing West Rd
 - **Holiland Travel** — кофе с видом на Восточную жемчужину · 168 Lujiazui West Rd
@@ -995,7 +996,7 @@
 **Бунд и Нанкинская улица**
 
 - **White Rabbit** — конфеты «Белый кролик» и мороженое за 8 ¥ · Nanjing Road
-- **M&M's World** — Nanjing Road
+- **M&M's World** — Nanjing Road · можно сделать персональные M&M's — хороший сувенир — [patipaco](https://www.instagram.com/p/DdOkz6-yaMt/)
 
 **Луцзяцзуй**
 
