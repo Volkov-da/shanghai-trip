@@ -19,7 +19,7 @@
 6. [[#Еда]]
 	- [[#Как есть с малышом]] · [[#Как искать еду]] · [[#Завтраки]] · [[#Выпечка и сладости]] · [[#Кофе]] · [[#Чай]] · [[#Обеды и ужины]]
 7. [[#Шопинг]]
-	- [[#Tax-free]] · [[#Шопинг по районам]] · [[#Популярные бренды: дополнительно]] · [[#Детские концепт-сторы]]
+	- [[#Tax-free]] · [[#Шопинг по районам]] · [[#Популярные бренды: дополнительно]] · [[#Детские концепт-сторы]] · [[#Книжные магазины]]
 8. [[#На месте]]
 	- [[#Китайские слова]] · [[#Детские товары]] · [[#Погода и воздух]] · [[#Клиники]] · [[#Безопасность и мошенники]]
 9. [[#Источники]]
@@ -553,7 +553,7 @@
 	- ~160 ¥, малыши до 1 м бесплатно. 9:00–18:00, на визит ~2 ч, коляска проходит везде
 	- [TRVLOGUE](https://www.trvlogue.com/en/shanghai-aquarium-tickets-2026)
 - **Shanghai Tower, 118 этаж** — 180 ¥ · с малышом: лифт ✅ · ясный день
-	- на 52 этаже книжный и кофейня: кофе ~35–55 ¥, по чеку проходите к окнам, **есть детская зона** — вид как со смотровой, но за цену напитка; ещё вариант — кафе People's Coffee ⚠️ `уточнить здание`. На 119 этаже людей меньше, чем на 118. На входе регистрация по паспорту — [YouTube](https://www.youtube.com/watch?v=rLlhQdO5AfY), [YouTube](https://www.youtube.com/watch?v=o3h_OZvSXkg), [TRVLOGUE](https://www.trvlogue.com/en/shanghai-tower-tickets-guide)
+	- на 52 этаже книжный и кофейня: кофе ~35–55 ¥, по чеку проходите к окнам, **есть детская зона** — вид как со смотровой, но за цену напитка ⚠️ `возможно, нужна бронь в WeChat «世纪朵云»`; ещё вариант — кафе People's Coffee ⚠️ `уточнить здание`. На 119 этаже людей меньше, чем на 118. На входе регистрация по паспорту — [YouTube](https://www.youtube.com/watch?v=rLlhQdO5AfY), [YouTube](https://www.youtube.com/watch?v=o3h_OZvSXkg), [TRVLOGUE](https://www.trvlogue.com/en/shanghai-tower-tickets-guide)
 - **Набережная Пудуна** — бесплатно · с малышом: коляска ✅ · с океанариумом
 - **Круглый пешеходный мост Луцзяцзуй** — вид на Восточную жемчужину
 
@@ -1037,6 +1037,53 @@
 
 - **Bund Finance Center (BFC)** — Fine Little Home; Read & Social: детские книги на английском и игрушки Муми-троллей ⚠️ `данные гида 12.2025` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
 
+## Книжные магазины
+
+>[!note] Красивые и необычные книжные. Проверено 23.11.2026, часы работы почти нигде не указаны — смотреть в Amap
+
+**Бунд и Нанкинская улица: улица Фучжоу** (福州路) `«книжная улица», три магазина рядом, 5–10 мин от Бунда · метро East Nanjing Rd, линии 2 и 10`
+
+- **Foreign Language Bookstore** (上海外文书店) — с 1950 года, историческое здание из красного кирпича. 4 этажа, 50–60 тыс. книг на 35 языках: романы, путеводители, учебники китайского. 4 этаж — манга, лайт-новеллы, аниме-сувениры · 390 Fuzhou Rd, `福州路390号` — [jennaisblonde](https://www.instagram.com/p/DgCuSiTq4LN/), [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
+- **Shanghai Book City** (上海书城) — 7 этажей, обновлён в 2023, фасад в виде стопки книг, вечером светится · 465 Fuzhou Rd, `福州路465号` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
+- **Baixin Books** (百新书店) — основан в 1912, после реконструкции 2024: книги, канцелярия, выставки, кафе, пластинки · 620 Fuzhou Rd, `福州路620号` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
+
+**Северный Бунд, Хункоу**
+
+- **Hoshu Superyacht** (虹书舫) — книжный в форме яхты на реке Сучжоу, открыт в 2026: классика мировой литературы, полка нобелевских лауреатов, кафе · у моста Вайбайду ⚠️ `точный адрес искать в Amap` `рядом утка 四季民福` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
+- **JIC Books** (建投书局) — вид на Хуанпу, старинный читальный зал, книжный о биографиях · 18 Gongping Rd, корпус 8, `公平路18号8号楼` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
+
+**Луцзяцзуй**
+
+- **Duoyun Books** (朵云书院) — самый высокий книжный Шанхая, 52 этаж Shanghai Tower, 239 м, есть детская зона → [[#Луцзяцзуй, Пудун]]
+
+**Цяньтань, Пудун** `рядом детские магазины Crystal Plaza → [[#Детские концепт-сторы]]`
+
+- **Tsutaya Books** (茑屋书店) — японская сеть: стеклянные стены, деревянные полки, свет через крышу, кофе · Taikoo Li Qiantan, Alley 500 Dongyu Rd — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
+- **Kubrick** (库布里克书店) — у кинотеатра, книги о кино и литература, большие окна, кофе · Taikoo Li Qiantan, Stone Zone, 3 этаж — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260422/c2ff0ece50d940838a35422c9629e311.html)
+
+**French Concession**
+
+- **Film Books** (FILM电影时光书店) — испанская вилла начала XX века с тройной аркой, популярное место для фото, 600+ книг о кино · 322 Anfu Rd, 1 этаж `то же здание, что Adidas Originals` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
+- **Dayin Bookmall** (大隐书局) — в здании Wukang, китайский интерьер: тёплый свет, деревянная мебель · 1834-1 Huaihai Middle Rd, напротив дома-музея Сун Цинлин — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
+- **Sinan Books** (思南书局) — 517 Fuxing Middle Rd, у Sinan Mansions · 10:00–21:30 ⚠️ `данные 2020`. У сети есть поэтический книжный в бывшей русской православной церкви на Gaolan Rd ⚠️ `работает ли — проверить` — [SmartShanghai](https://www.smartshanghai.com/venue/15360/sinan_books_fuxing_zhong_lu)
+
+**Набережная Хуанпу: Power Station of Art**
+
+- **Dododo book** (对对对书店) — круглые книжные полки дизайнера Matali Crasset, искусство, архитектура, дизайн · 678 Miaojiang Rd, 1 этаж — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260422/c2ff0ece50d940838a35422c9629e311.html)
+
+**Сюйцзяхуэй**
+
+- **Zikawei Library** (徐家汇书院) — библиотека, детская читальная зона → [[#Сюйцзяхуэй и West Bund]]
+
+**Миньхан**
+
+- **Light Space Xinhua** (新华文创·光的空间) — по проекту Тадао Андо: зал-«яйцо», звёздный купол, спиральная лестница, сквозные полки · ТЦ Aegean Place, 7 этаж, 1588 Wuzhong Rd, `吴中路1588号爱琴海购物公园7层` · 10:00–22:00 · метро Longbai Xincun ⚠️ `данные 2023` — [China Daily](https://govt.chinadaily.com.cn/s/202306/13/WS64882ed4498ea274927bf599/light-space-xinhua-bookstore-shanghai.html), [Time Out](https://www.timeoutshanghai.com/venue/Books-Bookshops/62405/Lightspace-Xinhua-Bookstore.html)
+
+**Далеко**
+
+- **Zhongshuge** (钟书阁) — фасад из стекла с текстами на 20+ языках, стеклянный пол, готические арки, «звёздный» потолок · Сунцзян, Thames Town, Alley 900 North Sanxin Rd. Есть магазин в Сюйхуэе, в Цзинъане закрыт ⚠️ `адрес Сюйхуэя искать в Amap` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html), [Бэньдибао](https://sh.bendibao.com/news/2025623/298409.shtm)
+- **Yuxin Bookstore** → [[#За городом и далеко]]
+
 # На месте
 
 ## Китайские слова
@@ -1148,4 +1195,5 @@
 - Детские места: [elena_y2405](https://www.instagram.com/p/DWCBC0nEkG3/), [danielrhr](https://www.instagram.com/p/DSxAOhWEWB5/), [tasteofchina.th](https://www.instagram.com/p/DVm0D7cEoQP/?img_index=1), [mariakadyrova_shanghai](https://www.instagram.com/p/DUat_6NDFuY/), [SmartShanghai](https://www.smartshanghai.com/articles/kids-and-family/2026-guide-kids-indoor-activities-for-rainy-days)
 - Необычные места: [sanyu_ch](https://www.instagram.com/p/DS1p5KAEo9u/?img_index=1), [polinaloginovaa](https://www.instagram.com/p/Dcnny99jdXK/?img_index=1), [YouTube](https://www.youtube.com/watch?v=rLlhQdO5AfY)
 - Детские концепт-сторы: [lovealena_](https://www.instagram.com/p/Df_14pHsCmG/), [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
+- Книжные: [jennaisblonde](https://www.instagram.com/p/DgCuSiTq4LN/), [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
 - Подарки и магазины: [sanyu_ch](https://www.instagram.com/p/DIbpx3utpOu/?img_index=1)
