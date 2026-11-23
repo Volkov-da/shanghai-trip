@@ -977,7 +977,7 @@
 
 - **Pane** — обувь · Huaihai Middle Rd 523. Ещё флагман на Yongyuan Rd, Цзинъань ⚠️ `номер дома искать в Amap` — [alena_muteva](https://www.instagram.com/p/DasuifvKdp5/), [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - **BLACKHEAD** (黑头) — местный бренд. Флагман с гигантской металлической змеёй — Huaihai Middle Rd 523. Ещё: Xintiandi Plaza, Xintiandi Fashion, Yuyuan Rd 1173, ТЦ Réel B1 — [alena_muteva](https://www.instagram.com/p/DZ4NQ-xMt6u/)
-- **MUVA** — кожаные сумки, можно собрать под себя, втрое дешевле, чем в России · TX Huaihai — [mariyapavv](https://www.instagram.com/p/DcWcCgYqZpZ/)
+- **MUVA** — кожаные сумки, можно собрать под себя, втрое дешевле, чем в России. Игривые винтажные модели и необычные подвески · TX Huaihai — [mariyapavv](https://www.instagram.com/p/DcWcCgYqZpZ/), [elizavetachaika](https://www.instagram.com/p/DfYy0M3qZ4E/)
 - **Niko and...** — японский лайфстайл, три этажа · Huaihai Rd
 - **All your colors** · Xiangyang South Rd 259 — [alena_muteva](https://www.instagram.com/p/Dcgg2JpM2Kp/)
 - Магазин сапог, очков и рюкзаков · Wulumuqi Middle Rd 336
@@ -1030,7 +1030,7 @@
 **French Concession и Хуайхай-роуд**
 
 - **ICICLE** (之禾) — китайский бренд одежды из натуральных тканей, средне-премиум. Главное место — **ICCF Garden Store**: две отреставрированные виллы 1920-х в саду, внутри магазины ICICLE и CARVEN, ресторан SILEX, галерея, книжный и кафе · 2 Hengshan Rd, Сюйхуэй, `衡山路2号` · 10:00–21:00. Ещё: ТЦ Super Brand Mall, 3 этаж (Луцзяцзуй); ТЦ Shimao на Нанкинской улице — [alena_muteva](https://www.instagram.com/p/DfZb3CzOha5/), [ICICLE](https://eu.icicle.com/en/storelocator/iccf-garden)
-- **Songmont** — кожаные сумки, китайский бренд · 817–821 Huaihai Middle Rd, у Maoming South Rd `тот же квартал, что HAUS NOWHERE и Pane` — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai), [inst](https://www.instagram.com/p/DecMWSYS34_/)
+- **Songmont** — кожаные сумки, китайский бренд. По словам блогера, Бернар Арно купил в бутике сразу две сумки · 817–821 Huaihai Middle Rd, у Maoming South Rd `тот же квартал, что HAUS NOWHERE и Pane` — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai), [inst](https://www.instagram.com/p/DecMWSYS34_/), [elizavetachaika](https://www.instagram.com/p/DfYy0M3qZ4E/)
 - **to summer** (观夏) — ароматы · 111 Hunan Rd, у Wukang Rd — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - **Labelhood House** — мультибренд китайских дизайнеров: одежда, обувь, украшения · 796 Julu Rd, у Changshu Rd — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - **Hitable** — керамическая посуда · 214 Fumin Rd, у Julu Rd — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
@@ -1070,6 +1070,7 @@
 
 **Адрес уточнить в Amap**
 
+- **ECOdaY** — китайский бренд сумок: мировые тренды со своей изюминкой, плетёные и замшевые тоуты, хобо. По словам блогера, цены до ~250 $; в официальном магазине на JD — ~99–439 ¥ ⚠️ `офлайн-магазин в Шанхае не нашёлся — искать в Amap или покупать на Tmall/JD` — [elizavetachaika](https://www.instagram.com/p/DfYy0M3qZ4E/), [Maigoo](https://www.maigoo.com/brand/product_4231451.html)
 - **好特卖 HotMaxx** — сеть дисконтеров: снеки, напитки, косметика со скидкой (часто с коротким сроком годности) и отдел **IP 盲盒** — блайнд-боксы и фигурки дешевле, чем в фирменных магазинах. По словам автора, «зашла за одной игрушкой, вышла с пятью пакетами»: сувениры друзьям, игрушки, коробки-сюрпризы · в Шанхае около сотни магазинов, обычно на B1 или 2 этаже ТЦ — ближайший искать в Amap по `好特卖` ⚠️ `в 2023 в сети находили поддельную косметику — косметику здесь лучше не брать` — [alexandra.dudina](https://www.instagram.com/p/DgCJ5TcKNEd/), [Sina](https://t.cj.sina.com.cn/articles/view/2652921813/9e205fd5001018ld0), [Wenhui](https://i.ifeng.com/c/8SzgdeDO7Od), [Winshang](https://m.winshang.com/news731327.html)
 - **Old Order** — модные кроссовки, основан в 2019, много моделей из разных материалов и в разных стилях, хит — SKATER-001 ⚠️ `адрес в Шанхае не нашёлся, искать в Amap` — [elizavetachaika](https://www.instagram.com/p/Df7qoTnKNOa/), [minaeva.anna](https://www.instagram.com/p/DY5ATy5tCxL/), [old-order.com](https://old-order.com/pages/about-us)
 - **Ao Yes** (凹是) — шанхайский бренд в «новом китайском» стиле: современная одежда с восточными мотивами, коллаборации с Zara, Disney и Nike ⚠️ `магазин в Шанхае не нашёлся, искать в Amap` — [elizavetachaika](https://www.instagram.com/p/DehRQ_iqwnX/), [SSENSE](https://www.ssense.com/en-qa/women/designers/ao-yes), [Jing Daily](https://jingdaily.com/posts/meet-ao-yes-the-brand-leading-neo-chinese-style)
