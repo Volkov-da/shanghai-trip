@@ -600,7 +600,7 @@
 - **Mini Mars Kids Club** — игровые для малышей, 5 адресов · в том числе Цзинъань · по желанию
 - Игровая зона в Jing'an Kerry Centre
 
-**Шопинг:** ТЦ HKRI Taikoo Hui, Jing'an Kerry Centre → [[#Шопинг по районам]]
+**Шопинг:** улица Юнъюань `локальные бренды, Pane`, ТЦ HKRI Taikoo Hui, Jing'an Kerry Centre → [[#Шопинг по районам]]
 
 **Еда рядом:** Simian Tai, Blossom `Plaza 66`, 喜家德, Bottega, 金犟, Bizy Boy, Barbe à Papa → [[#Еда]]
 
@@ -1004,7 +1004,7 @@
 
 ![[_img/huaihai_shopping_map.jpg|600]]
 
-- **Pane** — обувь · Huaihai Middle Rd 523. Ещё флагман на Yongyuan Rd, Цзинъань ⚠️ `номер дома искать в Amap` — [alena_muteva](https://www.instagram.com/p/DasuifvKdp5/), [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
+- **Pane** — обувь · Huaihai Middle Rd 523. Ещё первый флагман — 22 Yongyuan Rd, Цзинъань → улица Юнъюань — [alena_muteva](https://www.instagram.com/p/DasuifvKdp5/), [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - **BLACKHEAD** (黑头) — местный бренд. Флагман с гигантской металлической змеёй — Huaihai Middle Rd 523. Ещё: Xintiandi Plaza, Xintiandi Fashion, Yuyuan Rd 1173, ТЦ Réel B1 — [alena_muteva](https://www.instagram.com/p/DZ4NQ-xMt6u/)
 - **MUVA** — кожаные сумки, можно собрать под себя, втрое дешевле, чем в России. Игривые винтажные модели и необычные подвески · TX Huaihai — [mariyapavv](https://www.instagram.com/p/DcWcCgYqZpZ/), [elizavetachaika](https://www.instagram.com/p/DfYy0M3qZ4E/)
 - **Niko and...** — японский лайфстайл, три этажа · Huaihai Rd
@@ -1037,6 +1037,12 @@
 **Цзинъань**
 
 - ТЦ **HKRI Taikoo Hui**, **Jing'an Kerry Centre**
+- **Улица Юнъюань** (永源路, Yongyuan Rd) — 500 м между West Nanjing Rd и Yuyuan Rd, 5 мин от метро Jing'an Temple. Первые магазины и флагманы локальных брендов, поп-апы, газон посередине. По словам блогера, лучше потратить время сюда, а не на Zara и аутлеты ✅
+	- **Pane** — первый флагман бренда · 22 Yongyuan Rd
+	- **Conceive by Cotemp** — первый офлайн-флагман китайского бренда Cotemp, вещи в основном 1 000–2 000 ¥ (135–270 €)
+	- Ещё: Onitsuka Tiger, Team China, теннисный HEAD ⚠️ `HEAD — по кадрам видео`
+	- `в комментариях: в Pane стояли 30 мин, очередь бывает в выходные во второй половине дня и в праздники; одежда на любителя, футболки «по 8 тыс. ₽»`
+	- Источники: [meewmoore](https://www.instagram.com/p/DeMk4VdPRDV/), [правительство Шанхая](https://english.shanghai.gov.cn/en-FirstStores/20260128/7272bffab0814ae6adf3cb19cf4f578a.html), [City News Service](https://www.citynewsservice.cn/service/dk4xernz), [Monocle](https://monocle.com/fashion/where-to-shop-in-shanghai-15-retailers-for-fashion-furniture-and-more/). Проверено 23.11.2026
 
 **Запад**
 
@@ -1047,7 +1053,8 @@
 
 - **Gull** — одежда
 - **ZZER** — винтажные люксовые сумки ⚠️ `нужно приложение с китайским номером, оплата Alipay`
-- ⚠️ Onitsuka Tiger и магазин на Kangding Rd 358 — адреса и описания неполные
+- **Onitsuka Tiger** — есть на улице Юнъюань, Цзинъань
+- ⚠️ Магазин на Kangding Rd 358 — адрес и описание неполные
 - **Old Shanghai Snowflake** (老上海雪花膏) — традиционный крем, хороший недорогой подарок
 - **Donguri Republic** — магазин студии Ghibli
 - **Farmer Bob** — дизайнерские игрушки, 3-метровая скульптура
