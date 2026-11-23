@@ -1029,6 +1029,7 @@
 
 **French Concession и Хуайхай-роуд**
 
+- **ICICLE** (之禾) — китайский бренд одежды из натуральных тканей, средне-премиум. Главное место — **ICCF Garden Store**: две отреставрированные виллы 1920-х в саду, внутри магазины ICICLE и CARVEN, ресторан SILEX, галерея, книжный и кафе · 2 Hengshan Rd, Сюйхуэй, `衡山路2号` · 10:00–21:00. Ещё: ТЦ Super Brand Mall, 3 этаж (Луцзяцзуй); ТЦ Shimao на Нанкинской улице — [alena_muteva](https://www.instagram.com/p/DfZb3CzOha5/), [ICICLE](https://eu.icicle.com/en/storelocator/iccf-garden)
 - **Songmont** — кожаные сумки, китайский бренд · 817–821 Huaihai Middle Rd, у Maoming South Rd `тот же квартал, что HAUS NOWHERE и Pane` — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai), [inst](https://www.instagram.com/p/DecMWSYS34_/)
 - **to summer** (观夏) — ароматы · 111 Hunan Rd, у Wukang Rd — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - **Labelhood House** — мультибренд китайских дизайнеров: одежда, обувь, украшения · 796 Julu Rd, у Changshu Rd — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
