@@ -1052,6 +1052,19 @@
 
 - **BENLAI** (本来) `аналог Uniqlo` — базовая одежда из технологичных тканей: дышащих, быстросохнущих, непромокаемых, немнущихся. Есть детская линия · ТЦ 1000 Trees (天安千树), уровень L, 600 Moganshan Rd — [elenaotuk_](https://www.instagram.com/p/DdEaRJZtobO/), [Winshang](https://m.winshang.com/news734056.html). ⚠️ `магазин в Шанхае не один, ближайший к жилью искать в Amap`
 
+**Местные бренды, о которых мало пишут русские блогеры**
+
+>[!note] **Коротко** — [pospelife](https://www.instagram.com/p/DfUKxQXoI-Z/), проверено 23.11.2026
+> 1. **Urban Revivo** — китайский масс-маркет уровня Zara, автор называет его «главной любовью»
+> 2. **W.Management, Basement FG, ONE MOMENT** — местные «складские» магазины молодёжной женской одежды по образцу Brandy Melville: огромные залы, вещи разложены по цветам, новинки каждую неделю. Стиль — Y2K, американский ретро, «дерзкая» девичья мода
+> 3. Цены по словам автора: W.Management и Basement FG — стритвир и базовые вещи **~60–300 ¥** (~8–40 €); ONE MOMENT — средний сегмент, платья и верхняя одежда **~400–800 ¥** (~55–110 €)
+> 4. Три из четырёх — на Хуайхай-роуд и рядом: Urban Revivo (688), ONE MOMENT (918), Basement FG (Xinle Rd) — можно обойти за одну прогулку. W.Management — на Нанкинской улице
+
+- **Urban Revivo** (UR) — флагман «Urban Theatre», проект бюро Jakob + MacFarlane · 688 Huaihai Middle Rd, 1 этаж, `淮海中路688号华狮688广场1层` · 10:00–22:00 ⚠️ `данные SmartShanghai не обновлялись, проверить в Amap` — [SmartShanghai](https://www.smartshanghai.com/venue/19881/urban_revivo_joffre_688), [ArchDaily](https://www.archdaily.com/974595/urban-revivo-store-jakob-plus-macfarlane-architects)
+- **ONE MOMENT** (OM) — основан в Шанхае в 2023, ретро и «милые» детали: банты, кружево, оборки · флагман 1 200 м² на 3 этажах в ТЦ Parkson, 918 Huaihai Middle Rd, `淮海中路918号 淮海百盛`. Ещё: Gate M, West Bund Dream Center — [Winshang](https://m.winshang.com/news738801.html), [Winshang](https://m.winshang.com/news735285.html)
+- **Basement FG** (BF) — пекинский бренд, американский стритвир и oversize, размеры свободнее, чем у Brandy Melville. Магазин в особняке 1932 года, когда-то связанном с Ду Юэшэном · 82 Xinle Rd, у Xiangyang North Rd, `新乐路82号` · пн–пт 11:00–21:30, сб–вс 11:00–22:00 ⚠️ `данные 2024` — [SmartShanghai](https://www.smartshanghai.com/venue/32387/basement_fg), [The Paper](https://m.thepaper.cn/newsDetail_forward_33408414)
+- **W.Management** (WM) — из Нинбо/Ханчжоу, основан в 2023, «сладко-дерзкий» стиль, размеры S, M, L и свободный F · Нанкинская улица ⚠️ `точный адрес искать в Amap` — [36Kr](https://eu.36kr.com/zh/p/3854347434398980), [The Paper](https://m.thepaper.cn/newsDetail_forward_33408414)
+
 **Адрес уточнить в Amap**
 
 - **好特卖 HotMaxx** — сеть дисконтеров: снеки, напитки, косметика со скидкой (часто с коротким сроком годности) и отдел **IP 盲盒** — блайнд-боксы и фигурки дешевле, чем в фирменных магазинах. По словам автора, «зашла за одной игрушкой, вышла с пятью пакетами»: сувениры друзьям, игрушки, коробки-сюрпризы · в Шанхае около сотни магазинов, обычно на B1 или 2 этаже ТЦ — ближайший искать в Amap по `好特卖` ⚠️ `в 2023 в сети находили поддельную косметику — косметику здесь лучше не брать` — [alexandra.dudina](https://www.instagram.com/p/DgCJ5TcKNEd/), [Sina](https://t.cj.sina.com.cn/articles/view/2652921813/9e205fd5001018ld0), [Wenhui](https://i.ifeng.com/c/8SzgdeDO7Od), [Winshang](https://m.winshang.com/news731327.html)
