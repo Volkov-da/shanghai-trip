@@ -597,6 +597,7 @@
 - **Набережная Пудуна** — бесплатно · с малышом: коляска ✅ · с океанариумом
 	- Вдоль реки идёт велодорожка Pudong Binjiang East Bund Cycling Route, на всю набережную. Старт — метро Xiepu Road, линия 14, выход 4. Прокатные велосипеды по QR без детского кресла `с малышом — пешком с коляской` — [sveta.zhadambaeva](https://www.instagram.com/p/DgcZc7hyibx/) · 09.12.2026
 - **Круглый пешеходный мост Луцзяцзуй** — вид на Восточную жемчужину
+- **Парк Lujiazui Central Green** (陆家嘴中心绿地) — газоны и пруд среди небоскрёбов, «как Центральный парк в Нью-Йорке», тихо · бесплатно · с малышом: коляска ✅, место для дневного сна — [zatoneckuchno](https://www.instagram.com/p/DgJ00TZR35r/) · 09.12.2026
 
 **Для детей**
 
@@ -911,7 +912,7 @@
 - Основной завтрак — в жилье, см. [[#Как есть с малышом]]
 - **Money Shops** — сеть, европейский завтрак до 17:00, бенедикт с лососем · Yongkang Rd 75 — [hannaabond](https://www.instagram.com/p/DUZkfzgCLd6/?img_index=1)
 - **Bizy Boy** — воскресные завтраки · Yuyuan Rd 546
-- **FINE Pancake & Canteen** — «лучшие панкейки в Шанхае» `адрес в Amap`
+- **FINE Pancake & Canteen** — «лучшие панкейки в Шанхае», маленькое уютное кафе `адрес в Amap` — [zatoneckuchno](https://www.instagram.com/p/DgJ00TZR35r/)
 - **Papito Pancakes** (可丽饼) — блины-крепы со сладкими и несладкими начинками, любят и местные, и туристы, хорошо для позднего завтрака — [pelkhan](https://www.instagram.com/p/DegL-ngtocz/) `данные 10.2026`
 	- French Concession: 1035 Changle Rd, `长乐路1035号` · 8:00–22:00
 	- Нанкинская улица: 340 East Nanjing Rd, `南京东路340号` · 9:00–22:00
