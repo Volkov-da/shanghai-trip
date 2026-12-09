@@ -1134,6 +1134,7 @@
 **Бунд и Нанкинская улица**
 
 - **Pop Mart** — игрушки и blind box, два флагмана: HY Plaza, 288 East Nanjing Rd · Shimao Festival City, 829 East Nanjing Rd — [правительство Шанхая](https://english.shanghai.gov.cn/en-TrendyStores/20251205/c6eb98d2b2224f2dbd4d009ac0a5d040.html)
+- **Hirono** (小野) — первый в мире магазин персонажа Pop Mart, «аптека для настроения»: фигурки и blind box, одежда, украшения, пледы, кофе, небольшая выставка · ТЦ 中环广场 (Shanghai Central Plaza), Huaihai Middle Rd ⚠️ `точный адрес и этаж — в Amap по «Hirono小野 中环广场»` — [nanakang___](https://www.instagram.com/p/DfwcxeigFT7/), [Цземянь](https://m.jiemian.com/article/12383575.html) · 09.12.2026
 - **Huawei** — глобальный флагман в историческом здании Hardoon на East Nanjing Rd — [City News Service](https://www.citynewsservice.cn/articles/xm5gb0rk)
 - **Anta** (安踏) — крупнейший китайский спортивный бренд, кроссовки для спорта и на каждый день · флагман на пешеходной East Nanjing Rd ⚠️ `номер дома искать в Amap`. Ещё: ANTAZERO на Wukang Rd, Anta Guanjun в ТЦ IAPM — [elizavetachaika](https://www.instagram.com/p/Df7qoTnKNOa/), [Frame](https://frameweb.com/project/anta-flagship-store-shanghai), [IPE](https://wwwen.ipe.org.cn/GreenSupplyChain/BrandStoryDetail.aspx?id=104), [PRC](https://www.prc-magazine.com/gensler-partners-with-anta-official-sportwear-partner-of-the-beijing-winter-olympics/)
 
