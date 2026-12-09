@@ -541,7 +541,7 @@
 
 **Шопинг:** White Rabbit, M&M's World, LEGO → [[#Шопинг по районам]]
 
-**Еда рядом:** 四季民福 `утка, у моста Вайбайду`, Lailai Xiaolong, Yangzhou Fan Dian, Yong Feng Mian Guan, Shang Tang, Wagas, Mercato, 1886 German Auto Restaurant → [[#Еда]]
+**Еда рядом:** 四季民福 `утка, у моста Вайбайду`, Lailai Xiaolong, Yangzhou Fan Dian, Yong Feng Mian Guan, Shang Tang, Wagas, Mercato, 1886 German Auto Restaurant, WEI AI Buffet `безлимит, ребёнок бесплатно` → [[#Еда]]
 
 ## Народная площадь
 
@@ -988,6 +988,7 @@
 	- Чжанцзян, Пудун: Changtai Plaza, корпус A10, 2 этаж, 2901 Jinke Rd, `金科路2901号长泰广场A10座2层` · метро Jinke Rd (линия 2), выход 4, ~330 м · 11:00–14:30, 16:30–22:00 · очередь до 2 ч
 	- Хуайхай-роуд: 755 Huaihai Middle Rd, 5 этаж ⚠️ `данные 2022, работает ли — проверить`
 	- Источники: [bulya___](https://www.instagram.com/p/DgBr6fyMUly/), [lorastories_](https://www.instagram.com/p/DfzPSHRAfFJ/), [Ctrip](https://you.ctrip.com/food/2/24839791.html), [Dianping](https://m.dianping.com/discovery/617312424), [360 Map](https://m.map.360.cn/m/search/detail/pid=d74a1fc5c5b04f2d). Проверено 23.11.2026
+- **WEI AI Buffet** (味爱自助百汇, 宏伊国际广场店) — **безлимит** на 2 часа: лосось, суши, мясо для индивидуального хот-пота, закуски, десерты, напитки. Взрослый 149 ¥ (~20 €), дети 1,2–1,4 м — 80 ¥, **до 1,2 м — бесплатно**. Депозит 100 ¥, возвращают после визита; если оставить много недоеденного — могут удержать · Hongyi International Plaza, 299 East Nanjing Rd ⚠️ `цены из поста 07.2026` — [haihai_shanghai](https://www.instagram.com/p/Da8O48bMUlM/) · 09.12.2026
 
 **С детскими зонами**
 
