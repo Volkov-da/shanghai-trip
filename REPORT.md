@@ -1068,6 +1068,7 @@
 - **Masonprince** — уличная мода, магазин с «огненным» и «ледяным» этажами · 528 Huaihai Middle Rd ⚠️ `данные 06.2024` — [sww.sh.gov.cn](https://en.sww.sh.gov.cn/2024-06/06/c_426820.htm)
 - **Harmay** — косметика и парфюмерия · 55 Wukang Rd, у Anfu Rd `переехал с Anfu Rd в июле 2026, старые гиды ведут не туда` — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - ТЦ **IAPM** — рядом с Huaihai Road
+- **Big Gallery** — игрушки и сувениры на тему искусства: фигурки и blind box серий «Великие художники» и Museum Bandits, Фрида Кало, мягкие игрушки, магниты; ~29–299 ¥ · 595 Huaihai Middle Rd, `淮海中路595号` · метро Huaihai Middle Rd, линия 13, выход 1, или Jiaotong University, линия 11, выходы 6/7 — [my_shanghaidiary](https://www.instagram.com/p/DgWmsrMhxus/) · 09.12.2026
 - ТЦ **TX Huaihai** — местные бренды, которые раньше продавались только онлайн, независимые дизайнеры, стритвир; ходить без плана · 523 Huaihai Middle Rd → [[#French Concession и Хуайхай-роуд]] — [annimo.one](https://www.instagram.com/p/Dgj9JN4IKng/)
 - **STAPLE** — нью-йоркский стритвир с голубем на логотипе, первый магазин за пределами Нью-Йорка, открыт 30.10.2025 · 538 Huaihai Middle Rd, `淮海中路538号` — [leva_cheng](https://www.instagram.com/p/DeT6ZdajPAK/), [SmartShanghai](https://www.smartshanghai.com/venue/34426/staple_huaihai_zhong_lu)
 
