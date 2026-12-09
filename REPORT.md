@@ -554,6 +554,7 @@
 	- **Вход Пуси:** касса B1, 349 Zhongshan East 1st Rd, на набережной у East Nanjing Rd · метро East Nanjing Road, линия 2
 	- **Вход Пудун:** касса B1, 2789 Binjiang Ave, к югу от телебашни Oriental Pearl · метро Lujiazui
 	- ⚠️ Часы по источникам расходятся: 9:00–22:30 или зимой 9:30–21:30 `перепроверить перед поездкой`. Fast pass нет, в пик очередь до 10+ мин — проверено 21.11.2026, [TravelChinaGuide](https://www.travelchinaguide.com/attraction/shanghai/bund-sightseeing-tunnel.htm), [Waug](https://www.waug.com/en/activities/170125), [Pelago](https://www.pelago.com/en-AU/activity/po0acr2s5-china-shanghai-bund-sightseeing-tunnel-ticket-shanghai/)
+	- На кассе Пуси продают и комбо-билеты: тоннель + телебашня Oriental Pearl ⚠️ `цены на табло в видео не разобрать` — [dubovickaya](https://www.instagram.com/p/DgKXHxKzHeX/), 09.12.2026
 - **ТЦ с животными** в Bund Financial Center — котята и щенки
 
 **Шопинг:** White Rabbit, M&M's World, LEGO → [[#Шопинг по районам]]
