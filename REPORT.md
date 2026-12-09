@@ -619,7 +619,7 @@
 	- В декабре — рождественский декор в кафе и у старых вилл, улица в платанах — [skyewalkhangzhou](https://www.instagram.com/p/DeuE3DeJjmn/)
 - **Магнитики с фото** — обязательно. В Wukang Road Tourist Information Centre делают фото и печатают из него магнит · 393 Wukang Rd `напротив магазина Subdued` · 9:00–17:00, в выходные и праздники до 20:30 — [suhadawang](https://www.instagram.com/p/Dcu9IRcBXji/)
 - **HAUS NOWHERE** — пространство Gentle Monster с роботизированной «таксой», кафе Nudake, Tamburins, галерея на 2 этаже · 798–812 Huaihai Middle Rd — [arischenka.m](https://www.instagram.com/p/Dd69iUnPM2n/)
-- **TX Huaihai** (TX淮海) — ТЦ как арт-пространство: 7-метровый Лего-человечек и интерактивный магазин LEGO, где можно собрать свою игрушку ⚠️ `инсталляция временная, ноябрь 2026` · 523 Huaihai Middle Rd, там же Pane, BLACKHEAD и MUVA — [medvedveter](https://www.instagram.com/p/Df1zZWYtZhK/)
+- **TX Huaihai** (TX淮海) — ТЦ как арт-пространство: 7-метровый Лего-человечек и интерактивный магазин LEGO, где можно собрать свою игрушку ⚠️ `инсталляция временная, ноябрь 2026` · 523 Huaihai Middle Rd, `黄浦区淮海中路523号` · ~11:00–22:00, лучше вечером: атмосфера, фотозоны · там же Pane, BLACKHEAD и MUVA — [medvedveter](https://www.instagram.com/p/Df1zZWYtZhK/), [annimo.one](https://www.instagram.com/p/Dgj9JN4IKng/), [Travel of China](https://www.travelofchina.com/tx-huaihai-shanghai-guide/) · 09.12.2026
 
 **Для детей**
 
@@ -1031,6 +1031,7 @@
 - **Masonprince** — уличная мода, магазин с «огненным» и «ледяным» этажами · 528 Huaihai Middle Rd ⚠️ `данные 06.2024` — [sww.sh.gov.cn](https://en.sww.sh.gov.cn/2024-06/06/c_426820.htm)
 - **Harmay** — косметика и парфюмерия · 55 Wukang Rd, у Anfu Rd `переехал с Anfu Rd в июле 2026, старые гиды ведут не туда` — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - ТЦ **IAPM** — рядом с Huaihai Road
+- ТЦ **TX Huaihai** — местные бренды, которые раньше продавались только онлайн, независимые дизайнеры, стритвир; ходить без плана · 523 Huaihai Middle Rd → [[#French Concession и Хуайхай-роуд]] — [annimo.one](https://www.instagram.com/p/Dgj9JN4IKng/)
 - **STAPLE** — нью-йоркский стритвир с голубем на логотипе, первый магазин за пределами Нью-Йорка, открыт 30.10.2025 · 538 Huaihai Middle Rd, `淮海中路538号` — [leva_cheng](https://www.instagram.com/p/DeT6ZdajPAK/), [SmartShanghai](https://www.smartshanghai.com/venue/34426/staple_huaihai_zhong_lu)
 
 **Синьтяньди и Тяньцзыфан**
