@@ -1028,7 +1028,7 @@
 - **米村拌饭** (Micun Banfan) — китайско-корейская сеть, рис с мясом и суп от 15 ¥, средний чек ~35 ¥, есть по всему городу — [babich_china](https://www.instagram.com/p/Dd3uH-nPmMn/), [medvedveter](https://www.instagram.com/p/DdyysSnOugk/)
 - **金犟** — корейская уличная еда · Yuyuan Rd 280 — [alena_muteva](https://www.instagram.com/p/DZ0JLoqsQII/)
 - **Simian Tai** — тайская кухня · Jing'an Kerry Centre, 3 этаж — [alena_muteva](https://www.instagram.com/p/DafOdjipUc6/)
-- **麦MUGI** — суши-омакасе, лучше в обед · отель Yangtze Radisson — [alena_muteva](https://www.instagram.com/p/DZA2agNOmxj/)
+- **麦MUGI** — суши-омакасе, лучше в обед · отель Yangtze Radisson, 1 этаж, 2111 Yan'an West Rd, Чаннин, `长宁区延安西路2111号` — [alena_muteva](https://www.instagram.com/p/DZA2agNOmxj/)
 - **呆板日式料理** (Dai Ban) — японская кухня: суши, сашими, рисовые боулы · ТЦ CP Jing'an, 6 этаж, 8 Yuyuan Rd, Цзинъань, `静安寺街道愚园路8号(上海CP静安购物中心)` · 11:00–14:00, 17:00–21:00 — [lisavshanghae](https://www.instagram.com/p/Dexwh0wI980/)
 - **SOYFISH** (海瞬) — суши-бар: роллы, мисо-суп, боулы с лососем. Сет из 6 роллов на двоих 178 ¥: тунец торо, тигровая креветка, лосось с кунжутом, вагю с сыром, фуа-гра, ролл дня · по желанию · 439-6 Yuyuan Rd (Цзинъань) · NX258, 258 West Nanjing Rd (Народная площадь) · 189 Changshou Rd (Путо) · пн–пт 11:00–14:30 и 17:00–22:00, сб–вс 11:00–22:00 — [mikachova_anya](https://www.instagram.com/p/Ddi65gPOUKj/), [elviravalkova](https://www.instagram.com/p/DfrjgToREov/)
 - **Camelccino by Sandyq** — **казахский ресторан-кафе** · Хуанпу, у Бунда и Старого города: 168 Dongmen Rd, 1 этаж, `中国上海市黄浦区东门路168号1楼` — [alena_muteva](https://www.instagram.com/p/DfZb3CzOha5/)
