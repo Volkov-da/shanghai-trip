@@ -1060,6 +1060,7 @@
 **Цзинъань**
 
 - ТЦ **HKRI Taikoo Hui**, **Jing'an Kerry Centre**
+	- **NikeSKIMS** — первый в Китае магазин спортивной женской линии Nike и SKIMS, временный: открыт до 02.2027 · одежда, обувь, аксессуары, подгонка по фигуре. Цены: леггинсы 799 ¥ (~108 €), спортивный топ 499 ¥ (~67 €) · HKRI Taikoo Hui, N130+N134, 366 Shimen 1st Rd, `静安区石门一路366号` — [dariaaa.sel](https://www.instagram.com/p/DghU1sENQjV/), [China Daily](https://cn.chinadaily.com.cn/a/202609/16/WS6aaa13ffe4b09a165c78a63f.html), [Цземянь](https://m.jiemian.com/article/15161279.html) ✅ 09.12.2026
 - **Улица Юнъюань** (永源路, Yongyuan Rd) — 500 м между West Nanjing Rd и Yuyuan Rd, 5 мин от метро Jing'an Temple. Первые магазины и флагманы локальных брендов, поп-апы, газон посередине. По словам блогера, лучше потратить время сюда, а не на Zara и аутлеты ✅
 	- **Pane** — первый флагман бренда · 22 Yongyuan Rd
 	- **Conceive by Cotemp** — первый офлайн-флагман китайского бренда Cotemp, вещи в основном 1 000–2 000 ¥ (135–270 €)
