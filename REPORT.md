@@ -345,6 +345,7 @@
 **Инструкции**
 
 - **Метро по QR-коду:** Alipay → Transport — транспортный QR-код для турникетов, билеты покупать не нужно — [inst](https://www.instagram.com/reel/DYuQIpQwOwo/?dlrf=MTJ6cGhiMmd6emo2Mg==), [roman_in_china](https://www.instagram.com/p/Dfu78b5BP0j/)
+- **Транспортная карта в Apple Wallet:** в Alipay купить Shanghai Public Transportation Card и добавить в Wallet — тогда к турникету и в автобусе прикладывать iPhone, не открывая приложение ⚠️ `по инструкции Apple для этого нужна карта UnionPay; иностранцы пишут, что через Alipay получается — проверить заранее` — [sveta.zhadambaeva](https://www.instagram.com/p/DgcZc7hyibx/), [Apple](https://support.apple.com/108373), [Apple Community](https://discussions.apple.com/thread/255216650)
 - Как ориентироваться на китайском вокзале — [inst](https://www.instagram.com/reel/DXYzdq7jGRJ/?psln=bW1yY2w3ZTZ1bm15)
 - Билеты на поезд на Trip.com: тариф **«Без места»** (无座) — билет стоя, не брать. Пауэрбанк в аренду — по QR-коду на станции через Alipay — [tinni_tinni_](https://www.instagram.com/p/DfpHBfdtOe-/)
 
@@ -592,6 +593,7 @@
 - **Shanghai Tower, 118 этаж** — 180 ¥ · с малышом: лифт ✅ · ясный день
 	- на 52 этаже книжный и кофейня: кофе ~35–55 ¥, по чеку проходите к окнам, **есть детская зона** — вид как со смотровой, но за цену напитка ⚠️ `возможно, нужна бронь в WeChat «世纪朵云»`; ещё вариант — кафе People's Coffee ⚠️ `уточнить здание`. На 119 этаже людей меньше, чем на 118. На входе регистрация по паспорту — [YouTube](https://www.youtube.com/watch?v=rLlhQdO5AfY), [YouTube](https://www.youtube.com/watch?v=o3h_OZvSXkg), [TRVLOGUE](https://www.trvlogue.com/en/shanghai-tower-tickets-guide)
 - **Набережная Пудуна** — бесплатно · с малышом: коляска ✅ · с океанариумом
+	- Вдоль реки идёт велодорожка Pudong Binjiang East Bund Cycling Route, на всю набережную. Старт — метро Xiepu Road, линия 14, выход 4. Прокатные велосипеды по QR без детского кресла `с малышом — пешком с коляской` — [sveta.zhadambaeva](https://www.instagram.com/p/DgcZc7hyibx/) · 09.12.2026
 - **Круглый пешеходный мост Луцзяцзуй** — вид на Восточную жемчужину
 
 **Для детей**
@@ -686,7 +688,7 @@
 - **Shanghai Greenhouse Garden** — 98 ¥ в будни, 128 ¥ в выходные · с малышом: ✅, тепло · будни
 	- Expo Culture Park, стеклянные «облака» с пустыней, тропическим лесом и водопадами. Билеты онлайн, в будни почти пусто. Рядом China Art Museum и Mercedes-Benz Arena с вечерней подсветкой — [mishel_cheshko](https://www.instagram.com/p/DdBzoL8yb5R/)
 	- 199 Jiming Rd, Пудун · 9:00–21:00, пн выходной — [filatova_ale](https://www.instagram.com/p/Df-JsjjSE18/)
-- **Сад Shenyuan** (申园) — классический китайский сад: павильоны, крытые галереи, мостики, пруды. Спокойнее и без толп, как в Юйюане · с малышом: эргорюкзак на мостиках ⚠️ `про коляску данных нет` · в один день с Greenhouse Garden, оба в Expo Culture Park — [alexandra.dudina](https://www.instagram.com/p/Df2MGarqQvA/)
+- **Сад Shenyuan** (申园) — классический китайский сад: павильоны, крытые галереи, мостики, пруды. Спокойнее и без толп, как в Юйюане · с малышом: эргорюкзак на мостиках ⚠️ `про коляску данных нет` · в один день с Greenhouse Garden, оба в Expo Culture Park — [alexandra.dudina](https://www.instagram.com/p/Df2MGarqQvA/) · советует и [sveta.zhadambaeva](https://www.instagram.com/p/DgcZc7hyibx/)
 	- Вход: южные ворота, 2200 Shibo Ave (Expo Ave), `世博大道2200号 世博文化公园申园南门` · метро Shibo Avenue, линия 13, выход 4, ~10 мин пешком
 	- Днём 8:00–17:00, вход до 16:30 ⚠️ `данные 2023, цену дневного билета искать в Trip.com` — [Ctrip](https://gs.ctrip.com/html5/you/travels/2/4095741.html)
 	- Вечером световое шоу 满庭芳: вт–вс 19:00–22:00, пн закрыто, ~78 ¥, с Greenhouse Garden 178 ¥ ⚠️ `данные 2024–2025; поздно для малыша — отбой в 20:00` — [Dahepiao](https://www.dahepiao.com/lvyounews1/20240923489665.html)
@@ -1246,6 +1248,8 @@
 ## Китайские слова
 
 >[!note] Все китайские слова и фразы для поездки собраны здесь
+
+**Переводчик:** встроенное приложение «Перевод» на iPhone — русский ↔ китайский, озвучивает фразу и пишет пиньинь — [sveta.zhadambaeva](https://www.instagram.com/p/DgcZc7hyibx/) `от себя: заранее скачать китайский для офлайна`
 
 **Базовые фразы** — [alexandra_ulanude](https://www.instagram.com/p/Dd9M78zBmP2/), [itsvladami](https://www.instagram.com/p/Dda_0ySxJZV/)
 
