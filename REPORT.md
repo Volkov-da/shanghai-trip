@@ -650,7 +650,7 @@
 
 **Шопинг:** Pane, BLACKHEAD, MUVA, Niko and..., All your colors, Queen G, Adidas Originals `обязательно`, магазины на Wulumuqi Rd, ТЦ IAPM → [[#Шопинг по районам]]
 
-**Еда рядом:** Money Shops, ALOHA COFFEE, CUBIC 3, 13 de Marzo, 兔月屋, Matcha Wang, чайная на Урумчи, Bella Napoli, 味香斋, Lan Xin и Chun `Jinxian Rd`, Apoli Itabakery, I'm snack → [[#Еда]]
+**Еда рядом:** Money Shops, ALOHA COFFEE, CUBIC 3, 13 de Marzo, 兔月屋, Matcha Wang, LA COUR `кафе с альпакой`, чайная на Урумчи, Bella Napoli, 味香斋, Lan Xin и Chun `Jinxian Rd`, Apoli Itabakery, I'm snack → [[#Еда]]
 
 ## Синьтяньди и Тяньцзыфан
 
@@ -940,6 +940,7 @@
 - **ALOHA COFFEE** — кофе-лапша · Xiangyang South Rd
 - **CUBIC 3** — кофе в стакане −86 °C · Yongkang Rd
 - **13 de Marzo** — кофе с мишкой на стаканчике · Anfu Rd 322 `по отзывам, кофе так себе — ради фото`. Рядом пространство бренда с огромными мишками — [patipaco](https://www.instagram.com/p/DdOkz6-yaMt/)
+- **LA COUR Brunch & Bistro** (La Cour Bar & Cafe) — кафе с живой альпакой Сяоци, бродит по залу до 20:00, покормить — 10 ¥. Официанты — глухонемые, общаются жестами · Changle Rd, French Concession ⚠️ `номер дома — в Amap по LA COUR 长乐路` — [vasya.talks](https://www.instagram.com/p/DfuXeSlIXqA/), [Le Petit Journal](https://lepetitjournal.com/shanghai/actualites/shanghai-des-alpagas-dans-les-cafes-453996) · 09.12.2026
 - **兔月屋** — кафе с живыми кроликами · Changle Village
 - **Starbucks Reserve Roastery** — самая большая обжарочная Starbucks · Nanjing West Rd
 - **Holiland Travel** — кофе с видом на Восточную жемчужину · 168 Lujiazui West Rd
