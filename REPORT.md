@@ -626,7 +626,10 @@
 
 **Для детей**
 
-- **Mini Mars Kids Club** — игровые для малышей, 5 адресов · в том числе Цзинъань · по желанию
+- **Mini Mars** (MINI MARS亲子会所) — сеть игровых «космос», для 1–6 лет: сухие бассейны, горки, лазалки, сюжетные комнаты (супермаркет, аптека, клиника, салон красоты), **Baby Zone для детей до 2 лет**, кафе для родителей · ~1,5–3 ч · по желанию
+	- Цзинъань: 428 Jiangning Rd, `江宁路428号`, у Wuding Rd ⚠️ `адрес SmartShanghai, работает ли — проверить в Amap` · **~1,5 км от Citadines Changshou Road**
+	- Ещё: Пудун, Цзиньцяо → [[#Пудун: Цзиньцяо, Century Park, Экспо]] · Чаннин, 1900 Tianshan Rd · Цинпу, Panlong Tiandi
+	- Цены: ~368 ¥ за дорогой пакет на Trip.com `на месте не дешевле — покупать на кассе`, отзывы смешанные: есть жалоба на грязные шарики — [SmartShanghai](https://www.smartshanghai.com/listings/kids-and-family/play_center/), [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/109566434.html), [danielrhr](https://www.instagram.com/p/DSxAOhWEWB5/) · 09.12.2026
 - Игровая зона в Jing'an Kerry Centre
 
 **Шопинг:** улица Юнъюань `локальные бренды, Pane`, ТЦ HKRI Taikoo Hui, Jing'an Kerry Centre → [[#Шопинг по районам]]
@@ -708,8 +711,11 @@
 	- ⚠️ `после ремонта музеи сети перестали закрываться по понедельникам все вместе — выходной день, часы и цену проверить на Trip.com`. Рядом, у той же станции метро — Shanghai Museum East
 	- 9:00–17:00, билеты до 16:00, `浦东新区世纪大道2000号`. Бесплатная игровая на 1 этаже — от 3 лет — [shanghaimomcation](https://www.instagram.com/p/DYWOaBMoWHq/), [mariakadyrova_shanghai](https://www.instagram.com/p/DZ7fXKYDLNo/?img_index=1)
 - **Peppa Pig World of Play** — игровая · LCM Plaza, Пудун · по желанию
-- **NEOBIO Children's Museum** — ролевая игровая: супермаркет, стройка, кухня, лазалки · Qiantan Crystal Plaza, Пудун ⚠️ · в непогоду
-	- 298 ¥ за взрослого с ребёнком в будни, 398 ¥ в выходные, на 3–5 ч — [theeagertraveller](https://www.instagram.com/p/DdgprAzp5iD/)
+- **Mini Mars, Цзиньцяо** — **рядом с Green Court**: 518 Lantian Rd, 1F-07, `浦东新区蓝天路518号1F-07` · 9:30–20:00 · Baby Zone до 2 лет, «песочные часы» с шариками, супермаркет, аптека, клиника, кафе · один отзыв ругает чистоту — посмотреть на месте до оплаты — [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/109566434.html) · 09.12.2026
+- **NEOBIO / 奈尔宝** — самая известная в Шанхае сеть игровых, для 1–8 лет, 50 точек, ни одна не закрылась. Детский браслет с GPS — родители видят, где ребёнок, в мини-программе. В каждой: библиотека с книжками, «модельный город» (супермаркет, кухня, стройка, автомастерская, клиника), сухие бассейны, лазалки, кафе для родителей · платно: переодевание в принцессу, выпечка · ~3–5 ч · в непогоду
+	- **Family Park / Family Center** (奈尔宝家庭中心): 1 взрослый + 1 ребёнок ~298 ¥ в будни, ~398 ¥ в выходные, ещё взрослый ~99 ¥ · обычно 10:00–21:00, пн закрыто ⚠️ `проверить по филиалу`. Филиалы: Цяньтань `Пудун, ближе всего к Green Court, точный адрес в Amap по 奈尔宝 前滩` · Синхэвань, 5 корпус, 3788 Duhui Rd, Миньхан `первый, 5 000 м²` · Юйюань · Sky Vanke
+	- **Детский научный музей** (奈尔宝儿童科技馆, NEOBIO Museum) — интерактив для детей постарше, 3 этажа · West Bund, Сюйхуэй, у 西岸凤巢 ⚠️ `раньше ошибочно стоял Qiantan Crystal Plaza`
+	- [theeagertraveller](https://www.instagram.com/p/DdgprAzp5iD/), [Ctrip: Синхэвань](https://gs.ctrip.com/html5/you/sight/shanghai330/4731364.html), [Winshang](https://m.winshang.com/news743340.html), [That's Shanghai](https://www.thatsmags.com/shanghai/post/35507/neobio-interactive-science-technology-museum-is-here) · 09.12.2026
 
 **Еда рядом:** Spacelab, Goldsmith Sushi, 1192 ⚠️ → [[#Еда]]
 
@@ -725,6 +731,8 @@
 **Для детей**
 
 - **MELAND CLUB** — большая игровая: лабиринт, сухие бассейны, водная зона, кафе для родителей · ТЦ Ruihong Tiandi Sun Palace, Хункоу
+	- Флагман: 3 этажа, ~4 000 м², бассейн на 50 000 шариков, трёхэтажный лабиринт, песочница, водный мир, пожарная часть, супермаркет и кухня, ветклиника, библиотека, батуты; кафе с детским меню ~80 ¥ на человека. Коляску оставляют у входа, браслет — выходить и возвращаться в течение дня. Платно: переодевание в принцессу, выпечка · 181 Ruihong Rd, 3 этаж, L3-9, `虹口区瑞虹路181号瑞虹天地太阳宫3楼L3-9号` — [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/5718266.html) · 09.12.2026
+	- Другие филиалы `дешевле, но меньше`: Уцзяочан, ТЦ Hopson One (合生汇), 2188 Xiangyin Rd, 3 этаж — на Klook ~14 $ за взрослого с ребёнком · Миньхан, MixC, 1599 Wuzhong Rd, 3 этаж · Vanke — [Klook](https://www.klook.com/activity/166723-meland-shanghai-heshenghui-store/) · 09.12.2026
 	- от 7 месяцев, взрослый + ребёнок ~37,5 $, ещё взрослый ~13 $ на Klook. Нескользящие носки обязательны (5 ¥ на входе), до 3 лет — в подгузнике. Пн 10:00–18:00, вт–вс 10:00–21:00 — [Klook](https://www.klook.com/activity/167692-meland-club-shanghai-ruihong-tiandi-sun-palace-store/), [alena_muteva](https://www.instagram.com/p/DY1-daXJL0W/)
 - **PoPome** — двухэтажная игровая · ТЦ Yuexing Global Harbor, метро Jinshajiang Road · в дождь
 
