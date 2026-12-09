@@ -1191,6 +1191,14 @@
 - **Tsutaya Books** (茑屋书店) — японская сеть: стеклянные стены, деревянные полки, свет через крышу, кофе · Taikoo Li Qiantan, Alley 500 Dongyu Rd — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
 - **Kubrick** (库布里克书店) — у кинотеатра, книги о кино и литература, большие окна, кофе · Taikoo Li Qiantan, Stone Zone, 3 этаж — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260422/c2ff0ece50d940838a35422c9629e311.html)
 
+**Пудун: Century Park**
+
+- **Shanghai Library East** (上海图书馆东馆) — самая большая библиотека Китая в одном здании, новая, бесплатно · 300 Yingchun Rd / 300 Hehuan Rd, `浦东新区合欢路300号` · пн закрыто ⚠️ `часы уточнить` — [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/), [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20231221/8d396938a6ab43ac87fc29e7288aa393.html) · 09.12.2026
+
+**Чаннин: Columbia Circle**
+
+- **Tsutaya Books** (茑屋书店, 上生新所店) — первый Tsutaya в Шанхае, в испанском особняке 1924 года бывшего Columbia Country Club: камин, коринфские колонны, полки-арки, 2 этажа · Building 7, 1262 Yan'an West Rd, `长宁区延安西路1262号上生新所7栋` · 10:00–22:00 ⚠️ `в части источников до 23:00` — [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/), [SmartShanghai](https://www.smartshanghai.com/venue/21959/tsutaya-books-yanan-xi-lu), [China Daily](https://govt.chinadaily.com.cn/s/202306/13/WS64883142498ea274927bf59d/tsutaya-books-shanghai.html) · 09.12.2026
+
 **French Concession**
 
 - **Film Books** (FILM电影时光书店) — испанская вилла начала XX века с тройной аркой, популярное место для фото, 600+ книг о кино · 322 Anfu Rd, 1 этаж `то же здание, что Adidas Originals` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
@@ -1203,7 +1211,7 @@
 
 **Сюйцзяхуэй**
 
-- **Zikawei Library** (徐家汇书院) — библиотека, детская читальная зона → [[#Сюйцзяхуэй и West Bund]]
+- **Zikawei Library** (徐家汇书院) — библиотека, детская читальная зона → [[#Сюйцзяхуэй и West Bund]] · ещё [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/)
 
 **Миньхан**
 
