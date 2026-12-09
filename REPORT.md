@@ -884,6 +884,7 @@
 - **芳芳手作麻糍** — моти ручной работы · ТЦ Chuangyi MIX, 2 этаж, 219-1, 897 Luoxiu Rd, Сюйхуэй — [Amap](https://surl.amap.com/71zbzkWEgna), [alena_muteva](https://www.instagram.com/p/DZ4lO2XOgHG/), [amimakhsut](https://www.instagram.com/p/DcEEno1Ns1E/)
 - **Sloopy Gin** — кафе-пекарня, пончики с джемом, популярное место, бывает очередь · 425 Yanping Rd, 1 этаж, 104, Цзинъань, `延平路425号1楼104号底商` — [svoi.shanghai](https://www.instagram.com/p/DfeoK5hx0Al/)
 - **Огромные моти у сада Юйюань** — готовые или на заказ, свой вариант. Без названия, неприметная точка с **синей вывеской** · метро Yuyuan Garden, выход 3 → пройти в арку и идти прямо по главной улице, мимо лавок, никуда не сворачивая: слева пагоды, справа ларьки с едой → в самом конце, на углу базара справа ⚠️ `адреса нет, только описание дороги` — [tumanova_photo](https://www.instagram.com/p/DeCjWKwNFsz/)
+- **Сетевые пекарни-кафе:** Tous les Jours (多乐之日) `корейская, в Шанхае много точек`, 原麦山丘 (Wheat Hill) `пекинская, есть шейки с йогуртом` ⚠️ `точки в Шанхае проверить в Amap` — [sssvyataya](https://www.instagram.com/p/Dgplq2IiRYl/) · 09.12.2026
 - **I'm snack** (I'M SNACK?, логотип — знак вопроса) — снеки, сухофрукты, орехи, китайские сладости, съедобные подарки · Xintiandi Style II, Huaihai Middle Rd 245 · Grand Gateway 66, North Tower, 1 этаж, №175, Сюйцзяхуэй, `徐汇区港汇恒隆广场北座一层175号店铺` — [sasha.in.asia](https://www.instagram.com/p/DgsGZvZP9Li/), [163.com](https://c.m.163.com/news/a/L65CIAP80514B5UQ.html) ✅ 09.12.2026
 - **WHITE & SOLID** (白实生奶油工坊) — новый шанхайский бренд тортов на сливках: в отзывах «самый несладкий сливочный торт», торты целиком и кусочками с фруктами. Только навынос, есть доставка. По пятницам акции. Очереди у витрины · ⚠️ `адрес в посте не указан, искать в Amap по 白实生奶油工坊` · `пост рекламный` — [in__n_out_](https://www.instagram.com/p/DctGUdzzPTo/), [Weibo](https://weibo.com/2/detail/comos:niuptaz7470262)
 - **Клубника в карамели** (冰糖草莓, 糖葫芦) — уличная сладость на Нанкинской улице `ребёнку не давать: твёрдая карамель, легко подавиться` — [leva_cheng](https://www.instagram.com/p/DeT6ZdajPAK/)
@@ -900,10 +901,11 @@
 - **Manner Coffee** — вид на Пудун · North Bund, Guoke Center
 - **Кофейня с «рукой из стены»** во French Concession ⚠️ `адрес в Amap`
 - **Matcha Wang** — матча с барашками и пандами · ТЦ HAI550, Huaihai Middle Rd 550
+- **Сети, кроме Luckin и Starbucks:** Peet's Coffee `американская, просторные залы`, Manner Coffee `шанхайская` — по всему городу — [sssvyataya](https://www.instagram.com/p/Dgplq2IiRYl/) · 09.12.2026
 
 ## Чай
 
-- **Molly Tea**, **Chagee** `персиковый улун, чай в пакетиках` — сети по всему городу
+- **Molly Tea**, **Chagee** (霸王茶姬) `персиковый улун, чай в пакетиках`, **ChaPanda** (茶百道) — сети по всему городу — [sssvyataya](https://www.instagram.com/p/Dgplq2IiRYl/)
 - **Чайная на Урумчи** · Wulumuqi Middle Rd 350
 - **Tea Stone** — традиционный чай в Синьтяньди
 - **W Hotel** — послеобеденный чай (下午茶)
