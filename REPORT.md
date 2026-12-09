@@ -1095,6 +1095,7 @@
 	- Ещё: Onitsuka Tiger, Team China, теннисный HEAD ⚠️ `HEAD — по кадрам видео`
 	- `в комментариях: в Pane стояли 30 мин, очередь бывает в выходные во второй половине дня и в праздники; одежда на любителя, футболки «по 8 тыс. ₽»`
 	- Источники: [meewmoore](https://www.instagram.com/p/DeMk4VdPRDV/), [правительство Шанхая](https://english.shanghai.gov.cn/en-FirstStores/20260128/7272bffab0814ae6adf3cb19cf4f578a.html), [City News Service](https://www.citynewsservice.cn/service/dk4xernz), [Monocle](https://monocle.com/fashion/where-to-shop-in-shanghai-15-retailers-for-fashion-furniture-and-more/). Проверено 23.11.2026
+- **PUMA Motorsport Concept Store** — первый в мире: коллекции Ferrari, McLaren, Aston Martin, BMW M, Porsche, симуляторы F1, экипировка Хэмилтона и Леклера, кроссовки с автографом Шумахера. Открыт 28.11.2026 · 197 Maoming North Rd, квартал шикумэнь, `上海市静安区茂名北路197号` — [adilgazy_](https://www.instagram.com/p/DgaXIddN8kd/), [FashionUnited](https://fashionunited.com/news/retail/puma-expands-motorsport-presence-with-permanent-shanghai-flagship/2026120176021) ✅ 09.12.2026
 
 **Запад**
 
