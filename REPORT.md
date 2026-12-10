@@ -139,6 +139,7 @@
 - [ ] **IQAir** `качество воздуха, смотреть каждое утро`
 - [ ] `Опционально` **Meituan** `доставка еды и детских товаров в отель за 30–60 мин`
 - [ ] `Опционально` **Xiaohongshu** (小红书), в App Store — **RedNote** `поиск мест от местных, как искать — ниже`
+- [ ] `Опционально` **Taobao** (淘宝) и **Poizon** (得物) `шопинг онлайн; на Poizon брендовые вещи проходят проверку на подлинность. Можно заказать заранее с доставкой прямо в отель — сначала уточнить, принимает ли отель посылки для гостей` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfxkEvFEbFb)
 - WeChat не нужен: для регистрации нужен китаец, а всё нужное работает через Alipay
 
 >[!info] **Xiaohongshu / RedNote (小红书): как искать места**
@@ -558,6 +559,10 @@
 	- ⚠️ Часы по источникам расходятся: 9:00–22:30 или зимой 9:30–21:30 `перепроверить перед поездкой`. Fast pass нет, в пик очередь до 10+ мин — проверено 21.11.2026, [TravelChinaGuide](https://www.travelchinaguide.com/attraction/shanghai/bund-sightseeing-tunnel.htm), [Waug](https://www.waug.com/en/activities/170125), [Pelago](https://www.pelago.com/en-AU/activity/po0acr2s5-china-shanghai-bund-sightseeing-tunnel-ticket-shanghai/)
 	- На кассе Пуси продают и комбо-билеты: тоннель + телебашня Oriental Pearl ⚠️ `цены на табло в видео не разобрать` — [dubovickaya](https://www.instagram.com/p/DgKXHxKzHeX/), 09.12.2026
 - **ТЦ с животными** в Bund Financial Center — котята и щенки
+- **Rockbund** (外滩源, Bund Source) — бесплатно · с малышом: ✅ · днём
+	- Квартал за отелем Peninsula, где Сучжоу впадает в Хуанпу: 11 исторических зданий XIX–XX веков, кафе, галереи. Открыт после реставрации осенью 2023. Здесь же Рождественская ярмарка, см. выше
+	- **Rockbund Art Museum** — бесплатный вход на все выставки, в бывшем здании Королевского азиатского общества · Yuanmingyuan Rd между Beijing East Rd и South Suzhou Rd, `圆明园路`
+	- [vbkvnk](https://www.threads.com/@vbkvnk/post/DfxkEvFEbFb), [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-PlanANightOut/20231217/2215770d32a145e09b6e31fb3c7fdeef.html), [музей](https://english.shanghai.gov.cn/en-ArtExhibitions/20250507/235d2c8cf82243e6a1033f81fb4f7c73.html) ✅ 10.12.2026
 
 **Шопинг:** White Rabbit, M&M's World, LEGO → [[#Шопинг по районам]]
 
@@ -728,6 +733,7 @@
 - **1933 Old Millfun** — бывшая скотобойня, теперь арт-пространство с магазинами и кафе
 - **1000 Trees** — ТЦ-«гора» с деревьями на террасах, магазин экзоскелетов HyperShell. Рядом арт-квартал **M50** — [YouTube](https://www.youtube.com/watch?v=nCXbShyNIts)
 - **Парк Лу Синя** (鲁迅公园, бывший Hongkou Park) — городской парк, где гуляют местные; на острове посреди озера — кафе **One Step** (一尺花园, One Foot Garden) → [[#Кофе]] · метро Hongkou Football Stadium, линии 3 и 8 — [The Paper](https://m.thepaper.cn/newsDetail_forward_32733829) · 10.12.2026
+- **Fotografiska Shanghai** (影像艺术中心) — музей фотографии и современного искусства на реке Сучжоу, 4 этажа, кафе с террасой и джелатерия · 80 ¥ в будни, 100 ¥ в выходные; дети до 7 лет или ниже 1,2 м бесплатно · 10:30–23:00 · 127 Guangfu Rd, Цзинъань, `静安区光复路127号` · рядом M50 — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfxkEvFEbFb), [официальный сайт](https://shanghai.fotografiska.com/en/visit), [SmartShanghai](https://www.smartshanghai.com/event/75336) ✅ 10.12.2026
 - **Храм Нефритового Будды** — бесплатно ⚠️, до 16:30 · с малышом: ✅ · утро · людей меньше, чем в Цзинъане, можно увидеть службу — [leva_cheng](https://www.instagram.com/p/De9th_AjARp/)
 
 **Для детей**
@@ -747,6 +753,8 @@
 - **Шанхайский зоопарк** — ~40 ¥ ⚠️ · с малышом: ✅ · будни
 	- животные очень близко, людей мало, большой аквариум с осётрами и акулами, внутри ходит автобус — [YouTube](https://www.youtube.com/watch?v=IyoRgO_kPR0)
 - **Старый городок Цибао** — бесплатно · с малышом: ✅ · будни
+- **Columbia Circle** (上生新所) — бесплатно · с малышом: ✅ · днём
+	- Бывший Columbia Country Club 1920-х, особняк Сунь Кэ работы Ладислава Гудеца, бассейн — популярная фототочка, кафе вокруг. Здесь книжный Tsutaya → [[#Книжные магазины]] · 1262 Yan'an West Rd, Чаннин, `延安西路1262号` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfxkEvFEbFb), [SmartShanghai](https://www.smartshanghai.com/venue/15414/columbia_circle) ✅ 10.12.2026
 - **Спа Shuiguo** (水裹) — круглосуточный банный комплекс: бассейны и джакузи, сауны, соляная пещера, зоны отдыха и капсулы для сна, кинозал, автоматы, ресторан. **Фрукты и мороженое без ограничений.** Детская зона 水裹乐园 с сухим бассейном, мультики · в дождь · с малышом: ✅ `в видео семья с ребёнка ~1,5 лет; по одному обзору — не для детей до 1 года`
 	- **Хунцяо** (флагман, ~18 000 м²): Longfor Hongqiao Tianjie, блок B, корпус H, B1, Shenchang Rd, Миньхан · билет на Klook от ~49 $
 	- **Уцзяочан** (~13 000 м²), Янпу · на Klook от ~31 $
