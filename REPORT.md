@@ -644,6 +644,7 @@
 - **Wukang Mansion** (武康大楼) — дом-«утюг», одна из главных фотолокаций · `淮海中路1850号` · бесплатно, снаружи — [patipaco](https://www.instagram.com/p/DdOkz6-yaMt/)
 	- В декабре — рождественский декор в кафе и у старых вилл, улица в платанах — [skyewalkhangzhou](https://www.instagram.com/p/DeuE3DeJjmn/)
 - **Магнитики с фото** — обязательно. В Wukang Road Tourist Information Centre делают фото и печатают из него магнит · 393 Wukang Rd `напротив магазина Subdued` · 9:00–17:00, в выходные и праздники до 20:30 · ~500 руб (~45 ¥) · идти прямо по Wukang Rd от дома Укан — [suhadawang](https://www.instagram.com/p/Dcu9IRcBXji/), dokolina `скриншот, 10.12.2026`
+	![[_img/wukang_magnet_1.jpg|250]] ![[_img/wukang_magnet_2.jpg|250]]
 - **HAUS NOWHERE** — пространство Gentle Monster с роботизированной «таксой», кафе Nudake, Tamburins, галерея на 2 этаже · 798–812 Huaihai Middle Rd — [arischenka.m](https://www.instagram.com/p/Dd69iUnPM2n/)
 - **TX Huaihai** (TX淮海) — ТЦ как арт-пространство: 7-метровый Лего-человечек и интерактивный магазин LEGO, где можно собрать свою игрушку ⚠️ `инсталляция временная, ноябрь 2026` · 523 Huaihai Middle Rd, `黄浦区淮海中路523号` · ~11:00–22:00, лучше вечером: атмосфера, фотозоны · там же Pane, BLACKHEAD и MUVA — [medvedveter](https://www.instagram.com/p/Df1zZWYtZhK/), [annimo.one](https://www.instagram.com/p/Dgj9JN4IKng/), [Travel of China](https://www.travelofchina.com/tx-huaihai-shanghai-guide/) · 09.12.2026
 
