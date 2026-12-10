@@ -965,7 +965,7 @@
 
 ## Чай
 
-- **Molly Tea**, **Chagee** (霸王茶姬) `персиковый улун, чай в пакетиках; своя коллекция кружек по провинциям Китая — сувенир` ⚠️ `есть ли шанхайская в наличии — спросить в магазине`, **ChaPanda** (茶百道) — сети по всему городу — [sssvyataya](https://www.instagram.com/p/Dgplq2IiRYl/)
+- **Molly Tea**, **Chagee** (霸王茶姬) `персиковый улун, чай в пакетиках; своя коллекция термокружек по провинциям Китая, есть шанхайская — сувенир` — [lienaa.wu](https://www.threads.com/@lienaa.wu/post/DgMCqjvEnRU) · 10.12.2026, **ChaPanda** (茶百道) — сети по всему городу — [sssvyataya](https://www.instagram.com/p/Dgplq2IiRYl/)
 - **Чайная на Урумчи** · Wulumuqi Middle Rd 350
 - **Tea Stone** — традиционный чай в Синьтяньди
 - **W Hotel** — послеобеденный чай (下午茶)
