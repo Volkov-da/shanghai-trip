@@ -926,6 +926,8 @@
 - Основной завтрак — в жилье, см. [[#Как есть с малышом]]
 - **Money Shops** — сеть, европейский завтрак до 17:00, бенедикт с лососем · Yongkang Rd 75 — [hannaabond](https://www.instagram.com/p/DUZkfzgCLd6/?img_index=1)
 - **Bizy Boy** — воскресные завтраки · Yuyuan Rd 546
+- **Holy Bagel** — шанхайская сеть нью-йоркских бейглов с 2022 года, 8+ кафе. Бейгл 14–22 ¥, сэндвичи; блогер советует с прошутто и сыром · есть в Синьтяньди (Xintiandi Galleria) и Xingfuli — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [Nomfluence](https://rachelgouk.com/?p=22296)
+- **Super Model** (超模厨房) — боулы, мясо, овощи, салаты: сбалансированно и привычно ⚠️ `адрес искать в Amap` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g)
 - **FINE Pancake & Canteen** — «лучшие панкейки в Шанхае», маленькое уютное кафе `адрес в Amap` — [zatoneckuchno](https://www.instagram.com/p/DgJ00TZR35r/)
 - **Papito Pancakes** (可丽饼) — блины-крепы со сладкими и несладкими начинками, любят и местные, и туристы, хорошо для позднего завтрака — [pelkhan](https://www.instagram.com/p/DegL-ngtocz/) `данные 10.2026`
 	- French Concession: 1035 Changle Rd, `长乐路1035号` · 8:00–22:00
@@ -980,9 +982,13 @@
 - **No. 3 Warehouse** (3号仓库) — креативная китайская кухня, необычный интерьер, десерты-«ёжики», пекинская утка с дыней, фуа-гра и чёрной икрой, ~50 € на двоих · ТЦ New World City, 4 этаж, 2-68 West Nanjing Rd — [vasya.talks](https://www.instagram.com/p/DfKjzWthWkf/), [baglaeva_adisa](https://www.instagram.com/p/DdUEreAqUU2/)
 - **京云华** — китайский ресторан в том же ТЦ, 9F-12 — [janettv__](https://www.instagram.com/p/DdVn1bPRajA/)
 - **四季民福** (Peking Chamber) — утка по-пекински у моста Вайбайду · `虹口区吴淞路130号`, 3 этаж, до 22:30 — [arina.fits](https://www.instagram.com/p/DfF7UicKLQD/)
-- **味香斋** — лапша 麻酱面 с кунжутно-арахисовым соусом, Мишлен · ⚠️ `雁荡路14号, Yandang Rd 14, у Fuxing Park — проверить`
+- **味香斋** (Wei Xiang Zhai) — лапша 麻酱面 с кунжутно-арахисовым соусом, Bib Gourmand. Почти всегда очередь — приходить утром · ⚠️ `雁荡路14号, Yandang Rd 14, у Fuxing Park — проверить` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g)
+- **老白本帮面** — лапшичная по соседству с 味香斋, без очередей: лапша с кунжутным соусом, суп с лапшой, огромная свиная отбивная. Базовая лапша от 5 ¥ · 42 Yandang Rd, `黄浦区雁荡路42号` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g)
 - **阿娘面馆** — лапшичная, Мишлен, лапша с икрой краба `адрес в Amap` — [tadddddyy](https://www.instagram.com/p/DTHs4cADAcl/)
-- **喜家德** — сеть пельменных, пельмени с креветкой · Wujiang Rd 269 — [leva_cheng](https://www.instagram.com/p/DR6obWnDLJk/)
+- **喜家德** — сеть пельменных, пельмени с креветкой · Wujiang Rd 269 — [leva_cheng](https://www.instagram.com/p/DR6obWnDLJk/), [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g)
+- **Jia Jia Tang Bao** (佳家汤包) — сяолунбао с тонким тестом с 1986 года, хвалят с крабом. Очередь, но двигается быстро · 127 Huanghe Rd, у Народной площади, `黄河路127号` `переехали на 50 м от старого адреса 90 Huanghe Rd` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [SmartShanghai](https://www.smartshanghai.com/venue/22056/jia_jia_tang_bao_Huanghe_lu), [Trip.com](https://nz.trip.com/restaurant/china/shanghai/detail/Jia%20Jia%20Tang%20Bao%20(Huang%20He%20Road)-11144394) ✅ 10.12.2026
+- **Yang's Dumplings** (小杨生煎) — сеть, жареные булочки 生煎 с бульоном и хрустящим дном · напротив Jia Jia: 97 Huanghe Rd, `黄河路97号`; ещё 54–60 Wujiang Rd, Цзинъань, и много других — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [SmartShanghai](https://www.smartshanghai.com/listings/dumplings)
+- **Ren He Guan** (人和馆) — шанхайская кухня в интерьере 1930-х, живая музыка, 1 звезда Michelin, в гиде с пометкой «для семей». Заказать: 红烧肉 `тушёная свинина, порция 27 ¥`, 蟹粉捞饭 `рис с крабом`, 熏鱼 `копчёная рыба`, 酒酿圆子 `десерт`. Часто полно — приходить к открытию · 407 Zhaojiabang Rd, Сюйхуэй, `徐汇区肇嘉浜路407号` · 11:00–14:00, 17:00–21:30, в выходные вечером с 16:30 — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [Michelin](https://guide.michelin.com/sg/zh_CN/shanghai-municipality/shanghai/restaurant/ren-he-guan-zhaojiabang-road), [SmartShanghai](https://www.smartshanghai.com/venue/19171/ren_he_guan_zhaojiabang_lu) ✅ 10.12.2026
 - **鑫月咖啡馆** — кафе с традиционными китайскими пельменями ⚠️ `адреса нет в посте, искать в Amap по названию` — [marytravelekb](https://www.instagram.com/p/Df1CzV_oJxc/)
 - **Shang Tang** (云南小馆) — юньнаньская кухня · Jiujiang Rd 686
 - **Haidilao** (海底捞) — надёжная сеть хот-потов, славится сервисом, есть детские стулья. Очереди 1,5–3 ч вечером и в выходные — идти в будни днём — [alena_muteva](https://www.instagram.com/p/DarxIExpZlc/), [kargopoltsevaaaa](https://www.instagram.com/p/DfHvVtlsFcw/)
@@ -1023,6 +1029,11 @@
 - **Bella Napoli** — итальянская кухня · Changle Rd 946
 - **Bottega** — неаполитанская пицца · Shaanxi North Rd 457
 - **Mercato** — итальянский, Мишлен, вид на Шанхай · Three on the Bund, 3 этаж
+- **Fat Cow** — американская бургерная-дайнер, большие порции, хвалят молочные коктейли · 135 Yanping Rd, Цзинъань, `延平路135号` `по SmartShanghai, единственный оставшийся из трёх` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [SmartShanghai](https://www.smartshanghai.com/listings/all-you-can-eat/burger/)
+- **Homeslice** — нью-йоркская пицца кусками на закваске · Shankang Li, 358 Kangding Rd, Цзинъань, `康定路358号`; Nanyang 1931, B1, 111 Yude Rd, Сюйхуэй; 98 Weifang West Rd, Пудун — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [SmartShanghai](https://www.smartshanghai.com/venue/21751/homeslice_kangding_lu)
+- **TABANI** — русская кухня: борщ, драники, блины, гречка; владельцы говорят по-русски ⚠️ `адрес искать в Amap/Dianping` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g)
+- **Flying Elephant** — русская кухня: борщ, селёдка под шубой · 2750 Gonghexin Rd, север Цзинъаня, `共和新路2750号` `далеко от центра` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [SmartShanghai](https://www.smartshanghai.com/listings/dining/russian/)
+- **Domino's** (达美乐), **Pizza Hut** (必胜客) — когда хочется привычного; обе доставляют через Meituan → [[#Как искать еду]]
 - **Schindler's** ⚠️ — немецкая кухня на набережной — [nataly_shanghai](https://www.instagram.com/p/DeWcfESzYGT/)
 
 **Азиатские сети и недорогая еда**
