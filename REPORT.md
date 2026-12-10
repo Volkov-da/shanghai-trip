@@ -727,6 +727,7 @@
 - **North Bund Green Land** — панорама Пудуна почти без туристов, кофейни с видом
 - **1933 Old Millfun** — бывшая скотобойня, теперь арт-пространство с магазинами и кафе
 - **1000 Trees** — ТЦ-«гора» с деревьями на террасах, магазин экзоскелетов HyperShell. Рядом арт-квартал **M50** — [YouTube](https://www.youtube.com/watch?v=nCXbShyNIts)
+- **Парк Лу Синя** (鲁迅公园, бывший Hongkou Park) — городской парк, где гуляют местные; на острове посреди озера — кафе **One Step** (一尺花园, One Foot Garden) → [[#Кофе]] · метро Hongkou Football Stadium, линии 3 и 8 — [The Paper](https://m.thepaper.cn/newsDetail_forward_32733829) · 10.12.2026
 - **Храм Нефритового Будды** — бесплатно ⚠️, до 16:30 · с малышом: ✅ · утро · людей меньше, чем в Цзинъане, можно увидеть службу — [leva_cheng](https://www.instagram.com/p/De9th_AjARp/)
 
 **Для детей**
@@ -956,6 +957,7 @@
 - **13 de Marzo** — кофе с мишкой на стаканчике · Anfu Rd 322 `по отзывам, кофе так себе — ради фото`. Рядом пространство бренда с огромными мишками — [patipaco](https://www.instagram.com/p/DdOkz6-yaMt/)
 - **LA COUR Brunch & Bistro** (La Cour Bar & Cafe) — кафе с живой альпакой Сяоци, бродит по залу до 20:00, покормить — 10 ¥. Официанты — глухонемые, общаются жестами · Changle Rd, French Concession ⚠️ `номер дома — в Amap по LA COUR 长乐路` — [vasya.talks](https://www.instagram.com/p/DfuXeSlIXqA/), [Le Petit Journal](https://lepetitjournal.com/shanghai/actualites/shanghai-des-alpagas-dans-les-cafes-453996) · 09.12.2026
 - **Rosy / Drip** — кафе с двумя таксами ⚠️ `название записано на слух из видео dokolina, в поиске не нашлось — искать в Amap и Xiaohongshu по 腊肠 咖啡 武康路`
+- **One Step** (一尺花园, One Foot Garden) — шанхайская сеть кафе в парках и старых особняках, больше 40 точек в городе. Филиал в парке Лу Синя открыт в 2026: зал на острове посреди озера в старом здании со стеклянным павильоном, открытая терраса. Полки с книгами, хвалят горячий шоколад; спрятаться от холода · парк Лу Синя, Хункоу → [[#Север: Хункоу, Северный Бунд, Путо]] — [0vasilina](https://www.threads.com/@0vasilina), [The Paper](https://m.thepaper.cn/newsDetail_forward_32733829), [Цземянь](https://www.jiemian.com/article/13889052.html) ✅ 10.12.2026
 - **兔月屋** — кафе с живыми кроликами · Changle Village
 - **Starbucks Reserve Roastery** — самая большая обжарочная Starbucks · Nanjing West Rd
 - **Holiland Travel** — кофе с видом на Восточную жемчужину · 168 Lujiazui West Rd
