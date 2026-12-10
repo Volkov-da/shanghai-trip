@@ -643,7 +643,7 @@
 - **Wukang Road, Anfu Road** — бесплатно · с малышом: коляска ✅ · утро
 - **Wukang Mansion** (武康大楼) — дом-«утюг», одна из главных фотолокаций · `淮海中路1850号` · бесплатно, снаружи — [patipaco](https://www.instagram.com/p/DdOkz6-yaMt/)
 	- В декабре — рождественский декор в кафе и у старых вилл, улица в платанах — [skyewalkhangzhou](https://www.instagram.com/p/DeuE3DeJjmn/)
-- **Магнитики с фото** — обязательно. В Wukang Road Tourist Information Centre делают фото и печатают из него магнит · 393 Wukang Rd `напротив магазина Subdued` · 9:00–17:00, в выходные и праздники до 20:30 — [suhadawang](https://www.instagram.com/p/Dcu9IRcBXji/)
+- **Магнитики с фото** — обязательно. В Wukang Road Tourist Information Centre делают фото и печатают из него магнит · 393 Wukang Rd `напротив магазина Subdued` · 9:00–17:00, в выходные и праздники до 20:30 · ~500 руб (~45 ¥) · идти прямо по Wukang Rd от дома Укан — [suhadawang](https://www.instagram.com/p/Dcu9IRcBXji/), dokolina `скриншот, 10.12.2026`
 - **HAUS NOWHERE** — пространство Gentle Monster с роботизированной «таксой», кафе Nudake, Tamburins, галерея на 2 этаже · 798–812 Huaihai Middle Rd — [arischenka.m](https://www.instagram.com/p/Dd69iUnPM2n/)
 - **TX Huaihai** (TX淮海) — ТЦ как арт-пространство: 7-метровый Лего-человечек и интерактивный магазин LEGO, где можно собрать свою игрушку ⚠️ `инсталляция временная, ноябрь 2026` · 523 Huaihai Middle Rd, `黄浦区淮海中路523号` · ~11:00–22:00, лучше вечером: атмосфера, фотозоны · там же Pane, BLACKHEAD и MUVA — [medvedveter](https://www.instagram.com/p/Df1zZWYtZhK/), [annimo.one](https://www.instagram.com/p/Dgj9JN4IKng/), [Travel of China](https://www.travelofchina.com/tx-huaihai-shanghai-guide/) · 09.12.2026
 
@@ -953,6 +953,7 @@
 - **CUBIC 3** — кофе в стакане −86 °C · Yongkang Rd
 - **13 de Marzo** — кофе с мишкой на стаканчике · Anfu Rd 322 `по отзывам, кофе так себе — ради фото`. Рядом пространство бренда с огромными мишками — [patipaco](https://www.instagram.com/p/DdOkz6-yaMt/)
 - **LA COUR Brunch & Bistro** (La Cour Bar & Cafe) — кафе с живой альпакой Сяоци, бродит по залу до 20:00, покормить — 10 ¥. Официанты — глухонемые, общаются жестами · Changle Rd, French Concession ⚠️ `номер дома — в Amap по LA COUR 长乐路` — [vasya.talks](https://www.instagram.com/p/DfuXeSlIXqA/), [Le Petit Journal](https://lepetitjournal.com/shanghai/actualites/shanghai-des-alpagas-dans-les-cafes-453996) · 09.12.2026
+- **Rosy / Drip** — кафе с двумя таксами ⚠️ `название записано на слух из видео dokolina, в поиске не нашлось — искать в Amap и Xiaohongshu по 腊肠 咖啡 武康路`
 - **兔月屋** — кафе с живыми кроликами · Changle Village
 - **Starbucks Reserve Roastery** — самая большая обжарочная Starbucks · Nanjing West Rd
 - **Holiland Travel** — кофе с видом на Восточную жемчужину · 168 Lujiazui West Rd
@@ -1092,6 +1093,8 @@
 - ТЦ **IAPM** — рядом с Huaihai Road
 - **Big Gallery** — игрушки и сувениры на тему искусства: фигурки и blind box серий «Великие художники» и Museum Bandits, Фрида Кало, мягкие игрушки, магниты; ~29–299 ¥ · 595 Huaihai Middle Rd, `淮海中路595号` · метро Huaihai Middle Rd, линия 13, выход 1, или Jiaotong University, линия 11, выходы 6/7 — [my_shanghaidiary](https://www.instagram.com/p/DgWmsrMhxus/) · 09.12.2026
 - ТЦ **TX Huaihai** — местные бренды, которые раньше продавались только онлайн, независимые дизайнеры, стритвир; ходить без плана · 523 Huaihai Middle Rd → [[#French Concession и Хуайхай-роуд]] — [annimo.one](https://www.instagram.com/p/Dgj9JN4IKng/)
+- **Ader Error** — корейский бренд, первый флагман в Китае Ader Error Shanghai Space: у входа огромная скульптура далматинца, популярная фототочка. Второй магазин — в IFC, Пудун ⚠️ `точный адрес флагмана — в Amap по Adererror Shanghai Space` — dokolina, [City News Service](https://www.citynewsservice.cn/articles/cns/lifestyle/first-in-china/rkl5w03n), [Jing Daily](https://jingdaily.com/intels/2026-06/01/ader-error-opens-2nd-shanghai-store-at-ifc) · 10.12.2026
+- **Drunk Rabbit** ⚠️ `название из видео dokolina, в поиске не нашлось — искать в Amap и Xiaohongshu`
 - **STAPLE** — нью-йоркский стритвир с голубем на логотипе, первый магазин за пределами Нью-Йорка, открыт 30.10.2025 · 538 Huaihai Middle Rd, `淮海中路538号` — [leva_cheng](https://www.instagram.com/p/DeT6ZdajPAK/), [SmartShanghai](https://www.smartshanghai.com/venue/34426/staple_huaihai_zhong_lu)
 
 **Синьтяньди и Тяньцзыфан**
