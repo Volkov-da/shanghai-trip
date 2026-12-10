@@ -1174,6 +1174,26 @@
 - **Тяньшаньский чайный рынок** — тысячи сортов чая и посуда
 - **G3studio** (快乐冠军大头贴) — плёночные камеры, можно купить как сувенир: 148, 168 и 188 ¥. Ещё необычные сувениры, фотобудка, кофе с вашим фото · 1361 Yuyuan Rd, Чаннин, `愚园路1361号` · метро Zhongshan Park, выход 8, ~330 м — [il520li](https://www.instagram.com/p/DbsvK0CSvvq/)
 
+**Торговые центры по уровню цен** — [alexey_golikov](https://www.threads.com/@alexey_golikov/post/DfkWbksjQYn) · 10.12.2026 `перед поездкой проверять бренды в Amap: магазины часто переезжают`
+
+*Средний сегмент*
+- **HKRI Taikoo Hui** (兴业太古汇) — Цзинъань · 789 West Nanjing Rd · метро West Nanjing Rd (2/12/13) · Louis Vuitton, Chanel, COS, lululemon, Starbucks Reserve Roastery, NikeSKIMS · 250+ брендов, зелёная стена на фасаде
+- **K11 Art Mall** (K11购物艺术中心) — Хуанпу · 300 Huaihai Middle Rd · метро South Huangpi Rd (1) · Max Mara, Yohji Yamamoto, ICICLE, POP MART, BANDAI · ТЦ и арт-пространство, нишевые дизайнеры на B2
+- **Global Harbor** (环球港) — Путо · 3300 North Zhongshan Rd · метро Jinshajiang Rd (3/4/13) · lululemon, adidas, New Balance, Ralph Lauren, H&M · 400+ брендов, купола; здесь игровая PoPome → [[#Север: Хункоу, Северный Бунд, Путо]]
+- **Super Brand Mall** (正大广场) — Луцзяцзуй · 168 Lujiazui West Rd · метро Lujiazui (2) · Zara, Uniqlo, Muji, SEPHORA, MINISO, POP MART · 13 этажей, вид на телебашню, практичный семейный ТЦ, рядом набережная
+
+*Масс-маркет*
+- **Century Link** (世纪汇广场) — Пудун · 1192 Century Ave · метро Century Ave (2/4/6/9) · Zara, H&M, Urban Revivo, Muji, Nike, Decathlon, Anta · подземный этаж в стиле старого Шанхая
+- **Neo Young 6** (新六百YOUNG) — Сюйхуэй · 932 Hengshan Rd · метро Xujiahui (1/9/11), выход 13 · MUSINSA Standard, SMTOWN, городской флагман MUJI, POP MART, LEGO, Talking Tom Heroes `игровая` · открыт в 04.2026 на месте универмага Pacific, больше половины магазинов — первые в Шанхае или Китае; делает ставку на семьи с детьми — [The Paper](https://m.thepaper.cn/detail/33120287), [NetEase](https://c.m.163.com/news/sub/T1531790758874.html) ✅
+- **Qipu Road Market** (七浦路服装市场) — оптово-розничный рынок одежды: джинсы, куртки, обувь, футболки от 20–30 ¥; торговаться — начальная цена завышена в 2–3 раза · Qipu Rd · метро Tiantong Rd (10/12)
+- **AP Plaza** (亚太盛汇) — «рынок подделок» прямо в метро: сумки, часы, чемоданы, игрушки; торговаться · станция Science and Technology Museum (2), Пудун
+
+*Люкс*
+- **Shanghai IFC** (上海国金中心) — Луцзяцзуй · 8 Century Ave · метро Lujiazui (2) · выход на набережную
+- **Plaza 66** (恒隆广场) — Цзинъань · 1266 West Nanjing Rd · метро West Nanjing Rd · в 2026 обновлён; детская одежда на 4 этаже → [[#Детские концепт-сторы]]
+- **iAPM** (环贸iapm) — 999 Huaihai Middle Rd · метро South Shaanxi Rd (1/10/12) · Apple Store, Onitsuka Tiger, % Arabica, M Stand · до 23:00
+- **Taikoo Li Qiantan** (前滩太古里) — Пудун · 500 Dongyu Rd · метро Oriental Sports Center (6/8/11) · ТЦ под открытым небом с террасами и зеленью
+
 **Адрес уточнить в Amap**
 
 - **Gull** — одежда
