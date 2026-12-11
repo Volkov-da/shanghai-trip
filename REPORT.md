@@ -703,6 +703,7 @@
 
 *Обеды и ужины*
 
+- **Classique** (柯莱榭) — **безлимит**, французский шведский стол: 50+ блюд, морепродукты, мясо, утиное конфи, французские закуски и десерты. Обед от 93 ¥ (≈13 €), обед с 13 видами алкоголя ~138 ¥, ужин ~198–200 ¥, выбор богаче `цена для детей неизвестна` · обед 11:30–14:00, ужин 17:30–21:30 · 1124-2 Beijing West Rd, у Shaanxi North Rd `上海市静安区北京西路1124-2号` `≈1,5 км от Музея естественной истории` ⚠️ — [alena_muteva](https://www.instagram.com/p/Dgca97ntNAh/)
 - **喜家德** — сеть пельменных, с креветкой · Wujiang Rd 269 — [leva_cheng](https://www.instagram.com/p/DR6obWnDLJk/), [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g)
 - **Blossom** (瑰禧) — чаошаньская кухня, Bib Gourmand, группа звёздного Amazing Chinese Cuisine. Заказать: 卤猪脚 `свиная ножка`, 豆酱鲳鱼 `рыба в соевой пасте`, 潮汕卤鹅 `маринованный гусь` · 100–180 ¥ (14–24 €) · Plaza 66, 5 этаж, 1266 West Nanjing Rd `南京西路1266号5楼` · 11:00–14:00, 17:00–21:30 ✅ — [tati_nechvolod](https://www.instagram.com/p/DeV6ZOcmJPE/)
 - **KOSMOS** (东欧斯拉夫酒馆) — русская и славянская кухня: селёдка с чёрным хлебом, оливье, драники со сметаной · 819 North Shaanxi Rd `陕西北路819号` · 12:00–00:00 — [baglaeva_adisa](https://www.instagram.com/p/DfeR7zwRWPF/), [kosmos_in_shanghai](https://www.instagram.com/kosmos_in_shanghai/)
