@@ -520,9 +520,9 @@
 | Adidas Originals, Anfu Rd | без выходных | Citadines |
 | 肉肉大米, котлеты | сеть | любая |
 
-- **Пн закрыты:** сад Юйюань, старое здание Шанхайского музея, Shanghai Greenhouse Garden, библиотека Zikawei, Shanghai Library East, NEOBIO Family Park ⚠️, Рождественская ярмарка Bund Source `пн и вт, до 27.12`
+- **Пн закрыты:** сад Юйюань, старое здание Шанхайского музея, Музей науки и технологий, Shanghai Greenhouse Garden, China Art Museum, MAM, Power Station of Art, West Bund Museum, библиотека Zikawei, Shanghai Library East, NEOBIO Family Park ⚠️, Рождественская ярмарка Bund Source `пн и вт, до 27.12`
 - **Вт закрыты:** Музей естественной истории, Shanghai Museum East
-- Музей науки и технологий — выходной уточнить ⚠️
+- **Ср закрыт:** Urban Planning Exhibition Center · **без выходных:** MAP `с 16.12`
 - Выходные и 1–3 января — толпы → [[#Общие правила]]
 
 ## Шаблон дня
@@ -603,11 +603,12 @@
 
 **Достопримечательности**
 
-- **Шанхайский музей, старое здание** — только платная выставка «世界树之巅: древние цивилизации Америки» до 14.11.2027, билет всем · Trip.com или касса · пн закрыт · 201 Renmin Ave — [Shanghai Observer](https://www.shobserver.cn/sgh/detail?id=4066231) ✅
+- **Шанхайский музей, старое здание** — только платная выставка «世界树之巅: древние цивилизации Америки» до 14.11.2027, билет всем · Trip.com или касса · 9:00–17:00, вход до 16:00 ⚠️ `у my_shanghaidiary — до 15:00`, пн закрыт · 201 Renmin Ave `黄浦区人民大道201号` · метро People's Square (1/2/8), выход 1 — [Shanghai Observer](https://www.shobserver.cn/sgh/detail?id=4066231), [Бэньдибао](https://m.sh.bendibao.com/tour/305522.html), [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/) ✅
 	- Постоянная коллекция — **Shanghai Museum East** → [[#Пудун: Цзиньцяо, Century Park, Экспо]]
 - **Народный парк** — бесплатно · ✅ · днём
 - **Парк женихов и невест** — по выходным в Народном парке
 - **Парк Яньчжун** (延中绿地) — световое шоу, до 19:00
+- **Urban Planning Exhibition Center** — музей градостроительства · 9:00–17:00, вход до 16:00, **ср выходной** · 100 Renmin Ave `黄浦区人民大道100号` · метро People's Square (1/2/8), выход 2 — [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/)
 
 **Еда**
 
@@ -625,6 +626,7 @@
 
 **Достопримечательности**
 
+- **Power Station of Art** (上海当代艺术博物馆) — музей современного искусства в бывшей электростанции на набережной, южнее Старого города; внутри книжный Dododo → [[#Книжные магазины]] · 11:00–19:00, вход до 18:00, пн выходной · 678 Miaojiang Rd `黄浦区苗江路678号` · метро South Xizang Road (4/8), выход 2 — [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/), [Yicai](https://www.yicai.com/news/103049817.html)
 - **Сад Юйюань + Храм городского бога** — 30–40 ¥ ⚠️ · ступени, эргорюкзак · к 9:00, пн закрыт `сад до 16:30, вечером — только базар; спокойнее — сад Shenyuan, [[#Пудун: Цзиньцяо, Century Park, Экспо]]`
 	- Вход до 16:00, ~1 час. Чайный дом Huxinting (~300 ¥ на человека) — переплата. Внутри толпа, архитектура вокруг — бесплатно `метро 豫园` — [leva_cheng](https://www.instagram.com/p/De9th_AjARp/). Сувениры чуть в стороне в разы дешевле. Вечером с подсветкой красивее — [YouTube](https://www.youtube.com/watch?v=o3h_OZvSXkg), [TRVLOGUE](https://www.trvlogue.com/en/yu-garden-shanghai-tickets)
 
@@ -650,6 +652,8 @@
 - **Набережная Пудуна** — бесплатно · коляска ✅ · вместе с океанариумом
 	- Велодорожка Pudong Binjiang East Bund Cycling Route вдоль всей набережной, старт — метро Xiepu Road (14), выход 4. Прокатные велосипеды по QR без детского кресла `с малышом — пешком` — [sveta.zhadambaeva](https://www.instagram.com/p/DgcZc7hyibx/)
 - **Круглый пешеходный мост** — вид на Восточную жемчужину
+- **Museum of Art Pudong (MAP)** (浦东美术馆) — на набережной, огромные панорамные окна, видны даже с Бунда · закрыт 16.11–15.12, с **16.12** выставка Дэмиена Хёрста, с 18.12 — «Звуковой театр» Димитри · 10:00–21:00, вход до 20:00, без выходных · 2777 Binjiang Ave `浦东新区滨江大道2777号` · метро Lujiazui (2), выход 1 — [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/), [Shanghai Observer](https://www.shobserver.cn/sgh/detail?id=4089034) ✅
+- **Modern Art Museum Shanghai (MAM)** — современное искусство на набережной Пудуна, до Луцзяцзуя пешком по набережной · 10:00–18:00, вход до 17:30, пн выходной `график до 13.12.2026` · 4777 Binjiang Ave `浦东新区滨江大道4777` · метро South Pudong Road (2) — [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/)
 - **Парк Lujiazui Central Green** (陆家嘴中心绿地) — газоны и пруд среди небоскрёбов, тихо · бесплатно · коляска ✅, место для дневного сна — [zatoneckuchno](https://www.instagram.com/p/DgJ00TZR35r/)
 
 **Для детей:** [[#Игровые и детские места]]
@@ -671,7 +675,7 @@
 **Достопримечательности**
 
 - **Музей естественной истории** — обязательно
-	- `北京西路500号 · Beijing West Rd 500` · метро 13, Natural History Museum (自然博物馆), выход 1
+	- `北京西路510号 · Beijing West Rd 510` `в некоторых гидах ошибочно 500` · метро 13, Natural History Museum (自然博物馆), выход 1
 	- 9:00–17:00, вход до 16:00, **вторник выходной** `с 03.2026, раньше был пн — [Пэнпай](https://www.thepaper.cn/newsDetail_forward_32574698)`, сб до 20:00. 30 ¥, дети до 1,3 м или до 6 лет бесплатно. Слот заранее
 	- 5 этажей: скелет кита над головой, тираннозавр в полный рост. **Толпы к 10:00** — к открытию — [kristina_bychina](https://www.instagram.com/p/Dbav-15NdFP/)
 	- Здание-раковина наутилуса. Зал динозавров с рычащими роботами `малыш может испугаться`, табло рождаемости и смертности в реальном времени, «мемный» лев-чучело, трёхэтажная стена рогов, панно из тысяч бабочек, стая птиц под куполом — [mityabainazarov](https://www.instagram.com/p/DeoLtYvISz7/)
@@ -788,6 +792,7 @@
 	- Новое здание среди исторических · 158 Caoxi North Rd `徐汇区漕溪北路158号` · метро Xujiahui (1, 9, 11), выход 3 · 9:00–21:00, вход до 20:30 ⚠️ `где-то 9:00–17:00` — [gabril_irina](https://www.instagram.com/p/DfrCujCo6Z4/), [Shine](https://www.shine.cn/news/metro/2301014632), [Meet in Shanghai](https://www.meet-in-shanghai.net/en/guide/xujiahui-origin-city-walk-424594/)
 - **Ботанический сад, оранжереи** — ~40 ¥ ⚠️ · ✅, тепло · любой день
 - **West Bund** — бесплатно · коляска ✅ · днём
+- **West Bund Museum** (西岸美术馆) — вид на город; на B1 до **17.01.2027** иммерсивная выставка «Prehistoric Planet: Dinosaurs» (史前星球) BBC: 360° динозавры, ~1 ч, для всех возрастов, 58–138 ¥ `малыш может испугаться темноты и рёва` · 11:00–18:00, вход до 17:00, пн выходной · 2600 Longteng Ave `徐汇区龙腾大道2600` · метро Yunjin Road (11), выход 3 — [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/), [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UniqueExperience-travelinshanghai/20260710/7986b711af2e453888b27e7dcebed9ee.html) ✅
 - **Храм Лунхуа** (龙华寺, Longhua Temple) — самый старый и большой храмовый комплекс Шанхая, пагода (только снаружи), медный колокол 3+ т · 10 ¥ ⚠️ `где-то пишут — бесплатно` · 7:10–16:30, лучше утром · 2853 Longhua Rd `徐汇区龙华路2853号` · метро Longcao Rd (3) или Longhua (11, 12). 31.12 21:00–02:00 — новогодний удар в колокол, 120 ¥ `поздно и толпы` — [olgazuii](https://www.instagram.com/p/Dc06ASzsWYH/), [China Daily](https://govt.chinadaily.com.cn/s/201712/05/WS5b78449c498e855160e8ce36/longhua-temple.html), [Travel China Guide](https://www.travelchinaguide.com/attraction/shanghai/longhua.htm)
 
 **Для детей:** [[#Игровые и детские места]]
@@ -811,10 +816,11 @@
 **Достопримечательности**
 
 - **Shanghai Museum East** (上海博物馆东馆) — обязательно · **бесплатно, без брони**, по паспорту · ✅ ровно, коляска везде · вт закрыто
-	- Новое здание, 2024, втрое больше старого: 5 этажей, 20 залов. Древнее китайское искусство: бронза, скульптура, живопись, каллиграфия, печати, керамика, нефрит, монеты; 10 главных «национальных сокровищ». Быстрый осмотр ~2,5 ч
+	- Новое здание, 2024, втрое больше старого: 5 этажей, 20 залов. Древнее китайское искусство: бронза, скульптура, живопись, каллиграфия, печати, керамика, нефрит, монеты; 10 главных «национальных сокровищ». Быстрый осмотр ~2,5 ч; подняться наверх — красивый вид
 	- **Детям:** 3 этаж, «Дворец исследования древних цивилизаций» (古代文明探索宫) — бесплатно, QR через Alipay на месте, подводная археология с роботом-экскурсоводом ⚠️ `для школьников`
 	- 10:00–18:00, вход до 17:00 · с B1, восточные ворота у Dingxiang Rd, досмотр · 1952 Century Ave `浦东新区世纪大道1952号` · метро Shanghai Science and Technology Museum (2), выход 8, или Xiangcheng Rd (4), выход 2. Рядом Музей науки — совместить
 	- `S-тир у гида` [chen_inchina](https://www.instagram.com/p/DdoVEyyP5hZ/) · [правительство Шанхая](https://english.shanghai.gov.cn/en-MuseumsGalleries/20241205/756c96bd7dd940378b9ac056f11429e2.html), [Shanghai Observer](https://www.shobserver.cn/sgh/detail?id=4066231), [探索宫](https://www.shobserver.cn/sgh/detail?id=4091103) ✅
+- **China Art Museum** (中华艺术宫) — красный павильон Китая с Экспо-2010, рядом Greenhouse · 10:00–18:00, вход до 17:00, пн выходной · 153 Shangnan Rd `浦东新区上南路153` · метро China Art Museum (8), выход 3 — [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/)
 - **Shanghai Greenhouse Garden** — 98 ¥ в будни, 128 ¥ в выходные · ✅, тепло · будни
 	- Expo Culture Park: стеклянные «облака» с пустыней, тропическим лесом, водопадами. Билеты онлайн, в будни почти пусто. Рядом China Art Museum и Mercedes-Benz Arena с подсветкой — [mishel_cheshko](https://www.instagram.com/p/DdBzoL8yb5R/)
 	- 199 Jiming Rd · 9:00–21:00, пн выходной — [filatova_ale](https://www.instagram.com/p/Df-JsjjSE18/)
@@ -1077,7 +1083,7 @@
 
 - **Музей науки и технологий** — интерактив, роботы, космос, водная зона · метро 上海科技馆 (2) · в непогоду
 	- **Открылся в 2026 после почти 3 лет ремонта:** 10 зон от дикой природы и строения Земли до космоса, 80% экспонатов можно трогать, опыты, роботы; крупнейший в Китае купольный кинотеатр и LED-кинотеатр. На всё — несколько часов. Выходы метро 7 и 8 — прямо к площади — [china_guide](https://www.instagram.com/p/DgH8bo5OzzH/), [Синьхуа](https://www.news.cn/tech/20260128/90307bedb84b4652acbeaaec5b3cade3/c.html), [Пэнпай](https://www.thepaper.cn/newsDetail_forward_32351786)
-	- ⚠️ `после ремонта выходной уже не общий пн — день, часы, цену проверить на Trip.com`. Рядом Shanghai Museum East
+	- **Пн выходной** — [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/) `сеть больше не закрывается вся по пн, у научного музея — пн; цену — Trip.com`. Рядом Shanghai Museum East
 	- 9:00–17:00, билеты до 16:00, `浦东新区世纪大道2000号`. Бесплатная игровая на 1 этаже — от 3 лет — [shanghaimomcation](https://www.instagram.com/p/DYWOaBMoWHq/), [mariakadyrova_shanghai](https://www.instagram.com/p/DZ7fXKYDLNo/?img_index=1)
 - **Peppa Pig World of Play** — игровая · LCM Plaza · по желанию
 - **Mini Mars, Цзиньцяо** — **рядом с Green Court**: 518 Lantian Rd, 1F-07 `浦东新区蓝天路518号1F-07` · 9:30–20:00 · Baby Zone до 2 лет, «песочные часы» с шариками, супермаркет, аптека, клиника, кафе · один отзыв ругает чистоту — посмотреть до оплаты — [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/109566434.html)
