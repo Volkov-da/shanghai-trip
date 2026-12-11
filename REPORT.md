@@ -512,6 +512,7 @@
 | Место | Выходной | Неделя |
 |---|---|---|
 | Океанариум, Луцзяцзуй | не указан, 9:00–18:00 | любая |
+| Смотровая Duoyun Books, Shanghai Tower 52 эт. | без выходных, 7:00–19:00 | Green Court |
 | Shanghai Museum East, Пудун | вторник | Green Court |
 | Музей естественной истории, Цзинъань | вторник, слот заранее | Citadines |
 | Сафари-парк, Пудун | не указан, только в сухой день | Green Court |
@@ -647,8 +648,9 @@
 
 - **Shanghai Ocean Aquarium (океанариум)** — обязательно
 	- У Восточной жемчужины · ~160 ¥, до 1 м бесплатно · 9:00–18:00, ~2 ч, коляска везде — [TRVLOGUE](https://www.trvlogue.com/en/shanghai-aquarium-tickets-2026)
-- **Shanghai Tower, 118 этаж** — 180 ¥ · лифт ✅ · ясный день
-	- 52 этаж: книжный и кофейня, кофе ~35–55 ¥, по чеку — к окнам, **есть детская зона**: вид как со смотровой за цену напитка ⚠️ `возможно, бронь в WeChat «世纪朵云»`; ещё кафе People's Coffee ⚠️ `какое здание`. На 119 этаже людей меньше. На входе регистрация по паспорту — [YouTube](https://www.youtube.com/watch?v=rLlhQdO5AfY), [YouTube](https://www.youtube.com/watch?v=o3h_OZvSXkg), [TRVLOGUE](https://www.trvlogue.com/en/shanghai-tower-tickets-guide)
+- **Смотровая: книжный Duoyun Books** (朵云书院), Shanghai Tower, 52 этаж, 239 м — **главная смотровая**: вход по покупке напитка, американо 35 ¥ (≈5 €), вместо билета на 118 этаж · детская зона · 7:00–19:00, ежедневно · ясный день; вечером — огни реки
+	- **Бронь:** WeChat → мини-приложение 朵云佰朋+ → время, телефон, пол, паспорт, число сопровождающих → сохранить код. Если людей мало, пускают по паспорту без брони
+	- **Вход:** западный вход №1 Shanghai Tower → направо → эскалатор на 2 этаж → лифт до 52 этажа. В книжном купить напиток → к окнам и на площадки 好望南角 `на реку` и 好望北角 `кафе C-Café` · `上海中心大厦，浦东新区银城中路501号，52层` — [haihai_shanghai](https://www.instagram.com/p/DgpvOuHB6tM/), [Бэньдибао](https://m.sh.bendibao.com/jingdian/shanghaiduoyunshuyuanqijiandian/), [Ctrip](https://gs.ctrip.com/html5/you/travels/2/3950223.html), [YouTube](https://www.youtube.com/watch?v=rLlhQdO5AfY), [YouTube](https://www.youtube.com/watch?v=o3h_OZvSXkg), [TRVLOGUE](https://www.trvlogue.com/en/shanghai-tower-tickets-guide) ✅
 - **Набережная Пудуна** — бесплатно · коляска ✅ · вместе с океанариумом
 	- Велодорожка Pudong Binjiang East Bund Cycling Route вдоль всей набережной, старт — метро Xiepu Road (14), выход 4. Прокатные велосипеды по QR без детского кресла `с малышом — пешком` — [sveta.zhadambaeva](https://www.instagram.com/p/DgcZc7hyibx/)
 - **Круглый пешеходный мост** — вид на Восточную жемчужину
@@ -1360,7 +1362,7 @@
 
 **Луцзяцзуй**
 
-- **Duoyun Books** (朵云书院) — самый высокий книжный, 52 этаж Shanghai Tower, 239 м, детская зона → [[#Луцзяцзуй, Пудун]]
+- **Duoyun Books** (朵云书院) — самый высокий книжный, 52 этаж Shanghai Tower, 239 м, наша главная смотровая → [[#Луцзяцзуй, Пудун]]
 
 **Цяньтань** `рядом детские магазины Crystal Plaza → [[#Детские магазины]]`
 
