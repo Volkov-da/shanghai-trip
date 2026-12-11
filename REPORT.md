@@ -1047,7 +1047,6 @@
 - **Bebacked** — пекарня, очередь, пекут нон-стоп
 - **WHITE & SOLID** (白实生奶油工坊) — торты на сливках, «самый несладкий», целиком и кусочками с фруктами; навынос и доставка, по пятницам акции, очереди · искать 白实生奶油工坊 `пост рекламный` — [in__n_out_](https://www.instagram.com/p/DctGUdzzPTo/), [Weibo](https://weibo.com/2/detail/comos:niuptaz7470262)
 - Кондитерская «с зелёными пакетами» ⚠️ `название неизвестно` — [dm.istomin_](https://www.instagram.com/p/DdTBJWxu8bo/)
-- **Rosy / Drip** — кафе с двумя таксами ⚠️ `название на слух из видео dokolina; искать 腊肠 咖啡 武康路 в Amap и Xiaohongshu`
 - **阿娘面馆** — лапшичная, Мишлен, лапша с икрой краба — [tadddddyy](https://www.instagram.com/p/DTHs4cADAcl/)
 - **鑫月咖啡馆** — традиционные китайские пельмени — [marytravelekb](https://www.instagram.com/p/Df1CzV_oJxc/)
 - **Canton 8** (喜粤8号) ⚠️ — дим-самы, 2 звезды Мишлен, только по брони `название по описанию` — [YouTube](https://www.youtube.com/watch?v=IyoRgO_kPR0)
@@ -1236,6 +1235,8 @@
 - **Rest & Recreation** — корейская повседневная одежда · 30 Donghu Rd, корпус 4 — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - **Hitable** — керамическая посуда · 214 Fumin Rd, у Julu Rd — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - **Lost in Echo** — шанхайский бренд: обувь, сумки, одежда · Anfu Rd ⚠️ `номер дома — Amap` — [Jiemian](https://en.jiemian.com/article/13998876.html)
+- **ROSY DOEDIAN DRIP** — одежда бренда актрисы Чжао Лусы: женский повседневный ретро, принты и вышивка с таксами, сумки, аксессуары, мерч. Внутри — две гигантские таксы в серебристых очках на диване, уши и хвосты двигаются `фото с малышом` · флагман открылся 29.09.2026 · 188 Anfu Rd `上海市徐汇区安福路188号` — [china_guide](https://www.instagram.com/p/DguoOacJihA/), [Eastmoney](https://finance.eastmoney.com/a/202612063948485885.html) ✅
+	- Главный магазин бренда **ROSYDOEDIAN** (товары для дома, игрушки, мерч с таксами Doe и Дянь) — 758 Julu Rd `巨鹿路758号`, открытие в декабре 2026 ⚠️ `проверить, открылся ли` — [Winshang](https://m.winshang.com/news742310.html)
 - **Niko and...** — японский лайфстайл, три этажа · Huaihai Rd
 - **All your colors** · Xiangyang South Rd 259 — [alena_muteva](https://www.instagram.com/p/Dcgg2JpM2Kp/)
 - Сапоги, очки, рюкзаки · Wulumuqi Middle Rd 336
