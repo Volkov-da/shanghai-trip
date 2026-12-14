@@ -1,0 +1,9 @@
+{
+  "id": "hanzi-copy",
+  "name": "Hanzi Copy",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Нажатие на иероглифы в режиме чтения копирует их в буфер обмена.",
+  "author": "Claude",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,14 @@
+/* Иероглифы, которые копируются нажатием */
+.hanzi-copy {
+  cursor: copy;
+  border-bottom: 1px dotted var(--text-accent);
+  border-radius: 2px;
+  transition: background-color 0.2s;
+  -webkit-tap-highlight-color: transparent;
+}
+.hanzi-copy:hover {
+  background-color: var(--background-modifier-hover);
+}
+.hanzi-copy.is-copied {
+  background-color: var(--text-highlight-bg);
+}
