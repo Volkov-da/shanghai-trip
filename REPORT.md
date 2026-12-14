@@ -1130,4 +1130,258 @@
 - **ICICLE** (之禾) — одежда из натуральных тканей, средне-премиум. **ICCF Garden Store**: две виллы 1920-х в саду, ICICLE и CARVEN, ресторан SILEX, галерея, книжный, кафе · 2 Hengshan Rd, Сюйхуэй `衡山路2号` · 10:00–21:00; ещё Super Brand Mall, 3 этаж, и Shimao на Нанкинской — [alena_muteva](https://www.instagram.com/p/DfZb3CzOha5/), [ICICLE](https://eu.icicle.com/en/storelocator/iccf-garden)
 - **to summer** (观夏) — ароматы: духи, свечи, мыло, кремы; «Три чая» — парфюм, не чай. Крем от 120 ¥, парфюм 498–998 ¥, вся коллекция на 1 этаже · 111 Hunan Rd, у Wukang Rd — [alexey_golikov](https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-), [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
 - **Queen G** (Qingzhi, 青稚) — крем для рук «по дате рождения»: стена из 366 тюбиков, бесплатная гравировка, набор из 3 — 30–80 ¥ · через дорогу от Gentle Monster; ещё East Nanjing Rd 66 `南京东路66号` и Super Brand Mall (正大广场) 3F — [alexey_golikov](https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-)
-- **Harmay** — косметика и парфюмерия · 55 Wukang Rd, у Anfu Rd `с Anfu Rd переехал в июле 20
+- **Harmay** — косметика и парфюмерия · 55 Wukang Rd, у Anfu Rd `с Anfu Rd переехал в июле 2026` — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
+- **Danxie** (淡写) — милые сувениры: 365 цветов, по одному на день года — вещи со «своим» цветком и бесплатной гравировкой; магниты, блокноты, аксессуары, косметика · 814 Lane 1–7 / 816 Lane 1–58 Huaihai Middle Rd, у Guotai Apartment; 244 Anfu Rd · 9:00–22:00 — [lolapi.me](https://www.instagram.com/p/DftnWZhzgrS/)
+- **Big Gallery** — игрушки и сувениры про искусство: blind box «Великие художники» и Museum Bandits, Фрида Кало, мягкие игрушки, магниты; ~29–299 ¥ · 595 Huaihai Middle Rd `淮海中路595号` · метро Huaihai Middle Rd (13), выход 1, или Jiaotong University (11), выходы 6/7 — [my_shanghaidiary](https://www.instagram.com/p/DgWmsrMhxus/)
+- Шоколадная фабрика-магазин с домом Укан из шоколада: варят на глазах, плитки, шоколадное пиво · 328 Wulumuqi Middle Rd `上海市静安区乌鲁木齐中路328号` — [alena_muteva](https://www.instagram.com/p/Dcp5wlUM0pT/)
+- **Uniqlo** — новый флагман, 1–3 этажи Huaihai 755 `переехал, старые гиды ведут не туда` · для такси: `上海市黄浦区淮海中路755号 淮海755 1-3层` — [mariakadyrova_shanghai](https://www.instagram.com/p/Dfj8hxujkpa/), [kwustories](https://www.instagram.com/p/DfjTUg_hhHF/)
+- **STAPLE** — нью-йоркский стритвир с голубем, первый магазин вне Нью-Йорка, с 30.10.2025 · 538 Huaihai Middle Rd `淮海中路538号` — [leva_cheng](https://www.instagram.com/p/DeT6ZdajPAK/), [SmartShanghai](https://www.smartshanghai.com/venue/34426/staple_huaihai_zhong_lu)
+- **Masonprince** — стритвир, «огненный» и «ледяной» этажи · 528 Huaihai Middle Rd ⚠️ `данные 06.2024` — [sww.sh.gov.cn](https://en.sww.sh.gov.cn/2024-06/06/c_426820.htm)
+- **Ader Error** — корейский бренд, первый флагман в Китае Ader Error Shanghai Space с огромным далматинцем у входа — фототочка; второй магазин в IFC ⚠️ `адрес флагмана — Amap «Adererror Shanghai Space»` — dokolina, [City News Service](https://www.citynewsservice.cn/articles/cns/lifestyle/first-in-china/rkl5w03n), [Jing Daily](https://jingdaily.com/intels/2026-06/01/ader-error-opens-2nd-shanghai-store-at-ifc)
+- **Labelhood House** — китайские дизайнеры: одежда, обувь, украшения · 796 Julu Rd, у Changshu Rd — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
+- **Looknow** — мультибренд молодых марок · 156 Anfu Rd, 286 Wukang Rd, 1008 Huaihai Middle Rd, 245 Madang Rd — [FZINE](https://www.fzine.com/fashion/shanghai-clothes-shopping)
+- **Rest & Recreation** — корейская повседневная одежда · 30 Donghu Rd, корпус 4 — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
+- **Hitable** — керамическая посуда · 214 Fumin Rd, у Julu Rd — [SmartShanghai](https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai)
+- **Lost in Echo** — шанхайский бренд: обувь, сумки, одежда · Anfu Rd ⚠️ `номер дома — Amap` — [Jiemian](https://en.jiemian.com/article/13998876.html)
+- **ROSY DOEDIAN DRIP** — одежда бренда актрисы Чжао Лусы: женский повседневный ретро, принты и вышивка с таксами, сумки, аксессуары, мерч. Внутри — две гигантские таксы в серебристых очках на диване, уши и хвосты двигаются `фото с малышом` · флагман открылся 29.09.2026 · 188 Anfu Rd `上海市徐汇区安福路188号` — [china_guide](https://www.instagram.com/p/DguoOacJihA/), [Eastmoney](https://finance.eastmoney.com/a/202612063948485885.html) ✅
+	- Главный магазин бренда **ROSYDOEDIAN** (товары для дома, игрушки, мерч с таксами Doe и Дянь) — 758 Julu Rd `巨鹿路758号`, открытие в декабре 2026 ⚠️ `проверить, открылся ли` — [Winshang](https://m.winshang.com/news742310.html)
+- **Niko and...** — японский лайфстайл, три этажа · Huaihai Rd
+- **All your colors** · Xiangyang South Rd 259 — [alena_muteva](https://www.instagram.com/p/Dcgg2JpM2Kp/)
+- Сапоги, очки, рюкзаки · Wulumuqi Middle Rd 336
+- **Tamburins** — парфюмерия, в HAUS NOWHERE
+- **Drunk Rabbit** ⚠️ `название из видео dokolina, не нашлось — Amap и Xiaohongshu`
+
+**Синьтяньди и Тяньцзыфан**
+
+- **Gentle Monster** — очки · Xintiandi и HAUS NOWHERE
+- **Blan Bunny** — чай и сухофрукты, магазин «Алиса в Стране чудес» с зайцами: чай в жестяных банках ~50–100 ¥, сервизы, дегустация, сувениры, магниты · Тяньцзыфан, 3–6 Lane 210 Taikang Rd `泰康路210弄3-6号`; ещё Panlong Tiandi и ТЦ EKA, 535 Jinqiao Rd `район Green Court` — [mishlentoday](https://www.instagram.com/p/DfzNULTP09e/), [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-SpecialtyShoppingAreas/20250806/744a5d61cd9644279abbac8f34678416.html), [SmartShanghai](https://www.smartshanghai.com/listings/tea)
+
+**Бунд и Нанкинская улица**
+
+- **Shanghai First Food Store** (上海市第一食品商店) — гастроном с 1954 года, на 1 этаже бренды-долгожители: печенье-бабочка как в Park Hotel, но без многочасовой очереди, 15–60 ¥ за коробку; рулетики Ms. Juan хранятся 3 дня · 720 East Nanjing Rd `南京东路720号` `очереди перед Китайским Новым годом, в наши даты — нет` — [alexey_golikov](https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-), [Цземянь](https://m.jiemian.com/article/14009893.html) ✅
+- **Сюэхуасу** (雪花酥, snowflake crisp) — мягкая молочная нуга с печеньем, орехами, сухофруктами, на развес, вкусы от клубники до матчи. Норма 40–60 ¥ за 500 г (на фото 草莓芒果雪花酥 — 41,8 ¥), 80–100 ¥ — дорого. Выгоднее в First Food и в Юйюане `одним нравится, другим нет` — [_sweetyyy__](https://www.threads.com/@_sweetyyy__/post/Df3zp8KjlRC)
+
+![[_img/xuehuasu.jpg|250]]
+
+- **White Rabbit** — конфеты «Белый кролик», мороженое за 8 ¥, банки-телебашни, коробка с 12 вкусами, 20–100 ¥ · флагман East Nanjing Rd 409 `南京东路409号`, ещё First Food `большое ассорти многим «не зашло» — начать с маленькой пачки; другие везут по 4` — [_sweetyyy__](https://www.threads.com/@_sweetyyy__/post/Df3zp8KjlRC), [alexey_golikov](https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-)
+- **Shen Dacheng** (沈大成) — рисовые сладости с 1875 года. Коробка «万事大吉»: 4 вида пирожных (бобовая паста, матча, манго, финик), 30–60 ¥, плотные — едут в чемодане. Зелёные шарики (青团) живут 2 дня — съесть на месте · 636 East Nanjing Rd `南京东路636号`, 7:00–21:30 `часы — старые данные SmartShanghai` — [alexey_golikov](https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-), [SmartShanghai](https://www.smartshanghai.com/venue/14217/shen_dacheng_nanjing_dong_lu) ✅
+- **M&M's World** — два этажа, стена из 169 трубок, 40–150 ¥; персональные M&M's с фото или надписью — платно, хороший сувенир · 829 East Nanjing Rd, Shimao G09 — [patipaco](https://www.instagram.com/p/DdOkz6-yaMt/)
+- **LEGO Store People's Square** — флагман: модели из миллионов деталей, Восточная жемчужина, панорама Шанхая `ребёнку посмотреть` · Shimao Festival City, 1 этаж, 829 East Nanjing Rd `南京东路829号` ⚠️ `сверить в Amap` — [leva_cheng](https://www.instagram.com/p/DeT6ZdajPAK/), [LEGO](https://www.lego.com/aboutus/news/2019/october/lego-store-peoples-square), [SmartShanghai](https://www.smartshanghai.com/venue/16997/lego_flagship_shanghai_shimao_festival_city)
+- **Green Train** (绿皮火车茶礼) — чай в жестянке-вагоне, от 50 ¥, лёгкий, не бьётся · Hongyi Plaza, 299 East Nanjing Rd `南京东路299号 宏伊国际广场`; ещё Shimao Plaza 2F и Юйюань ⚠️ `какой открыт — Amap` — [alexey_golikov](https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-), [Ctrip](https://gs.ctrip.com/html5/you/travels/2/4159498.html)
+- **Shanghai Story** (上海故事) — шёлковые платки 100–1 000 ¥: спрашивать тутовый шёлк 桑蚕丝, читать этикетку до оплаты; ещё рынок Silk King · Nanjing Rd ⚠️ `номер дома — Amap` — [alexey_golikov](https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-)
+- **Pop Mart** — игрушки и blind box, два флагмана: HY Plaza, 288 East Nanjing Rd · Shimao Festival City, 829 East Nanjing Rd — [правительство Шанхая](https://english.shanghai.gov.cn/en-TrendyStores/20251205/c6eb98d2b2224f2dbd4d009ac0a5d040.html)
+- **Hirono** (小野) — первый в мире магазин персонажа Pop Mart, «аптека для настроения»: фигурки, blind box, одежда, украшения, пледы, кофе, выставка · ТЦ 中环广场 (Shanghai Central Plaza), Huaihai Middle Rd ⚠️ `этаж — Amap «Hirono小野 中环广场»` — [nanakang___](https://www.instagram.com/p/DfwcxeigFT7/), [Цземянь](https://m.jiemian.com/article/12383575.html)
+- **Huawei** — глобальный флагман в историческом здании Hardoon, East Nanjing Rd — [City News Service](https://www.citynewsservice.cn/articles/xm5gb0rk)
+- **Anta** (安踏) — крупнейший китайский спортбренд, кроссовки · флагман на пешеходной East Nanjing Rd ⚠️ `номер дома — Amap`; ANTAZERO на Wukang Rd, Anta Guanjun в IAPM — [elizavetachaika](https://www.instagram.com/p/Df7qoTnKNOa/), [Frame](https://frameweb.com/project/anta-flagship-store-shanghai), [IPE](https://wwwen.ipe.org.cn/GreenSupplyChain/BrandStoryDetail.aspx?id=104), [PRC](https://www.prc-magazine.com/gensler-partners-with-anta-official-sportwear-partner-of-the-beijing-winter-olympics/)
+
+**Народная площадь**
+
+- **Печенье-бабочка** (蝴蝶酥) Park Hotel (国际饭店), с 1930-х: пачка из 5 штук ~32 ¥, до 6 пачек в руки, хранится ~10 дней. Очередь от часа и больше — с ребёнком лучше в First Food (Нанкинская, выше) · пекарня 帆声饼屋, 28 Huanghe Rd `黄河路28号`, угол West Nanjing Rd — [alexey_golikov](https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-), [ifeng](https://news.ifeng.com/c/8wU8oPZMuYL) ✅
+- **Магазин Шанхайского музея** — деревянные телебашни-конструкторы, латунные пластины с городом, блокноты, открытки, 20–200 ¥; маленький — лучше с утра · 201 People's Ave `人民大道201号` ⚠️ `старое здание — только платная выставка → [[#Народная площадь]]; есть ли магазин в Museum East — проверить` — [alexey_golikov](https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-)
+
+**Юйюань**
+
+- **Грушевые леденцы** (梨膏糖) — травяные леденцы Старого города с XIX века, 4 жестяные банки в наборе, 20–30 ¥ за банку, хранятся месяцами · 41 Wenchang Rd `文昌路41号`, у сада ⚠️ `адрес из поста` — [alexey_golikov](https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-), [Синьминь](https://m.huanqiu.com/article/9CaKrnK1QkN)
+- **Виниловый кофе** — дрип-кофе в упаковке-пластинке, набор с кружкой и книжкой о кофе Шанхая, 60–150 ¥; бренд 遇见风之阁, его «一本上海» — в шорт-листе «Шанхайский подарок 2026» · 33 Jiuxiaochang Rd `旧校场路33号`, рынок на Fangbang Middle Rd — [alexey_golikov](https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-), [Shanghai Observer](https://www.shobserver.cn/sgh/detail?id=4088310) ✅
+
+**Луцзяцзуй**
+
+- **MINISO Pink** — флагман с огромным медведем · Super Brand Mall, 3 этаж
+
+**Цзинъань**
+
+- **Улица Юнъюань** (永源路, Yongyuan Rd) — 500 м между West Nanjing Rd и Yuyuan Rd, 5 мин от метро Jing'an Temple: первые магазины и флагманы местных брендов, поп-апы, газон посередине; по блогеру — лучше сюда, чем на Zara и аутлеты ✅
+	- **Pane** — первый флагман · 22 Yongyuan Rd
+	- **Conceive by Cotemp** — первый офлайн-флагман Cotemp, вещи в основном 1 000–2 000 ¥ (135–270 €)
+	- Ещё Onitsuka Tiger, Team China, теннисный HEAD ⚠️ `HEAD — по кадрам видео`
+	- `в комментариях: в Pane очередь ~30 мин в выходные после обеда и в праздники; одежда на любителя, футболки «по 8 тыс. ₽»`
+	- [meewmoore](https://www.instagram.com/p/DeMk4VdPRDV/), [правительство Шанхая](https://english.shanghai.gov.cn/en-FirstStores/20260128/7272bffab0814ae6adf3cb19cf4f578a.html), [City News Service](https://www.citynewsservice.cn/service/dk4xernz), [Monocle](https://monocle.com/fashion/where-to-shop-in-shanghai-15-retailers-for-fashion-furniture-and-more/)
+- **NikeSKIMS** — первый в Китае магазин женской спортивной линии Nike и SKIMS, временный, до 02.2027: одежда, обувь, аксессуары, подгонка по фигуре; леггинсы 799 ¥ (~108 €), топ 499 ¥ (~67 €) · HKRI Taikoo Hui, N130+N134, 366 Shimen 1st Rd `静安区石门一路366号` — [dariaaa.sel](https://www.instagram.com/p/DghU1sENQjV/), [China Daily](https://cn.chinadaily.com.cn/a/202609/16/WS6aaa13ffe4b09a165c78a63f.html), [Цземянь](https://m.jiemian.com/article/15161279.html) ✅
+- **PUMA Motorsport Concept Store** — первый в мире: Ferrari, McLaren, Aston Martin, BMW M, Porsche, симуляторы F1, экипировка Хэмилтона и Леклера, кроссовки с автографом Шумахера; открыт 28.11.2026 · 197 Maoming North Rd, квартал шикумэнь `上海市静安区茂名北路197号` — [adilgazy_](https://www.instagram.com/p/DgaXIddN8kd/), [FashionUnited](https://fashionunited.com/news/retail/puma-expands-motorsport-presence-with-permanent-shanghai-flagship/2026120176021) ✅
+- **Shushu/Tong** — китайский дизайнер: женственная одежда с рюшами и огромными бантами, носят Оливия Родриго и Сабрина Карпентер · флагман: 2 этаж, JC Plaza, 1225 West Nanjing Rd; ещё Labelhood, 796 Julu Rd — [elizavetachaika](https://www.instagram.com/p/DehRQ_iqwnX/), [FZINE](https://www.fzine.com/fashion/shanghai-clothes-shopping), [Monocle](https://monocle.com/fashion/where-to-shop-in-shanghai-15-retailers-for-fashion-furniture-and-more/)
+- **Arc'teryx Museum** — West Nanjing Rd, с января 2025 ⚠️ `номер дома — Amap` — [GDR](https://gdruk.com/inspire/gdrs-top-10-shanghai-retail-openings/)
+
+**Север: Путо**
+
+- **BENLAI** (本来) `аналог Uniqlo` — базовая одежда из технологичных тканей: дышит, быстро сохнет, не промокает, не мнётся; есть детская линия · ТЦ 1000 Trees (天安千树), уровень L, 600 Moganshan Rd ⚠️ `магазинов несколько — ближайший в Amap` — [elenaotuk_](https://www.instagram.com/p/DdEaRJZtobO/), [Winshang](https://m.winshang.com/news734056.html)
+
+**Запад**
+
+- **Тяньшаньский чайный рынок** — тысячи сортов чая и посуда
+- **G3studio** (快乐冠军大头贴) — плёночные камеры на сувенир 148, 168 и 188 ¥, необычные сувениры, фотобудка, кофе с вашим фото · 1361 Yuyuan Rd, Чаннин `愚园路1361号` · метро Zhongshan Park, выход 8, ~330 м — [il520li](https://www.instagram.com/p/DbsvK0CSvvq/)
+
+**Пудун, далеко: Гаоцяо**
+
+- **Лепёшки Gaoqiao** (高桥松饼) — слоёные, с бобовой пастой, рецепт 1920-х, 8–38 ¥, очень хрупкие — только в ручную кладь · старая улица Гаоцяо (浦东新区高桥老街), магазины 王泰和 и 正兴 ⚠️ `далеко — поискать в First Food` — [alexey_golikov](https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-)
+
+**Местные бренды, о которых мало пишут** — [pospelife](https://www.instagram.com/p/DfUKxQXoI-Z/)
+
+>[!note] **Коротко**
+> 1. **Urban Revivo** — китайский масс-маркет уровня Zara, «главная любовь» автора
+> 2. **W.Management, Basement FG, ONE MOMENT** — «складские» магазины молодёжной женской одежды в духе Brandy Melville: огромные залы, вещи по цветам, новинки каждую неделю; Y2K, американское ретро, «дерзкая» девичья мода
+> 3. W.Management и Basement FG — стритвир и база **~60–300 ¥** (~8–40 €); ONE MOMENT — платья и верхняя одежда **~400–800 ¥** (~55–110 €)
+> 4. Три — на Хуайхай и рядом, за одну прогулку: Urban Revivo (688), ONE MOMENT (918), Basement FG (Xinle Rd). W.Management — на Нанкинской
+
+- **Urban Revivo** (UR) — флагман «Urban Theatre» бюро Jakob + MacFarlane · 688 Huaihai Middle Rd, 1 этаж `淮海中路688号华狮688广场1层` · 10:00–22:00 ⚠️ `SmartShanghai давно не обновлял` — [SmartShanghai](https://www.smartshanghai.com/venue/19881/urban_revivo_joffre_688), [ArchDaily](https://www.archdaily.com/974595/urban-revivo-store-jakob-plus-macfarlane-architects)
+- **ONE MOMENT** (OM) — шанхайский, с 2023: ретро, банты, кружево, оборки · флагман 1 200 м², 3 этажа, Parkson, 918 Huaihai Middle Rd `淮海中路918号 淮海百盛`; ещё Gate M, West Bund Dream Center — [Winshang](https://m.winshang.com/news738801.html), [Winshang](https://m.winshang.com/news735285.html)
+- **Basement FG** (BF) — пекинский, американский стритвир и oversize, размеры свободнее Brandy Melville; особняк 1932 года, связанный с Ду Юэшэном · 82 Xinle Rd, у Xiangyang North Rd `新乐路82号` · пн–пт 11:00–21:30, сб–вс 11:00–22:00 ⚠️ `данные 2024` — [SmartShanghai](https://www.smartshanghai.com/venue/32387/basement_fg), [The Paper](https://m.thepaper.cn/newsDetail_forward_33408414)
+- **W.Management** (WM) — из Нинбо/Ханчжоу, с 2023, «сладко-дерзкий» стиль, размеры S, M, L и свободный F · Нанкинская ⚠️ `адрес — Amap` — [36Kr](https://eu.36kr.com/zh/p/3854347434398980), [The Paper](https://m.thepaper.cn/newsDetail_forward_33408414)
+
+**Китайские бренды в ТЦ** — [kulbaeva_](https://www.threads.com/@kulbaeva_/post/Df2PyZAlFDS)
+
+- **Bosideng** (波司登) — пуховики и куртки, хвалят; флагман на East Nanjing Rd открыт после ремонта 25.10.2025 ⚠️ `номер дома — Amap` — [Bosideng](https://www.bosideng.com/en/news/detail/122.html). Ещё советуют пуховики **Snow Flying** (雪中飞) и **YAYA** (鸭鸭) ⚠️
+- **MO&Co.** — как Massimo Dutti · **JNBY** (江南布衣) — необычные вещи · **361°** — спорт
+- **SANFU** (三福) — бижутерия и серебро; сеть модных мелочей для молодёжи: одежда, косметика, аксессуары, игрушки — [Lazada Brandwiki](https://brandwiki.lazada.sg/sanfu/)
+- **Neva Hu** — молодёжная одежда ⚠️ · **Amansa** — масс-маркет, дороговато, но хорошо ⚠️ `оба в поиске не нашлись — Amap`
+- Urban Revivo, ICICLE, Qingzhi — выше
+
+## Искать в Amap
+
+>[!note] Нет точного адреса — искать по названию
+
+- **好特卖 HotMaxx** — дисконтер: снеки, напитки, косметика со скидкой (часто короткий срок годности), отдел **IP 盲盒** — blind box и фигурки дешевле, чем в фирменных; «зашла за одной игрушкой — вышла с пятью пакетами» · ~сотня магазинов, обычно B1 или 2 этаж ТЦ, Amap `好特卖` ⚠️ `в 2023 находили поддельную косметику — её не брать` — [alexandra.dudina](https://www.instagram.com/p/DgCJ5TcKNEd/), [Sina](https://t.cj.sina.com.cn/articles/view/2652921813/9e205fd5001018ld0), [Wenhui](https://i.ifeng.com/c/8SzgdeDO7Od), [Winshang](https://m.winshang.com/news731327.html)
+- **Old Shanghai Snowflake** (老上海雪花膏) — традиционный крем, недорогой подарок
+- **Donguri Republic** — магазин студии Ghibli
+- **Farmer Bob** — дизайнерские игрушки, 3-метровая скульптура
+- **Twinkle Color** — мини-версии люкса дешевле бутиков · Raffles City
+- **ZZER** — винтажные люксовые сумки ⚠️ `нужно приложение с китайским номером, оплата Alipay`
+- **Gull** — одежда
+- **Onitsuka Tiger** — на улице Юнъюань
+- ⚠️ Магазин на Kangding Rd 358 — описание неполное
+- **ECOdaY** — китайские сумки: тренды со своей изюминкой, плетёные и замшевые тоуты, хобо; по блогеру до ~250 $, на JD ~99–439 ¥ `офлайн не нашёлся — Amap, Tmall, JD` — [elizavetachaika](https://www.instagram.com/p/DfYy0M3qZ4E/), [Maigoo](https://www.maigoo.com/brand/product_4231451.html)
+- **Dissona** (迪桑娜) — кожаные сумки с 1990 года, по автору с ними работает мастер Hermès; хорошая кожа, швы, фурнитура, честные цены, известны плетёными — [inspolab](https://www.instagram.com/p/DfM93z7uVOm/), [Winshang](https://m.winshang.com/news721441.html)
+- **Old Order** — модные кроссовки с 2019, много моделей, хит SKATER-001 — [elizavetachaika](https://www.instagram.com/p/Df7qoTnKNOa/), [minaeva.anna](https://www.instagram.com/p/DY5ATy5tCxL/), [old-order.com](https://old-order.com/pages/about-us)
+- **Ao Yes** (凹是) — шанхайский «новый китайский стиль», коллаборации с Zara, Disney, Nike — [elizavetachaika](https://www.instagram.com/p/DehRQ_iqwnX/), [SSENSE](https://www.ssense.com/en-qa/women/designers/ao-yes), [Jing Daily](https://jingdaily.com/posts/meet-ao-yes-the-brand-leading-neo-chinese-style)
+- **Yirantian** — китайский дизайнер, носит Хейли Бибер — [elizavetachaika](https://www.instagram.com/p/DehRQ_iqwnX/)
+
+## Книжные магазины
+
+>[!note] Часы почти нигде не указаны — смотреть в Amap
+
+**Бунд: улица Фучжоу** (福州路) `«книжная улица», три магазина рядом, 5–10 мин от Бунда · метро East Nanjing Rd (2, 10)`
+
+- **Foreign Language Bookstore** (上海外文书店) — с 1950 года, красный кирпич, 4 этажа, 50–60 тыс. книг на 35 языках; 4 этаж — манга, аниме-сувениры · 390 Fuzhou Rd `福州路390号` — [jennaisblonde](https://www.instagram.com/p/DgCuSiTq4LN/), [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
+- **Shanghai Book City** (上海书城) — 7 этажей, обновлён в 2023, фасад-стопка книг светится вечером · 465 Fuzhou Rd `福州路465号` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
+- **Baixin Books** (百新书店) — с 1912, после реконструкции 2024: книги, канцелярия, выставки, кафе, пластинки · 620 Fuzhou Rd `福州路620号` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
+
+**Северный Бунд**
+
+- **Hoshu Superyacht** (虹书舫) — книжный-яхта на Сучжоу, с 2026: мировая классика, нобелевские лауреаты, кафе · у моста Вайбайду, рядом утка 四季民福 ⚠️ `адрес — Amap` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
+- **JIC Books** (建投书局) — вид на Хуанпу, старинный читальный зал, биографии · 18 Gongping Rd, корпус 8 `公平路18号8号楼` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
+
+**Луцзяцзуй**
+
+- **Duoyun Books** (朵云书院) — самый высокий книжный, 52 этаж Shanghai Tower, 239 м, наша главная смотровая → [[#Луцзяцзуй, Пудун]]
+
+**Цяньтань** `рядом детские магазины Crystal Plaza → [[#Детские магазины]]`
+
+- **Tsutaya Books** (茑屋书店) — стеклянные стены, деревянные полки, свет через крышу, кофе · Taikoo Li Qiantan, Alley 500 Dongyu Rd — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
+- **Kubrick** (库布里克书店) — у кинотеатра: кино и литература, большие окна, кофе · Taikoo Li Qiantan, Stone Zone, 3 этаж — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260422/c2ff0ece50d940838a35422c9629e311.html)
+
+**Century Park**
+
+- **Shanghai Library East** (上海图书馆东馆) — самая большая библиотека Китая в одном здании, бесплатно · 300 Yingchun Rd / 300 Hehuan Rd `浦东新区合欢路300号` · пн закрыто ⚠️ `часы` — [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/), [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20231221/8d396938a6ab43ac87fc29e7288aa393.html)
+
+**Columbia Circle**
+
+- **Tsutaya Books** (茑屋书店, 上生新所店) — первый Tsutaya в Шанхае, испанский особняк 1924 года: камин, коринфские колонны, полки-арки, 2 этажа · Building 7, 1262 Yan'an West Rd `长宁区延安西路1262号上生新所7栋` · 10:00–22:00 ⚠️ `или до 23:00` — [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/), [SmartShanghai](https://www.smartshanghai.com/venue/21959/tsutaya-books-yanan-xi-lu), [China Daily](https://govt.chinadaily.com.cn/s/202306/13/WS64883142498ea274927bf59d/tsutaya-books-shanghai.html)
+
+**French Concession**
+
+- **Film Books** (FILM电影时光书店) — испанская вилла с тройной аркой, фототочка, 600+ книг о кино · 322 Anfu Rd, 1 этаж `здание Adidas Originals` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
+- **Dayin Bookmall** (大隐书局) — в здании Wukang, тёплый свет, дерево · 1834-1 Huaihai Middle Rd, напротив дома-музея Сун Цинлин — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
+- **Sinan Books** (思南书局) — 517 Fuxing Middle Rd, у Sinan Mansions · 10:00–21:30 ⚠️ `данные 2020`; поэтический книжный сети — в бывшей русской церкви на Gaolan Rd ⚠️ — [SmartShanghai](https://www.smartshanghai.com/venue/15360/sinan_books_fuxing_zhong_lu)
+
+**Power Station of Art, набережная Хуанпу**
+
+- **Dododo book** (对对对书店) — круглые полки Matali Crasset, искусство, архитектура, дизайн · 678 Miaojiang Rd, 1 этаж — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260422/c2ff0ece50d940838a35422c9629e311.html)
+
+**Далеко**
+
+- **Zikawei Library** → [[#Сюйцзяхуэй и West Bund]] — [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/) · **Yuxin Bookstore** → [[#Игровые и детские места]]
+- **Light Space Xinhua** (新华文创·光的空间), Миньхан — Тадао Андо: зал-«яйцо», звёздный купол, спиральная лестница · Aegean Place, 7 этаж, 1588 Wuzhong Rd `吴中路1588号爱琴海购物公园7层` · 10:00–22:00 · метро Longbai Xincun ⚠️ `данные 2023` — [China Daily](https://govt.chinadaily.com.cn/s/202306/13/WS64882ed4498ea274927bf599/light-space-xinhua-bookstore-shanghai.html), [Time Out](https://www.timeoutshanghai.com/venue/Books-Bookshops/62405/Lightspace-Xinhua-Bookstore.html)
+- **Zhongshuge** (钟书阁), Сунцзян — стеклянный фасад с текстами на 20+ языках, стеклянный пол, готические арки, «звёздный» потолок · Thames Town, Alley 900 North Sanxin Rd; есть в Сюйхуэе ⚠️ `адрес — Amap`, в Цзинъане закрыт — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html), [Бэньдибао](https://sh.bendibao.com/news/2025623/298409.shtm)
+
+# На месте
+
+## Китайские слова
+
+>[!note] Все слова и фразы — здесь
+
+**Переводчик:** «Перевод» на iPhone — русский ↔ китайский, озвучивает и пишет пиньинь — [sveta.zhadambaeva](https://www.instagram.com/p/DgcZc7hyibx/) `от себя: скачать китайский офлайн заранее`
+
+**Базовые** — [alexandra_ulanude](https://www.instagram.com/p/Dd9M78zBmP2/), [itsvladami](https://www.instagram.com/p/Dda_0ySxJZV/)
+
+| Иероглифы | Как сказать | Значение |
+|---|---|---|
+| 你好 | nǐ hǎo, «ни хао» | привет |
+| 谢谢 | xièxie, «сесе» | спасибо |
+| 不用，谢谢 | bú yòng, xièxie, «бу юн, сесе» | не надо, спасибо `зазывалам — отстают сразу` [edsongo](https://www.instagram.com/p/DgJSIUmyJNX/) |
+| 请问 | qǐngwèn, «цин вэнь» | можно спросить? `привлечь внимание` |
+| 对不起 | duìbuqǐ, «дуйбучи» | извините |
+| 没关系 | méi guānxi, «мэй гуанси» | ничего страшного |
+| 听不懂 | tīng bu dǒng, «тинбудон» | не понимаю |
+| 我喜欢 / 我喜欢这个 / 我喜欢那个 | wǒ xǐhuan (zhège / nàge), «во сихуан (чжэга / нэга)» | мне нравится (это / то) |
+| 好 / 很好 / 很棒 | hǎo / hěn hǎo / hěn bàng, «хао / хэн хао / хэн бан» | хорошо / очень хорошо / классно |
+| 好吃 | hǎochī, «хао чши» | вкусно |
+| 放在前台 | fàng zài qiántái, «фан цзай цянь тхай» | оставьте на ресепшн `курьеру` |
+| 请勿打电话 | qǐng wù dǎ diànhuà, «цин у да дянь хуа» | не звоните `курьеру` |
+| 有凉鞋吗？ | yǒu liángxié ma, «ю лян се ма» | есть сандалии? |
+| 请帮我量一下脚 | qǐng bāng wǒ liáng yíxià jiǎo, «цин бан во лян и ся цзяо» | измерьте ногу, пожалуйста |
+
+**В ресторане** — [kitailogy](https://www.instagram.com/p/DfugUb0orDw/), [tinni_tinni_](https://www.instagram.com/p/DfpHBfdtOe-/). Счётное слово рядом с ценой — за что платишь
+
+| Иероглифы | Как сказать | Значение |
+|---|---|---|
+| 份 | fèn | за порцию · 一份饺子 yí fèn jiǎozi — порция пельменей |
+| 个 | gè | за штуку · 一个包子 yí ge bāozi — одна баоцзы |
+| 碗 | wǎn | за миску · 一碗米饭 yì wǎn mǐfàn — миска риса |
+| 辣的？不辣的？ | là de? bù là de? | острое? неострое? `спросит официант` |
+| 辣的 | là de | острое |
+| 不辣的 | bù là de | неострое `ребёнку — всегда` |
+| 不要辣 | bú yào là | без острого, пожалуйста |
+
+**В такси** — [fainali_chinese](https://www.instagram.com/p/Df9UmrlMxRU/). Водитель Didi сверяет 4 последние цифры телефона
+
+| Иероглифы | Как сказать | Значение |
+|---|---|---|
+| 尾号多少？ | wěihào duōshao | какой хвост номера? |
+| 手机号后四位？ | shǒujīhào hòu sì wèi | последние 4 цифры телефона? |
+| 幺 | yāo | «один» в номерах вместо yī, чтобы не спутать с 7 (qī): 7181 → qī yāo bā yāo |
+
+**В магазине**
+
+| Иероглифы | Как сказать | Значение |
+|---|---|---|
+| 纸尿裤 | zhǐniàokù | подгузники |
+| 湿巾 | shījīn | влажные салфетки |
+| 奶粉 | nǎifěn | детская смесь |
+| VIP观光车票在哪里买？ | VIP guānguāng chē piào zài nǎlǐ mǎi? | где билет на VIP-автобус? `сафари` |
+
+## Открытки домой
+
+- Открытка и марка **5–6 ¥** `в комментариях — клеят на 6 ¥, уточнить` в любом **China Post** (中国邮政), часто это сувенирная лавка с вывеской
+- Индекс точно, адрес **по-английски**, в любой **зелёный** ящик China Post
+- В Москву и Петербург от 3 недель, в регионы 3–4 месяца
+- Красивые открытки — главпочтамт на Сучжоу, там же Музей почты → [[#Прогулочные маршруты]]
+- [dafna_ger](https://www.threads.com/@dafna_ger/post/DgDO3zfkZVO) и комментарии
+
+## Погода и воздух
+
+- Конец декабря — январь: ~0…+10 °C, сыро, ветрено
+- Воздух грязный: горло, заложенный нос `маска, промывание`
+- IQAir каждое утро. AQI > 150 — музей, океанариум или игровая
+
+## Клиники
+
+- **Shanghai United Family Hospital** — 1139 Xianxia Rd `24/7, педиатрия, английский`
+- **ParkwayHealth** — 1376 West Nanjing Rd
+
+## Безопасность и мошенники
+
+>[!note] **Пять ошибок туриста** — [ivan.shanghai](https://www.instagram.com/p/DfOgaFhtBs9/), 20+ лет в Шанхае
+> 1. **Таксисты-зазывалы** у аэропорта, вокзалов, достопримечательностей — только официальная стоянка или Didi
+> 2. **Приглашения «на чай»**, за сувенирами или подделками — мимо
+> 3. **«Студенты-художники»** с картинами за 1 500–5 000 $ — мошенники
+> 4. **Рестораны на Nanjing Road** с меню без цен — «сюрпризы» при оплате
+> 5. **«Антиквариат»** с рук или на улице Дунтай (东台路) ⚠️ — только недорогие сувениры
