@@ -503,13 +503,14 @@
 	- **С Луцзяцзуя:** причал **东昌路渡口** (Dongchang Road), 3510 Binjiang Ave `滨江大道3510号`, на набережной южнее Восточной жемчужины ⚠️ `путь от метро Lujiazui — Amap`
 	- **Часы:** с Бунда 7:15–18:30, с Пудуна 7:15–18:15. **Вечером** — линия 东复线 Dongchang Rd ↔ **复兴东路渡口** (1 East Fuxing Rd, у Юйюаня), до 21:00 — [правительство Шанхая](https://english.shanghai.gov.cn/en-Transportation/20250910/65267b72530645bdacc119d56380d363.html), [Cities Insider](https://citiesinsider.com/country/china/shanghai/public-ferries/zh)
 	- **Оплата:** Alipay, наличные, транспортная карта; с 10.2026 на обоих причалах автомат TICKETS+ — билет иностранной картой за минуту — [Shanghai Observer](https://www.shobserver.cn/sgh/detail?id=4084040) · в праздники линию могут закрывать
-	- Тот же вид, что с круиза за ~150 ¥, который надоедает через 20 мин — [leva_cheng](https://www.instagram.com/p/De9th_AjARp/)
-- **Bund Sightseeing Tunnel** (外滩观光隧道) — 50 ¥ в одну сторону, 70 ¥ туда-обратно · ✅, до 100 см или до 3 лет бесплатно со взрослым · хватит одной поездки
-	- Вагончик под рекой со световым шоу, ~5 мин. В одну сторону продают только на стороне Пуси — ехать с Бунда в Луцзяцзуй
-	- **Пуси:** касса B1, 349 Zhongshan East 1st Rd, у East Nanjing Rd · метро East Nanjing Road, линия 2
-	- **Пудун:** касса B1, 2789 Binjiang Ave, южнее Oriental Pearl · метро Lujiazui
-	- ⚠️ Часы расходятся: 9:00–22:30 или зимой 9:30–21:30. Fast pass нет, в пик очередь 10+ мин — [TravelChinaGuide](https://www.travelchinaguide.com/attraction/shanghai/bund-sightseeing-tunnel.htm), [Waug](https://www.waug.com/en/activities/170125), [Pelago](https://www.pelago.com/en-AU/activity/po0acr2s5-china-shanghai-bund-sightseeing-tunnel-ticket-shanghai/)
-	- На кассе Пуси есть комбо: тоннель + Oriental Pearl ⚠️ `цены не разобрать` — [dubovickaya](https://www.instagram.com/p/DgKXHxKzHeX/)
+- **Bund Sightseeing Tunnel** (外滩观光隧道) — 50 ¥ в одну сторону, 70 ¥ туда-обратно · малыш до 1 м или до 3 лет — бесплатно с взрослым · ✅ коляска — доступно для колясок · хватит одной поездки
+	- Вагончик под рекой со световым шоу, 2,5–5 мин. Билет в одну сторону — только на стороне Пуси: ехать с Бунда в Луцзяцзуй, обратно — паром `только до ~18:15`
+	- **Часы:** ежедневно 9:00–22:30 ⚠️ `часть гидов пишет зимой 9:30–21:30 — проверить в день поездки` — [Trip.com](https://www.trip.com/t/urlH4GbpRP2), [Waug](https://www.waug.com/en/activities/170125), [大河票务](https://www.dahepiao.com/lvyounews1/20250626518341.html)
+	- **Цены:** взрослый 50 ¥ в одну сторону, 70 ¥ туда-обратно; льготный (дети, пожилые) 25 / 35 ¥; онлайн на Trip.com ~6,5 € · очередь — от нескольких минут до 10+, fast pass нет — [Qunar](https://touch.piao.qunar.com/touch/detail_555017412.html), [Pelago](https://www.pelago.com/zh/activity/po0acr2s5-china-shanghai-bund-sightseeing-tunnel-ticket-shanghai/), [East China Trip](https://www.eastchinatrip.com/?p=124519)
+	- **Комбо:** туда-обратно + «Космический музей» (太空秘境体验馆) — 105 ¥ взрослый, 70 ¥ льготный; в одну сторону + Восточная жемчужина (2-й шар) + круиз — 238 ¥ · на кассе Пуси есть и комбо с Oriental Pearl — [dubovickaya](https://www.instagram.com/p/DgKXHxKzHeX/)
+	- **Пуси:** вход у площади Чэнь И, касса B1, 349 Zhongshan East 1st Rd, у East Nanjing Rd · метро East Nanjing Road, линия 2
+	- **Пудун:** выход к западу от Oriental Pearl, у океанариума; касса B1, 2789 Binjiang Ave · метро Lujiazui
+	- Голосовое сопровождение в темноте маленьким может показаться страшным — [AAA](https://www.aaa.com/tripcanvas/attraction/bund-sightseeing-tunnel-VA10384)
 
 **Шопинг:** [[#Магазины по районам]]
 
