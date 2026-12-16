@@ -477,7 +477,7 @@
 | Библиотека Zikawei, Сюйцзяхуэй                | понедельник               | Citadines   |
 | Adidas Originals, Anfu Rd                     | без выходных              | Citadines   |
 | 肉肉大米, котлеты                                 | сеть                      | любая       |
-| Огромные моти, Юйюань | не указан | любая |
+| Моти 芳芳手作麻糍, Сюйхуэй или Хункоу | не указан | любая |
 
 - **Пн закрыты:** сад Юйюань, Музей науки и технологий, Shanghai Greenhouse Garden, China Art Museum, MAM, Power Station of Art, West Bund Museum, библиотека Zikawei, Shanghai Library East, NEOBIO Family Park ⚠️, Рождественская ярмарка Bund Source `пн и вт, до 27.12`
 - **Вт закрыты:** Музей естественной истории, Shanghai Museum East
@@ -556,7 +556,7 @@
 
 *Завтраки, выпечка, сладости*
 
-- **Огромные моти** — **обязательно попробовать** · готовые или на заказ. Без названия, **синяя вывеска** · метро Yuyuan Garden, выход 3 → в арку и прямо по главной улице мимо лавок: слева пагоды, справа ларьки → в самом конце, на углу базара справа ⚠️ `адреса нет` — [tumanova_photo](https://www.instagram.com/p/DeCjWKwNFsz/)
+- **Огромные моти** — готовые или на заказ. Без названия, **синяя вывеска** · метро Yuyuan Garden, выход 3 → в арку и прямо по главной улице мимо лавок: слева пагоды, справа ларьки → в самом конце, на углу базара справа ⚠️ `адреса нет` — [tumanova_photo](https://www.instagram.com/p/DeCjWKwNFsz/)
 
 *Обеды и ужины*
 
@@ -698,16 +698,15 @@
 	- **Оранжереи** (展览温室), ~6 000 м², тепло — для холодного дня. Оранжерея 1: тропический лес и «комнатный сад», бромелии, ароидные, бегонии. Оранжерея 2: 4 зала — необычные цветы, суккуленты, **хищные растения**, редкие тропические. Ещё сад пенджинга (китайские бонсай) и орхидеи — [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-CityTour/20260112/465e45e8caaa43a192ce95925ba15c92.html), [The Paper](https://m.thepaper.cn/baijiahao_19884142)
 	- 1111 Longwu Rd, Сюйхуэй `徐汇区龙吴路1111号` · метро Shilong Road (3) · рядом храм Лунхуа · не путать с **Shanghai Greenhouse Garden** на Экспо → [[#Пудун: Цзиньцяо, Century Park, Экспо]] — [Trip.com](https://www.trip.com/travel-guide/attraction/shanghai/shanghai-botanical-garden-75612?poiType=3), [LTL](https://ltl-shanghai.com/shanghai-botanical-garden/), [Cities Insider](https://citiesinsider.com/country/china/shanghai/parks-and-green-spaces/en)
 - **West Bund** 
-- **West Bund Museum** (西岸美术馆) — вид на город; на B1 до **17.01.2027** иммерсивная выставка «Prehistoric Planet: Dinosaurs» (史前星球) BBC: 360° динозавры, ~1 ч, для всех возрастов, 58–138 ¥ `малыш может испугаться темноты и рёва` · 11:00–18:00, вход до 17:00, пн выходной · 2600 Longteng Ave `徐汇区龙腾大道2600` · метро Yunjin Road (11), выход 3 — [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/), [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UniqueExperience-travelinshanghai/20260710/7986b711af2e453888b27e7dcebed9ee.html) ✅
 - **Храм Лунхуа** (龙华寺, Longhua Temple) — самый старый и большой храмовый комплекс Шанхая, пагода (только снаружи), медный колокол 3+ т · 10 ¥ ⚠️ `где-то пишут — бесплатно` · 7:10–16:30, лучше утром · 2853 Longhua Rd `徐汇区龙华路2853号` · метро Longcao Rd (3) или Longhua (11, 12). 31.12 21:00–02:00 — новогодний удар в колокол, 120 ¥ `поздно и толпы` — [olgazuii](https://www.instagram.com/p/Dc06ASzsWYH/), [China Daily](https://govt.chinadaily.com.cn/s/201712/05/WS5b78449c498e855160e8ce36/longhua-temple.html), [Travel China Guide](https://www.travelchinaguide.com/attraction/shanghai/longhua.htm)
-
-**Для детей:** [[#Игровые и детские места]]
 
 **Еда**
 
 *Завтраки, выпечка, сладости*
 
-- **芳芳手作麻糍** — моти ручной работы · ТЦ Chuangyi MIX, 2 этаж, 219-1, 897 Luoxiu Rd — [Amap](https://surl.amap.com/71zbzkWEgna), [alena_muteva](https://www.instagram.com/p/DZ4lO2XOgHG/), [amimakhsut](https://www.instagram.com/p/DcEEno1Ns1E/)
+- **芳芳手作麻糍** (Fangfang) — **обязательно попробовать** · моти ручной работы, например дуриан-манго (榴莲芒果麻糍) — [alena_muteva](https://www.instagram.com/p/DZ4lO2XOgHG/), [amimakhsut](https://www.instagram.com/p/DcEEno1Ns1E/)
+	- **1. Сюйхуэй** `ближе к центру`: ТЦ Chuangyi MIX, 2 этаж, 219-1, 897 Luoxiu Rd `上海市徐汇区罗秀路897号 2楼` — [Amap](https://surl.amap.com/71zbzkWEgna)
+	- **2. Хункоу:** ТЦ Bailian Quyang (百联曲阳购物中心), 2 этаж `上海市虹口区百联曲阳购物中心2楼`
 - **YIPAI** (依派) — десерты в виде фруктов и каштанов, шоколад, мороженое-ягоды, джелато, есть зал · ONE ITC, восточный вход, у 花厨 `徐汇区 ONE ITC东门 天平路花厨隔壁` — [sasha.in.asia](https://www.instagram.com/p/DgXUNMEOl1y/)
 - **I'm snack** (I'M SNACK?, логотип — знак вопроса) — снеки, сухофрукты, орехи, китайские сладости, съедобные подарки · Xintiandi Style II, Huaihai Middle Rd 245 · Grand Gateway 66, North Tower, 1 этаж, №175 `徐汇区港汇恒隆广场北座一层175号店铺` — [sasha.in.asia](https://www.instagram.com/p/DgsGZvZP9Li/), [163.com](https://c.m.163.com/news/a/L65CIAP80514B5UQ.html) ✅
 
