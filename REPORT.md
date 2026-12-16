@@ -478,6 +478,7 @@
 | Adidas Originals, Anfu Rd                     | без выходных              | Citadines   |
 | 肉肉大米, котлеты                                 | сеть                      | любая       |
 | Моти 芳芳手作麻糍, Сюйхуэй или Хункоу | не указан | любая |
+| I'm snack, Синьтяньди / Сюйцзяхуэй / Wujiang Rd | не указан | любая |
 
 - **Пн закрыты:** сад Юйюань, Музей науки и технологий, Shanghai Greenhouse Garden, China Art Museum, MAM, Power Station of Art, West Bund Museum, библиотека Zikawei, Shanghai Library East, NEOBIO Family Park ⚠️, Рождественская ярмарка Bund Source `пн и вт, до 27.12`
 - **Вт закрыты:** Музей естественной истории, Shanghai Museum East
@@ -708,7 +709,8 @@
 	- **1. Сюйхуэй** `ближе к центру`: ТЦ Chuangyi MIX, 2 этаж, 219-1, 897 Luoxiu Rd `上海市徐汇区罗秀路897号 2楼` — [Amap](https://surl.amap.com/71zbzkWEgna)
 	- **2. Хункоу:** ТЦ Bailian Quyang (百联曲阳购物中心), 2 этаж `上海市虹口区百联曲阳购物中心2楼`
 - **YIPAI** (依派) — десерты в виде фруктов и каштанов, шоколад, мороженое-ягоды, джелато, есть зал · ONE ITC, восточный вход, у 花厨 `徐汇区 ONE ITC东门 天平路花厨隔壁` — [sasha.in.asia](https://www.instagram.com/p/DgXUNMEOl1y/)
-- **I'm snack** (I'M SNACK?, логотип — знак вопроса) — снеки, сухофрукты, орехи, китайские сладости, съедобные подарки · Xintiandi Style II, Huaihai Middle Rd 245 · Grand Gateway 66, North Tower, 1 этаж, №175 `徐汇区港汇恒隆广场北座一层175号店铺` — [sasha.in.asia](https://www.instagram.com/p/DgsGZvZP9Li/), [163.com](https://c.m.163.com/news/a/L65CIAP80514B5UQ.html) ✅
+- **I'm snack** (I'M SNACK?, логотип — знак вопроса) — **обязательно** · снеки, сухофрукты, орехи, китайские сладости, съедобные подарки · Xintiandi Style II, Huaihai Middle Rd 245 · Grand Gateway 66, North Tower, 1 этаж, №175 `徐汇区港汇恒隆广场北座一层175号店铺` — [sasha.in.asia](https://www.instagram.com/p/DgsGZvZP9Li/), [163.com](https://c.m.163.com/news/a/L65CIAP80514B5UQ.html) ✅
+	- Ещё магазин с 07.2026: пешеходная улица **Wujiang Rd** (吴江路步行街), Цзинъань, у метро West Nanjing Road ⚠️ `номер дома — Amap: I'M SNACK 吴江路` — [ifeng](https://i.ifeng.com/c/8xF1oRUqskk)
 
 *Обеды и ужины*
 
