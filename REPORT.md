@@ -752,9 +752,6 @@
 - **Парк Лу Синя** (鲁迅公园, бывший Hongkou Park) — парк местных, на острове кафе **One Step**, см. «Еда» · метро Hongkou Football Stadium (3, 8) — [The Paper](https://m.thepaper.cn/newsDetail_forward_32733829)
 - **Fotografiska Shanghai** (影像艺术中心) — музей фотографии на Сучжоу, 4 этажа, кафе с террасой, джелатерия · 80 ¥ в будни, 100 ¥ в выходные, дети до 7 лет или до 1,2 м бесплатно · 10:30–23:00 · 127 Guangfu Rd `静安区光复路127号`, рядом M50 — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfxkEvFEbFb), [официальный сайт](https://shanghai.fotografiska.com/en/visit), [SmartShanghai](https://www.smartshanghai.com/event/75336) ✅
 - **Храм Нефритового Будды** — бесплатно ⚠️, до 16:30 · ✅ · утро · людей меньше, чем в Цзинъане, можно застать службу — [leva_cheng](https://www.instagram.com/p/De9th_AjARp/)
-
-**Для детей:** [[#Игровые и детские места]]
-
 **Еда**
 
 *Кофе и чай*
@@ -772,19 +769,17 @@
 
 **Достопримечательности**
 
-- **Шанхайский зоопарк** — ~40 ¥ ⚠️ · ✅ · будни · животные близко, людей мало, аквариум с осётрами и акулами, внутри автобус — [YouTube](https://www.youtube.com/watch?v=IyoRgO_kPR0)
-- **Старый городок Цибао** — бесплатно · ✅ · будни
+- **Старый городок Цибао** (七宝老街, Qibao) — бесплатно · ✅ · будни
+	- Тысячелетний водный городок, ближайший к центру: каналы, три моста, старые улочки. **Южная улица — еда:** рулька 七宝蹄, луковые лепёшки 葱油饼 `за ними очередь`, большие тангъюани, танхулу; часть лавок упаковывает вакуумом с собой. **Северная улица** — серебро, антиквариат, ремёсла. Дома во многом перестроены, по выходным толпы. Рядом храм Цибао и ТЦ Vanke · улица открыта всегда, маленькие музеи ~9:00–18:00 · Миньхан, метро Qibao (9), выход 2, 10–15 мин пешком; такси от Народной площади ~18 км, ~25 мин — [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/1832934.html), [Qunar](https://touch.travel.qunar.com/comment/6090333), [Tuniu](https://m.tuniu.com/g166/guide-0-0/)
 - **Columbia Circle** (上生新所) — бесплатно · ✅ · днём · бывший Columbia Country Club 1920-х, особняк Сунь Кэ работы Ладислава Гудеца, бассейн-фототочка, кафе, книжный Tsutaya → [[#Книжные магазины]] · 1262 Yan'an West Rd `延安西路1262号` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfxkEvFEbFb), [SmartShanghai](https://www.smartshanghai.com/venue/15414/columbia_circle) ✅
-- **Спа Shuiguo** (水裹) — круглосуточные бани: бассейны, сауны, соляная пещера, капсулы, кино, **фрукты и мороженое без ограничений**, детская зона 水裹乐园 с сухим бассейном · в дождь `в видео семья с ребёнком ~1,5 лет; по одному обзору — не до 1 года` · далеко: Хунцяо `флагман ~18 000 м², Longfor Hongqiao Tianjie, блок B, корпус H, B1, Shenchang Rd; Klook от ~49 $` или Уцзяочан `~13 000 м², Янпу; от ~31 $` · Klook или Trip.com: будни — 24 ч, выходные — 8 ч — [whereisbriggs](https://www.instagram.com/p/DRfDIBAAFk5/), [Trip.com](https://uk.trip.com/guide/china/china-24-hours-spa.html), [Klook](https://www.klook.com/activity/188953-shui-guo-hot-spring-hongqiao-branch/), [SmartShanghai](https://www.smartshanghai.com/venue/23416/shui_guo_shenchang_lu)
+	- Квартал ~4,8 га с тремя историческими зданиями: **Columbia Country Club** — американский клуб 1920-х в испано-колониальном стиле; **Navy Club с бассейном** — главная фототочка; **вилла Сунь Кэ** (сына Сунь Ятсена) работы Гудеца — только снаружи. Между ними — заводские корпуса 1950-х бывшего института биопрепаратов; теперь кафе, магазины, выставки, маркеты · второй вход: 222 Lane Panyu Rd `番禺路222弄` · ~10:00–1:30, у магазинов свои часы — [SmartShanghai](https://www.smartshanghai.com/venue/15414/columbia_circle), [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-SpecialtyShoppingAreas/20231217/5e5702d0882c44249166a0471a4541c8.html), [ifeng](https://i.ifeng.com/c/8wo6jCdFTI4)
 - **«Китайско-европейская улица»** (上海中欧街) — квартал в европейском стиле, импортные товары · Building 6, Lane 567, Puxing Highway · метро 8, Luheng Road `~40–50 мин от центра` — [alena_muteva](https://www.instagram.com/p/DZA_s4SuQof/)
-
-**Шопинг:** [[#Магазины по районам]]
 
 **Еда**
 
 *Кофе и чай*
 
-- **Capyland** — кафе с **живыми капибарами** `малышу понравится` · Wuyi Rd 196, 381 · Haohao Coffee, корпус 3, Чаннин ⚠️ `адрес со скриншота, найти «Capyland» в Amap`
+- **Capyland** — кафе с **живыми капибарами**  · Wuyi Rd 196, 381 · Haohao Coffee, корпус 3, Чаннин ⚠️ `адрес со скриншота, найти «Capyland» в Amap`
 
 *Обеды и ужины*
 
