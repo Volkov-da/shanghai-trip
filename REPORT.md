@@ -742,21 +742,12 @@
 	- Южные ворота, 2200 Shibo Ave `世博大道2200号 世博文化公园申园南门` · метро Shibo Avenue (13), выход 4, ~10 мин
 	- 8:00–17:00, вход до 16:30 ⚠️ `данные 2023, цена — Trip.com` — [Ctrip](https://gs.ctrip.com/html5/you/travels/2/4095741.html). Вечернее шоу 满庭芳 вт–вс 19:00–22:00, ~78 ¥, с Greenhouse 178 ¥ ⚠️ `данные 2024–2025; после отбоя` — [Dahepiao](https://www.dahepiao.com/lvyounews1/20240923489665.html)
 
-**Для детей:** [[#Игровые и детские места]]
-
-**Еда**
-
-*Обеды и ужины*
-
-- **1192** — фуд-корт в стиле Шанхая 1930-х ⚠️ `вероятно, 1192 Century Ave`
-- **Spacelab** — для детей: блюда «прилетают» на НЛО-треках · ~125 ¥ · Century Link Mall, L3 · без брони, в обед очереди — к открытию в 11:00 — [anna_crystal_dreams](https://www.instagram.com/p/DapQx50Jh7L/), [chinatour.id](https://www.instagram.com/p/DV8OlKsCeRm/?img_index=1)
-- **Goldsmith Sushi** — для детей: суши на ленте и автоматы с игрушками · ~100 ¥ · Expo — [chinatour.id](https://www.instagram.com/p/DV8OlKsCeRm/?img_index=1)
-
 ## Север: Хункоу, Северный Бунд, Путо
 
 **Достопримечательности**
 
-- **North Bund Green Land** — панорама Пудуна почти без туристов, кофейни с видом
+- **North Bund Green Land** (北外滩滨江绿地) — набережная Северного Бунда, Хункоу: 2,5 км вдоль Хуанпу от устья Сучжоу, панорама Пудуна почти без туристов, кофейни с видом · бесплатно
+	- Фототочка **«世纪同框»** — в одном кадре мост Вайбайду, Broadway Mansions и небоскрёбы Луцзяцзуя; **«Мировая гостиная»** (世界会客厅) — бывшие склады у причала, 8 North Bund Rd; рядом смотровая 320 м в Shanghai White Magnolia Plaza (白玉兰广场) ⚠️ `цена` · метро International Cruise Terminal (12) или North Sichuan Rd (10) ⚠️ — [Вэньхуэй](https://dzb.whb.cn/imgPath/2024-05-27/T300527.pdf), [The Paper](https://c.m.163.com/news/a/LB9LEEQ10514R9P4.html)
 - **1000 Trees** — ТЦ-«гора» с деревьями на террасах, магазин экзоскелетов HyperShell; рядом арт-квартал **M50** — [YouTube](https://www.youtube.com/watch?v=nCXbShyNIts)
 - **Парк Лу Синя** (鲁迅公园, бывший Hongkou Park) — парк местных, на острове кафе **One Step**, см. «Еда» · метро Hongkou Football Stadium (3, 8) — [The Paper](https://m.thepaper.cn/newsDetail_forward_32733829)
 - **Fotografiska Shanghai** (影像艺术中心) — музей фотографии на Сучжоу, 4 этажа, кафе с террасой, джелатерия · 80 ¥ в будни, 100 ¥ в выходные, дети до 7 лет или до 1,2 м бесплатно · 10:30–23:00 · 127 Guangfu Rd `静安区光复路127号`, рядом M50 — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfxkEvFEbFb), [официальный сайт](https://shanghai.fotografiska.com/en/visit), [SmartShanghai](https://www.smartshanghai.com/event/75336) ✅
