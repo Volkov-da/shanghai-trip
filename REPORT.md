@@ -512,7 +512,6 @@
 	- **Пуси:** вход у площади Чэнь И, касса B1, 349 Zhongshan East 1st Rd, у East Nanjing Rd · метро East Nanjing Road, линия 2
 	- **Пудун:** выход к западу от Oriental Pearl, у океанариума; касса B1, 2789 Binjiang Ave · метро Lujiazui
 	- 
-**Шопинг:** [[#Магазины по районам]]
 
 **Еда**
 
@@ -581,23 +580,7 @@
 	- Велодорожка Pudong Binjiang East Bund Cycling Route вдоль всей набережной, старт — метро Xiepu Road (14), выход 4. Прокатные велосипеды по QR без детского кресла `с малышом — пешком` — [sveta.zhadambaeva](https://www.instagram.com/p/DgcZc7hyibx/)
 - **Круглый пешеходный мост** — вид на Восточную жемчужину
 - **Парк у Восточной жемчужины** (东方明珠公园) — тихий сад: пруд, деревянные мостки, камелии, поют птицы; **фото с Жемчужиной сквозь деревья**, людей почти нет · бесплатно ⚠️ · обойти башню справа в сторону набережной, напротив океанариума — совместить `в Amap: 东方明珠公园` — [tinaa_cos](https://www.instagram.com/p/DXYhXmUCDdE/)
-- **Modern Art Museum Shanghai (MAM)** — современное искусство на набережной Пудуна, до Луцзяцзуя пешком по набережной · 10:00–18:00, вход до 17:30, пн выходной `график до 13.12.2026` · 4777 Binjiang Ave `浦东新区滨江大道4777` · метро South Pudong Road (2) — [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/)
-	- Выставка Джонни Деппа «Figures of the Fringe» шла 15.08–13.12.2026 и **уже закрылась**; что будет с 19.12 — пока не объявлено ⚠️ `проверить ближе к дате: WeChat MAM или SmartShanghai` — [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-ArtExhibitions/20260819/0b609f2a7296479ba9611dcce55a9ead.html)
 - **Парк Lujiazui Central Green** (陆家嘴中心绿地) — газоны и пруд среди небоскрёбов, тихо — [zatoneckuchno](https://www.instagram.com/p/DgJ00TZR35r/)
-
-**Для детей:** [[#Игровые и детские места]]
-
-**Шопинг:** [[#Магазины по районам]]
-
-**Еда**
-
-*Кофе и чай*
-
-- **Holiland Travel** — кофе с видом на Восточную жемчужину · 168 Lujiazui West Rd
-
-*Обеды и ужины*
-
-- **Coca-Cola Happiness Restaurant** — для детей: тематический ресторан · ~228 ¥ · у Восточной жемчужины — [chinatour.id](https://www.instagram.com/p/DV8OlKsCeRm/?img_index=1)
 
 ## Цзинъань
 
@@ -616,31 +599,24 @@
 	- **Регистрация** в WeChat: `我的专属LV路易威登` → Visionary Journeys `非凡之旅` → `展览` → дата, данные → QR. В праздники обязательно — [adelya_711](https://www.instagram.com/p/DeFSt0ARUdp/)
 	- ⚠️ WeChat у нас нет `пускают ли без регистрации в будни, или через знакомых`
 
-**Для детей:** [[#Игровые и детские места]]
-
-**Шопинг:** [[#Магазины по районам]]
-
 **Еда**
 
 *Завтраки, выпечка, сладости*
 
-- **Bizy Boy** — воскресные завтраки · Yuyuan Rd 546
 - **Sloopy Gin** — кафе-пекарня, пончики с джемом, бывает очередь · 425 Yanping Rd, 1 этаж, 104 `延平路425号1楼104号底商` — [svoi.shanghai](https://www.instagram.com/p/DfeoK5hx0Al/)
 - **AMAM LonBakery Town** — кондитерская «старый Лондон»: торты, пирожные, выпечка, мерч (кружки, плюшевая собака), красивая упаковка. Десерт ~20–30 ¥, в комментариях спорят, вкусно ли · Wujiang Rd 269, ТЦ Huangpuhui, 1 этаж, 105, у Taixing Rd `吴江路269号湟普汇商场1层105号`; ещё Синьтяньди, у UGG — [yana.bernackaya](https://www.threads.com/@yana.bernackaya/post/Df8EiC6DiG-), [SmartShanghai](https://www.smartshanghai.com/venue/34349/amam_lonbakery_town_wujiang_lu)
 
 *Обеды и ужины*
 
 - **Classique** (柯莱榭) — **безлимит**, французский шведский стол: 50+ блюд, морепродукты, мясо, утиное конфи, французские закуски и десерты. Обед от 93 ¥ (≈13 €), обед с 13 видами алкоголя ~138 ¥, ужин ~198–200 ¥, выбор богаче `цена для детей неизвестна` · обед 11:30–14:00, ужин 17:30–21:30 · 1124-2 Beijing West Rd, у Shaanxi North Rd `上海市静安区北京西路1124-2号` `≈1,5 км от Музея естественной истории` ⚠️ — [alena_muteva](https://www.instagram.com/p/Dgca97ntNAh/)
-- **喜家德** — сеть пельменных, с креветкой · Wujiang Rd 269 — [leva_cheng](https://www.instagram.com/p/DR6obWnDLJk/), [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g)
+- **喜家德** — пельмени Зубарева, сеть пельменных, с креветкой · Wujiang Rd 269 — [leva_cheng](https://www.instagram.com/p/DR6obWnDLJk/), [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g)
 - **Blossom** (瑰禧) — чаошаньская кухня, Bib Gourmand, группа звёздного Amazing Chinese Cuisine. Заказать: 卤猪脚 `свиная ножка`, 豆酱鲳鱼 `рыба в соевой пасте`, 潮汕卤鹅 `маринованный гусь` · 100–180 ¥ (14–24 €) · Plaza 66, 5 этаж, 1266 West Nanjing Rd `南京西路1266号5楼` · 11:00–14:00, 17:00–21:30 ✅ — [tati_nechvolod](https://www.instagram.com/p/DeV6ZOcmJPE/)
 - **KOSMOS** (东欧斯拉夫酒馆) — русская и славянская кухня: селёдка с чёрным хлебом, оливье, драники со сметаной · 819 North Shaanxi Rd `陕西北路819号` · 12:00–00:00 — [baglaeva_adisa](https://www.instagram.com/p/DfeR7zwRWPF/), [kosmos_in_shanghai](https://www.instagram.com/kosmos_in_shanghai/)
-- **Mamatata** — грузинский, по блогеру первый в Шанхае: хинкали, соусы · 98 Creative Park, корпус A, 101, 98 Yanping Rd `静安区延平路98号98创意园A幢101单元` ⚠️ `часы и цены — Instagram @mamatata.shanghai` — [yanslvv.cn](https://www.instagram.com/p/DgoygQeOP2X/)
-- **Bottega** — неаполитанская пицца · Shaanxi North Rd 457
+- **Mamatata** — грузинский, хинкали, соусы · 98 Creative Park, корпус A, 101, 98 Yanping Rd `静安区延平路98号98创意园A幢101单元` ⚠️ `часы и цены — Instagram @mamatata.shanghai` — [yanslvv.cn](https://www.instagram.com/p/DgoygQeOP2X/)
 - **RAW Eatery & Wood Grill** — стейки из южноамериканской говядины и морепродукты на угольной печи Josper, тартар из вагю, севиче; с 2016. ~200–400 ¥ на человека, ~40 мест — бронь, например DiningCity. С 17:30, идти к открытию · 2 этаж, 98 Yanping Rd `延平路98号2楼` · метро Jing'an Temple — [aybekova_aida](https://www.threads.com/@aybekova_aida/post/Dfm1XfTiEkH), [Nomfluence](https://rachelgouk.com/listings/raw-eatery-wood-grill/), [Time Out](https://www.timeoutshanghai.com/venue/Restaurants__Cafes-Western-Contemporary/Fusion/35478/Raw-Eatery-And-Wood-Grill.html)
 - **Fat Cow** — бургерная-дайнер, большие порции, хвалят молочные коктейли · 135 Yanping Rd `延平路135号` `единственный оставшийся из трёх` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [SmartShanghai](https://www.smartshanghai.com/listings/all-you-can-eat/burger/)
-- **Homeslice** — нью-йоркская пицца кусками на закваске · Shankang Li, 358 Kangding Rd `康定路358号`; Nanyang 1931, B1, 111 Yude Rd, Сюйхуэй; 98 Weifang West Rd, Пудун — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [SmartShanghai](https://www.smartshanghai.com/venue/21751/homeslice_kangding_lu)
 - **金犟** — корейская уличная еда · Yuyuan Rd 280 — [alena_muteva](https://www.instagram.com/p/DZ0JLoqsQII/)
-- **Simian Tai** — тайская кухня · Jing'an Kerry Centre, 3 этаж — [alena_muteva](https://www.instagram.com/p/DafOdjipUc6/)
+- **Simian Tai** — хотпот, тайская кухня · Jing'an Kerry Centre, 3 этаж — [alena_muteva](https://www.instagram.com/p/DafOdjipUc6/)
 - **呆板日式料理** (Dai Ban) — суши, сашими, рисовые боулы · ТЦ CP Jing'an, 6 этаж, 8 Yuyuan Rd `静安寺街道愚园路8号(上海CP静安购物中心)` · 11:00–14:00, 17:00–21:00 — [lisavshanghae](https://www.instagram.com/p/Dexwh0wI980/)
 - **Barbe à Papa** — для детей: ролевая игровая, костюмы · ~155 ¥ · Joy City Jing'an — [chinatour.id](https://www.instagram.com/p/DV8OlKsCeRm/?img_index=1)
 
@@ -648,17 +624,13 @@
 
 **Достопримечательности**
 
-- **Wukang Road, Anfu Road** — бесплатно · коляска ✅ · утро
+- **Wukang Road, Anfu Road** 
 - **Wukang Mansion** (武康大楼) — дом-«утюг», главная фотолокация · `淮海中路1850号` · бесплатно, снаружи — [patipaco](https://www.instagram.com/p/DdOkz6-yaMt/)
 	- В декабре — рождественский декор в кафе и у вилл, платаны — [skyewalkhangzhou](https://www.instagram.com/p/DeuE3DeJjmn/)
 - **Магнитики с фото** — обязательно. Wukang Road Tourist Information Centre фотографирует и печатает магнит · 393 Wukang Rd `напротив Subdued`, прямо по Wukang Rd от дома Укан · 9:00–17:00, выходные и праздники до 20:30 · ~500 руб (~45 ¥) — [suhadawang](https://www.instagram.com/p/Dcu9IRcBXji/), dokolina `скриншот`
 	![[_img/wukang_magnet_1.jpg|250]] ![[_img/wukang_magnet_2.jpg|250]]
 - **HAUS NOWHERE** — пространство Gentle Monster: роботизированная «такса», кафе Nudake, Tamburins, галерея на 2 этаже · 798–812 Huaihai Middle Rd — [arischenka.m](https://www.instagram.com/p/Dd69iUnPM2n/)
 - **TX Huaihai** (TX淮海) — ТЦ-арт-пространство: 7-метровый Лего-человечек, LEGO, где собирают свою игрушку ⚠️ `инсталляция временная, ноябрь 2026` · 523 Huaihai Middle Rd `黄浦区淮海中路523号` · ~11:00–22:00, лучше вечером · там же Pane, BLACKHEAD, MUVA — [medvedveter](https://www.instagram.com/p/Df1zZWYtZhK/), [annimo.one](https://www.instagram.com/p/Dgj9JN4IKng/), [Travel of China](https://www.travelofchina.com/tx-huaihai-shanghai-guide/)
-
-**Для детей:** [[#Игровые и детские места]]
-
-**Шопинг:** [[#Магазины по районам]]
 
 **Еда**
 
@@ -670,13 +642,11 @@
 *Кофе и чай*
 
 - **ALOHA COFFEE** — кофе-лапша · Xiangyang South Rd
-- **CUBIC 3** — кофе в стакане −86 °C · Yongkang Rd
+- **CUBIC 3 × Mahlkönig** (三立方丨Mahlkönig Dirty专门店) — кофейня «грязного» кофе (dirty: эспрессо на холодное молоко), стакан охлаждают до −86 °C; к печенью дарят жестяную банку · 58 Yongkang Rd, Сюйхуэй `上海市徐汇区永康路58号` · на картах ищется плохо — в Amap вбивать **三立方咖啡** — [agarsh](https://www.instagram.com/p/DYzJkNOKFns/)
 - **13 de Marzo** — кофе с мишкой на стаканчике · Anfu Rd 322 `кофе так себе — ради фото`; рядом пространство с огромными мишками — [patipaco](https://www.instagram.com/p/DdOkz6-yaMt/)
 - **LA COUR Brunch & Bistro** (La Cour Bar & Cafe) — живая альпака Сяоци в зале до 20:00, покормить — 10 ¥; официанты глухонемые, говорят жестами · Changle Rd ⚠️ `номер дома — Amap по LA COUR 长乐路` — [vasya.talks](https://www.instagram.com/p/DfuXeSlIXqA/), [Le Petit Journal](https://lepetitjournal.com/shanghai/actualites/shanghai-des-alpagas-dans-les-cafes-453996)
 - **兔月屋** — кафе с кроликами · Changle Village
-- **Кофейня с «рукой из стены»** ⚠️ `адрес — Amap`
 - **Matcha Wang** — матча с барашками и пандами · ТЦ HAI550, Huaihai Middle Rd 550
-- **Чайная на Урумчи** · Wulumuqi Middle Rd 350
 
 *Обеды и ужины*
 
