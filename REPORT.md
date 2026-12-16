@@ -1,7 +1,7 @@
 # Шанхай, зима 2026/27 — отчёт
 
 >[!info] **О файле**
-> Все находки по поездке, обновлено 10.12.2026. Главное и выходные — [[#Обязательно]], еда — в районах, детское — [[#С ребёнком]]
+> Все находки по поездке, обновлено 10.12.2026. Главное и выходные — [[#Обязательно]], еда — в районах, детское — в районах, блок «Для детей»
 > ✅ проверено · ⚠️ проверить · ❌ не подходит · дата стоит, только если данные старше 2026
 
 ## Оглавление
@@ -15,11 +15,11 @@
 4. [[#Жильё]]
 	- [[#Наше жильё: Green Court Premier Jinqiao, 20–27.12]] · [[#Наше жильё: Citadines Changshou Road, 27.12–03.01]] · [[#Жильё на 03.01–10.01 — ещё не забронировано]] · [[#Как выбирать жильё]]
 5. [[#Город по районам]]
-	- [[#Обязательно]] · [[#Бунд и Нанкинская улица]] · [[#Народная площадь]] · [[#Старый город: Юйюань]] · [[#Луцзяцзуй, Пудун]] · [[#Цзинъань]] · [[#French Concession и Хуайхай-роуд]] · [[#Синьтяньди и Тяньцзыфан]] · [[#Сюйцзяхуэй и West Bund]] · [[#Пудун: Цзиньцяо, Century Park, Экспо]] · [[#Север: Хункоу, Северный Бунд, Путо]] · [[#Запад и юг: Чаннин, Миньхан]] · [[#Адрес уточнить]] · [[#Прогулочные маршруты]] · [[#Дополнительно: Ханчжоу]] · [[#Не едем]]
+	- [[#Обязательно]] · [[#Бунд и Нанкинская улица]] · [[#Народная площадь]] · [[#Старый город: Юйюань]] · [[#Луцзяцзуй, Пудун]] · [[#Цзинъань]] · [[#French Concession и Хуайхай-роуд]] · [[#Синьтяньди и Тяньцзыфан]] · [[#Сюйцзяхуэй и West Bund]] · [[#Пудун: Цзиньцяо, Century Park, Экспо]] · [[#Север: Хункоу, Северный Бунд, Путо]] · [[#Запад и юг: Чаннин, Миньхан]] · [[#Адрес уточнить]] · [[#Прогулочные маршруты]] · [[#Дополнительно: Ханчжоу]]
 6. [[#Еда]]
-	- [[#Как есть с малышом]] · [[#Как искать еду]] · [[#Сети по всему городу]] · [[#Еда без адреса — искать в Amap]]
-7. [[#С ребёнком]]
-	- [[#Игровые и детские места]] · [[#Детские товары и питание]] · [[#Детские магазины]]
+	- [[#Как искать еду]] · [[#Сети по всему городу]] · [[#Еда без адреса — искать в Amap]]
+7. Для ребёнка
+	- [[#Детские товары и питание]] · [[#Детские магазины]]
 8. [[#Шопинг]]
 	- [[#Tax-free]] · [[#Торговые центры]] · [[#Магазины по районам]] · [[#Искать в Amap]] · [[#Книжные магазины]]
 9. [[#На месте]]
@@ -299,7 +299,7 @@
 | Место | Такси | Что там |
 |---|---|---|
 | **Shanghai Museum East** | ≈ 15 мин | метро — одна станция → [[#Пудун: Цзиньцяо, Century Park, Экспо]] |
-| **Музей науки и технологий** | ≈ 15 мин | рядом с Museum East → [[#Игровые и детские места]] |
+| **Музей науки и технологий** | ≈ 15 мин | рядом с Museum East → [[#Пудун: Цзиньцяо, Century Park, Экспо]] |
 | **Century Park**, **Shanghai Library East** | ≈ 15 мин | парк и библиотека → [[#Книжные магазины]] |
 | **Океанариум**, **Duoyun Books**, **парк у Жемчужины** | ≈ 25–35 мин ⚠️ | Луцзяцзуй → [[#Луцзяцзуй, Пудун]] |
 | **Greenhouse Garden**, **сад Shenyuan** | ≈ 30 мин ⚠️ | Экспо → [[#Пудун: Цзиньцяо, Century Park, Экспо]] |
@@ -310,9 +310,9 @@
 
 | Место                                   | Такси               | Что там                                                                           |
 | --------------------------------------- | ------------------- | --------------------------------------------------------------------------------- |
-| **Mini Mars Jinqiao**, 518 Lantian Rd   | ≈ 5 мин, пешком ~15 | игровая, Baby Zone до 2 лет → [[#Игровые и детские места]]                        |
+| **Mini Mars Jinqiao**, 518 Lantian Rd   | ≈ 5 мин, пешком ~15 | игровая, Baby Zone до 2 лет → [[#Пудун: Цзиньцяо, Century Park, Экспо]]                        |
 | **SPACE ZOOM**, ТЦ **LaLaport Jinqiao** | ≈ 10 мин ⚠️         | семейный игровой центр; у входа 18-метровый Гандам · 738 Xinjinqiao Rd `新金桥路738号` |
-| **Peppa Pig World of Play**, ТЦ **LCM** | ≈ 10–15 мин         | игровая → [[#Игровые и детские места]]                                            |
+| **Peppa Pig World of Play**, ТЦ **LCM** | ≈ 10–15 мин         | игровая → [[#Пудун: Цзиньцяо, Century Park, Экспо]]                                            |
 
 *Еда и покупки*
 
@@ -390,9 +390,9 @@
 
 | Место | Такси | Что там |
 |---|---|---|
-| **Mini Mars**, 428 Jiangning Rd | ≈ 5–10 мин | игровая → [[#Игровые и детские места]] |
+| **Mini Mars**, 428 Jiangning Rd | ≈ 5–10 мин | игровая → [[#Цзинъань]] |
 | **Парк скульптур Цзинъань** | ≈ 10 мин | у Музея естественной истории, ровные дорожки → [[#Цзинъань]] |
-| **PoPome**, ТЦ **Global Harbor** | ≈ 10–15 мин ⚠️ | двухэтажная игровая, в дождь → [[#Игровые и детские места]] |
+| **PoPome**, ТЦ **Global Harbor** | ≈ 10–15 мин ⚠️ | двухэтажная игровая, в дождь → [[#Север: Хункоу, Северный Бунд, Путо]] |
 | **Capyland**, Wuyi Rd | ≈ 15 мин ⚠️ | кафе с живыми капибарами → [[#Запад и юг: Чаннин, Миньхан]] |
 
 *Еда и покупки*
@@ -484,7 +484,6 @@
 - **Вт закрыты:** Музей естественной истории, Shanghai Museum East
 - **Ср закрыт:** Urban Planning Exhibition Center · **без выходных:** MAP `с 16.12`
 - Выходные и 1–3 января — толпы
-
 
 - **Парки для прогулок:** Xujiahui Park, Fuxing Park, Xiangyang Park, парк скульптур Цзинъань, Zhongshan Park, Century Park
 
@@ -583,6 +582,10 @@
 - **Парк у Восточной жемчужины** (东方明珠公园) — тихий сад: пруд, деревянные мостки, камелии, поют птицы; **фото с Жемчужиной сквозь деревья**, людей почти нет · бесплатно ⚠️ · обойти башню справа в сторону набережной, напротив океанариума — совместить `в Amap: 东方明珠公园` — [tinaa_cos](https://www.instagram.com/p/DXYhXmUCDdE/)
 - **Парк Lujiazui Central Green** (陆家嘴中心绿地) — газоны и пруд среди небоскрёбов, тихо — [zatoneckuchno](https://www.instagram.com/p/DgJ00TZR35r/)
 
+**Для детей**
+
+- Игровая зона в ТЦ Super Brand Mall
+
 ## Цзинъань
 
 **Достопримечательности**
@@ -599,6 +602,14 @@
 - **Louis Vuitton «The Louis»** — бесплатная выставка Visionary Journeys в здании-корабле напротив Starbucks Reserve · 10:00–22:00, до середины 2027 · Amap: `LV路易威登(兴业太古汇专卖店)`
 	- **Регистрация** в WeChat: `我的专属LV路易威登` → Visionary Journeys `非凡之旅` → `展览` → дата, данные → QR. В праздники обязательно — [adelya_711](https://www.instagram.com/p/DeFSt0ARUdp/)
 	- ⚠️ WeChat у нас нет `пускают ли без регистрации в будни, или через знакомых`
+
+**Для детей**
+
+- **Mini Mars** (MINI MARS亲子会所) — сеть игровых «космос», 1–6 лет: сухие бассейны, горки, лазалки, сюжетные комнаты (супермаркет, аптека, клиника, салон красоты), **Baby Zone до 2 лет**, кафе для родителей · ~1,5–3 ч · по желанию
+	- 428 Jiangning Rd `江宁路428号`, у Wuding Rd ⚠️ `адрес SmartShanghai, проверить в Amap` · **~1,5 км от Citadines Changshou**
+	- Ещё: Цзиньцяо — ниже · Чаннин, 1900 Tianshan Rd · Цинпу, Panlong Tiandi
+	- ~368 ¥ за дорогой пакет на Trip.com `на месте не дешевле — брать на кассе`; отзывы смешанные, жалоба на грязные шарики — [SmartShanghai](https://www.smartshanghai.com/listings/kids-and-family/play_center/), [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/109566434.html), [danielrhr](https://www.instagram.com/p/DSxAOhWEWB5/)
+- Игровая зона в Jing'an Kerry Centre
 
 **Еда**
 
@@ -632,6 +643,10 @@
 	![[_img/wukang_magnet_1.jpg|250]] ![[_img/wukang_magnet_2.jpg|250]]
 - **HAUS NOWHERE** — пространство Gentle Monster: роботизированная «такса», кафе Nudake, Tamburins, галерея на 2 этаже · 798–812 Huaihai Middle Rd — [arischenka.m](https://www.instagram.com/p/Dd69iUnPM2n/)
 - **TX Huaihai** (TX淮海) — ТЦ-арт-пространство: 7-метровый Лего-человечек, LEGO, где собирают свою игрушку ⚠️ `инсталляция временная, ноябрь 2026` · 523 Huaihai Middle Rd `黄浦区淮海中路523号` · ~11:00–22:00, лучше вечером · там же Pane, BLACKHEAD, MUVA — [medvedveter](https://www.instagram.com/p/Df1zZWYtZhK/), [annimo.one](https://www.instagram.com/p/Dgj9JN4IKng/), [Travel of China](https://www.travelofchina.com/tx-huaihai-shanghai-guide/)
+
+**Для детей**
+
+- Игровая зона в ТЦ IAPM
 
 **Еда**
 
@@ -701,6 +716,10 @@
 - **West Bund** 
 - **Храм Лунхуа** (龙华寺, Longhua Temple) — самый старый и большой храмовый комплекс Шанхая, пагода (только снаружи), медный колокол 3+ т · 10 ¥ ⚠️ `где-то пишут — бесплатно` · 7:10–16:30, лучше утром · 2853 Longhua Rd `徐汇区龙华路2853号` · метро Longcao Rd (3) или Longhua (11, 12). 31.12 21:00–02:00 — новогодний удар в колокол, 120 ¥ `поздно и толпы` — [olgazuii](https://www.instagram.com/p/Dc06ASzsWYH/), [China Daily](https://govt.chinadaily.com.cn/s/201712/05/WS5b78449c498e855160e8ce36/longhua-temple.html), [Travel China Guide](https://www.travelchinaguide.com/attraction/shanghai/longhua.htm)
 
+**Для детей**
+
+- **Time Park** (超时空TimePark运动潮玩乐园) `для детей постарше, зоны для малышей нет` — батуты с поролоновой ямой, скалодром, лазертаг, автоматы · 200 ¥ со взрослого без ограничения времени · Xuhui Vanke Mall, напротив Peet's Coffee, 9191 Humin Rd · метро Shanghai South Railway Station, выход 8, 420 м · далеко — [_unfiltered_china_](https://www.instagram.com/p/DgovezyvAE4/)
+
 **Еда**
 
 *Завтраки, выпечка, сладости*
@@ -742,6 +761,19 @@
 	- Южные ворота, 2200 Shibo Ave `世博大道2200号 世博文化公园申园南门` · метро Shibo Avenue (13), выход 4, ~10 мин
 	- 8:00–17:00, вход до 16:30 ⚠️ `данные 2023, цена — Trip.com` — [Ctrip](https://gs.ctrip.com/html5/you/travels/2/4095741.html). Вечернее шоу 满庭芳 вт–вс 19:00–22:00, ~78 ¥, с Greenhouse 178 ¥ ⚠️ `данные 2024–2025; после отбоя` — [Dahepiao](https://www.dahepiao.com/lvyounews1/20240923489665.html)
 
+**Для детей**
+
+- **Музей науки и технологий** — интерактив, роботы, космос, водная зона · метро 上海科技馆 (2) · в непогоду
+	- **Открылся в 2026 после почти 3 лет ремонта:** 10 зон от дикой природы и строения Земли до космоса, 80% экспонатов можно трогать, опыты, роботы; крупнейший в Китае купольный кинотеатр и LED-кинотеатр. На всё — несколько часов. Выходы метро 7 и 8 — прямо к площади — [china_guide](https://www.instagram.com/p/DgH8bo5OzzH/), [Синьхуа](https://www.news.cn/tech/20260128/90307bedb84b4652acbeaaec5b3cade3/c.html), [Пэнпай](https://www.thepaper.cn/newsDetail_forward_32351786)
+	- **Пн выходной** — [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/) `сеть больше не закрывается вся по пн, у научного музея — пн; цену — Trip.com`. Рядом Shanghai Museum East
+	- 9:00–17:00, билеты до 16:00, `浦东新区世纪大道2000号`. Бесплатная игровая на 1 этаже — от 3 лет — [shanghaimomcation](https://www.instagram.com/p/DYWOaBMoWHq/), [mariakadyrova_shanghai](https://www.instagram.com/p/DZ7fXKYDLNo/?img_index=1)
+- **Peppa Pig World of Play** — игровая · LCM Plaza · по желанию
+- **Mini Mars, Цзиньцяо** — **рядом с Green Court**: 518 Lantian Rd, 1F-07 `浦东新区蓝天路518号1F-07` · 9:30–20:00 · Baby Zone до 2 лет, «песочные часы» с шариками, супермаркет, аптека, клиника, кафе · один отзыв ругает чистоту — посмотреть до оплаты — [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/109566434.html)
+- **NEOBIO / 奈尔宝** — самая известная сеть игровых, 1–8 лет, 50 точек. GPS-браслет — родители видят ребёнка в мини-программе. Везде: библиотека, «модельный город» (супермаркет, кухня, стройка, автомастерская, клиника), сухие бассейны, лазалки, кафе · платно: наряд принцессы, выпечка · ~3–5 ч · в непогоду
+	- **Family Park / Family Center** (奈尔宝家庭中心): взрослый + ребёнок ~298 ¥ в будни, ~398 ¥ в выходные, ещё взрослый ~99 ¥ · обычно 10:00–21:00, пн закрыто ⚠️ `по филиалу`. Цяньтань `ближе к Green Court, адрес — Amap 奈尔宝 前滩` · Синхэвань, 5 корпус, 3788 Duhui Rd, Миньхан `первый, 5 000 м²` · Юйюань · Sky Vanke
+	- **Детский научный музей** (奈尔宝儿童科技馆, NEOBIO Museum) — для детей постарше, 3 этажа · West Bund, у 西岸凤巢
+	- [theeagertraveller](https://www.instagram.com/p/DdgprAzp5iD/), [Ctrip: Синхэвань](https://gs.ctrip.com/html5/you/sight/shanghai330/4731364.html), [Winshang](https://m.winshang.com/news743340.html), [That's Shanghai](https://www.thatsmags.com/shanghai/post/35507/neobio-interactive-science-technology-museum-is-here)
+
 ## Север: Хункоу, Северный Бунд, Путо
 
 **Достопримечательности**
@@ -752,6 +784,14 @@
 - **Парк Лу Синя** (鲁迅公园, бывший Hongkou Park) — парк местных, на острове кафе **One Step**, см. «Еда» · метро Hongkou Football Stadium (3, 8) — [The Paper](https://m.thepaper.cn/newsDetail_forward_32733829)
 - **Fotografiska Shanghai** (影像艺术中心) — музей фотографии на Сучжоу, 4 этажа, кафе с террасой, джелатерия · 80 ¥ в будни, 100 ¥ в выходные, дети до 7 лет или до 1,2 м бесплатно · 10:30–23:00 · 127 Guangfu Rd `静安区光复路127号`, рядом M50 — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfxkEvFEbFb), [официальный сайт](https://shanghai.fotografiska.com/en/visit), [SmartShanghai](https://www.smartshanghai.com/event/75336) ✅
 - **Храм Нефритового Будды** — бесплатно ⚠️, до 16:30 · ✅ · утро · людей меньше, чем в Цзинъане, можно застать службу — [leva_cheng](https://www.instagram.com/p/De9th_AjARp/)
+**Для детей**
+
+- **MELAND CLUB** — большая игровая: лабиринт, сухие бассейны, водная зона, кафе · Ruihong Tiandi Sun Palace
+	- Флагман: 3 этажа, ~4 000 м², бассейн на 50 000 шариков, трёхэтажный лабиринт, песочница, водный мир, пожарная часть, супермаркет и кухня, ветклиника, библиотека, батуты; кафе с детским меню ~80 ¥. Браслет — можно выходить и возвращаться весь день. Платно: наряд принцессы, выпечка · 181 Ruihong Rd, 3 этаж, L3-9 `虹口区瑞虹路181号瑞虹天地太阳宫3楼L3-9号` — [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/5718266.html)
+	- Филиалы `дешевле, меньше`: Уцзяочан, Hopson One (合生汇), 2188 Xiangyin Rd, 3 этаж — Klook ~14 $ взрослый с ребёнком · Миньхан, MixC, 1599 Wuzhong Rd, 3 этаж · Vanke — [Klook](https://www.klook.com/activity/166723-meland-shanghai-heshenghui-store/)
+	- С 7 мес., взрослый + ребёнок ~37,5 $, ещё взрослый ~13 $ на Klook. Нескользящие носки обязательны (5 ¥ на входе), до 3 лет — в подгузнике. Пн 10:00–18:00, вт–вс 10:00–21:00 — [Klook](https://www.klook.com/activity/167692-meland-club-shanghai-ruihong-tiandi-sun-palace-store/), [alena_muteva](https://www.instagram.com/p/DY1-daXJL0W/)
+- **PoPome** — двухэтажная игровая · Yuexing Global Harbor, метро Jinshajiang Road · в дождь
+
 **Еда**
 
 *Кофе и чай*
@@ -789,11 +829,6 @@
 
 ## Адрес уточнить
 
-- **The Starry Band Museum** — световой музей в стиле teamLab ⚠️
-- **Skybridge** — здание Захи Хадид, внизу кафе ⚠️
-- **Young·SPACE Hot Spring Hall** — спа с зоной отдыха и настолками ⚠️
-- **City Sightseeing Bus** — двухэтажный автобус по городу
-
 ## Прогулочные маршруты
 
 >[!info] **Маршруты 1–3** — [tati_nechvolod](https://www.instagram.com/p/DfBr4MRDUZ7/?img_index=1), маршрут 2 советует и [ivan.shanghai](https://www.instagram.com/p/DeOIk6Gt1xJ/)
@@ -820,52 +855,9 @@
 - **Фэйлайфэн у храма Линъинь** (灵隐飞来峰) — с 01.12.2025 вход бесплатный ⚠️ `сам храм — проверить` — [eHangzhou](https://www.ehangzhou.gov.cn/2025-12/08/c_296285.htm)
 - **Еда** — в видео сетевое кафе: рисовая лапша с креветками ~70 ¥ ⚠️ `название не указано`
 
-## Не едем
-
-- ❌ **Wangxian Valley** (望仙谷) — деревня в бывшем карьере, Цзянси, ~4,5 ч в одну сторону, нужна ночёвка — [lenacheprakova](https://www.instagram.com/p/DXEINDfiEzG/)
-- ❌ **LEGOLAND Shanghai** — для детей постарше
-- ❌ **Yaoxue Snow World** — крытый снежный парк, малышу почти нечего делать
-- ❌ **Шанхайский планетарий** — Линган, далеко, для школьников
-- ❌ **Circus World, шоу ERA** — вечером, после отбоя
-- ❌ **Disneyland** и аутлет **Shanghai Village** рядом
-- ❌ **Водный городок Чжуцзяцзяо** — не едем `решение 11.12.2026`
-- ❌ **1933 Old Millfun** — бывшая скотобойня, не идём `решение 16.12.2026`
-- ❌ **Шанхайский музей, старое здание** (Народная площадь, 201 Renmin Ave) — только одна платная выставка про Америку; идём в **Shanghai Museum East** → [[#Пудун: Цзиньцяо, Century Park, Экспо]] `решение 16.12.2026`
-
 # Еда
 
->[!note] Рестораны, кафе, выпечка — в районах, блок «Еда». Здесь — правила, доставка, сети, места без адреса. Цены в меню и «без острого» → [[#Китайские слова]]
-
-## Как есть с малышом
-
->[!info] **Правила**
-> 1. Обед после 13:00 — пик спадает
-> 2. Ужин рано, 17:30–18:30, у отеля
-> 3. В продуктовых для ребёнка: йогурты, соки, булочки, молоко, фрукты в лавках. Этикетки — переводчиком по фото — [lapalapeich](https://www.instagram.com/p/Dd_9mosAFtj/?img_index=1)
-> 4. Запасной вариант с привычной едой — McDonald's, Wagas, Gaga, **Saizeriya** (萨莉亚, недорогая итальянская сеть). В обычных кафе малышу — лапша, пельмени, паста, супов почти нет — [ohhowtomasha](https://www.instagram.com/p/DegvbCnNKgW/)
-> 5. Часто заказ по QR на столе, оплата Alipay
-> 6. Ребёнку — без острого → [[#Китайские слова]]
-
 ## Как искать еду
-
->[!note] **Слова для Amap** — [kargopoltsevaaaa](https://www.instagram.com/p/DfHvVtlsFcw/)
-> 1. **火锅 / hotpot** — ребёнку неострый бульон, томатный или грибной; соус на кунжутном масле смягчает остроту. Не знаете куда — Haidilao
-> 2. **Grilled meat / barbecue** — мясо без маринада, специи сами
-> 3. **东北菜 / northeastern cuisine** — 锅包肉 (свинина в кляре в кисло-сладком соусе), мясо на сковороде, хрустящая картошка, салат **家常凉菜** — почти везде
-> 4. **Утка по-пекински**
-> 5. **SUSHIRO** — суши на ленте
-
-**Что попробовать** — [chinese_tochka](https://www.instagram.com/p/DeMl7AzRxFi/)
-
-- Лапша с крабом — главное шанхайское блюдо, ~130 ¥
-- Большие баоцзы с бульоном и крабом ~25 ¥ — бульон горячий, есть ложкой
-- Суп-пельмени 汤包 — бульон через трубочку
-- Рисовые рулетики с креветками на пару
-
-**Скидки через Meituan** (美团) — [roman_in_china](https://www.instagram.com/p/DfpLFGxhY2D/)
-
-- Купоны и комбо ресторанов до −50% от меню: купить до заказа, в ресторане показать QR
-- В видео — через WeChat; у нас его нет → пробовать приложение Meituan ⚠️ `работает ли с иностранной картой`
 
 >[!info] **Доставка в отель: Alipay → Ele.me** — без отдельного приложения — [roman_in_china](https://www.instagram.com/p/DgC3WknhyYA/)
 > 1. В Alipay мини-приложение **Ele.me** (饿了么), оно же **Taobao Shangou** (淘宝闪购) → Agree
@@ -902,16 +894,9 @@
 - **蜜雪冰城** (Mixue) — дешёвый молочный чай с тапиокой, по всему Китаю
 - **暖燕•姨妈热饮•现炖燕窝** — горячие согревающие напитки при месячных и ласточкино гнездо, в термопакете, не приторно — искать в приложении доставки — [iiiamli](https://www.instagram.com/p/Df302f8SICc/)
 
-**Мишлен недорого** `места — в районах, пометка Bib Gourmand`
-
->[!info] **Как ходить**
->Очереди, много местных. Лучше ужин к открытию, 16:30–17:00 — без очереди и до отбоя. Часть мест — только наличные или без иностранных карт: Alipay + немного наличных. Блюда сверять с меню
-
 [tati_nechvolod](https://www.instagram.com/p/DeV6ZOcmJPE/), [lapalapeich](https://www.instagram.com/p/Dd_9mosAFtj/?img_index=1), [гид Michelin](https://guide.michelin.com/en/shanghai-municipality/shanghai/restaurants), [Michelin 2026 — список](https://rachelgouk.com/michelin-guide-shanghai-2026-starred-restaurants-bib-gourmands/), [Blossom](https://rachelgouk.com/listings/blossom-by-amazing-chinese-cuisine/)
 
 ## Сети по всему городу
-
->[!note] Ближайшую точку — в Amap
 
 *Завтраки, выпечка, сладости*
 
@@ -939,7 +924,6 @@
 	- Metro City, B1-28, 1111 Zhaojiabang Rd, Сюйцзяхуэй `上海市徐汇区肇嘉浜路1111号美罗城B1层` · Jing'an Joy City, 166 Xizang North Rd `上海市静安区西藏北路166号静安大悦城` · TODTOWN, Миньхан — [haihai_shanghai](https://www.instagram.com/p/Dd_dDNtSukY/), [Rachel Gouk](https://rachelgouk.com/?p=19407)
 - **米村拌饭** (Micun Banfan) — китайско-корейская: рис с мясом и суп от 15 ¥, чек ~35 ¥ — [babich_china](https://www.instagram.com/p/Dd3uH-nPmMn/), [medvedveter](https://www.instagram.com/p/DdyysSnOugk/)
 - **SOYFISH** (海瞬) — суши-бар: роллы, мисо, боулы с лососем; сет 6 роллов на двоих 178 ¥ (торо, тигровая креветка, лосось с кунжутом, вагю с сыром, фуа-гра, ролл дня) · 439-6 Yuyuan Rd (Цзинъань) · NX258, 258 West Nanjing Rd (Народная площадь) · 189 Changshou Rd (Путо) · пн–пт 11:00–14:30, 17:00–22:00, сб–вс 11:00–22:00 — [mikachova_anya](https://www.instagram.com/p/Ddi65gPOUKj/), [elviravalkova](https://www.instagram.com/p/DfrjgToREov/)
-- **Lawson** — онигири на перекус — [leva_cheng](https://www.instagram.com/p/De62Q_ms5B7/)
 
 ## Еда без адреса — искать в Amap
 
@@ -948,70 +932,10 @@
 - **FINE Pancake & Canteen** — «лучшие панкейки в Шанхае», маленькое кафе — [zatoneckuchno](https://www.instagram.com/p/DgJ00TZR35r/)
 - **Bebacked** — пекарня, очередь, пекут нон-стоп
 - **WHITE & SOLID** (白实生奶油工坊) — торты на сливках, «самый несладкий», целиком и кусочками с фруктами; навынос и доставка, по пятницам акции, очереди · искать 白实生奶油工坊 `пост рекламный` — [in__n_out_](https://www.instagram.com/p/DctGUdzzPTo/), [Weibo](https://weibo.com/2/detail/comos:niuptaz7470262)
-- Кондитерская «с зелёными пакетами» ⚠️ `название неизвестно` — [dm.istomin_](https://www.instagram.com/p/DdTBJWxu8bo/)
+- Butterful& Creamorous  — [dm.istomin_](https://www.instagram.com/p/DdTBJWxu8bo/)
 - **阿娘面馆** — лапшичная, Мишлен, лапша с икрой краба — [tadddddyy](https://www.instagram.com/p/DTHs4cADAcl/)
 - **鑫月咖啡馆** — традиционные китайские пельмени — [marytravelekb](https://www.instagram.com/p/Df1CzV_oJxc/)
-- **Canton 8** (喜粤8号) ⚠️ — дим-самы, 2 звезды Мишлен, только по брони `название по описанию` — [YouTube](https://www.youtube.com/watch?v=IyoRgO_kPR0)
-- **Taste of China** — иммерсивный ресторан с театральной подачей ⚠️
 - **TABANI** — русская кухня: борщ, драники, блины, гречка; владельцы говорят по-русски `Amap/Dianping` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g)
-- **Schindler's** ⚠️ — немецкая кухня на набережной — [nataly_shanghai](https://www.instagram.com/p/DeWcfESzYGT/)
-
-# С ребёнком
-
->[!note] Что взять → [[#Вещи для ребёнка и аптечка]] · как кормить → [[#Как есть с малышом]]
-
-## Игровые и детские места
-
-**Луцзяцзуй, Пудун**
-
-- Игровая зона в ТЦ Super Brand Mall
-
-**Цзинъань**
-
-- **Mini Mars** (MINI MARS亲子会所) — сеть игровых «космос», 1–6 лет: сухие бассейны, горки, лазалки, сюжетные комнаты (супермаркет, аптека, клиника, салон красоты), **Baby Zone до 2 лет**, кафе для родителей · ~1,5–3 ч · по желанию
-	- 428 Jiangning Rd `江宁路428号`, у Wuding Rd ⚠️ `адрес SmartShanghai, проверить в Amap` · **~1,5 км от Citadines Changshou**
-	- Ещё: Цзиньцяо — ниже · Чаннин, 1900 Tianshan Rd · Цинпу, Panlong Tiandi
-	- ~368 ¥ за дорогой пакет на Trip.com `на месте не дешевле — брать на кассе`; отзывы смешанные, жалоба на грязные шарики — [SmartShanghai](https://www.smartshanghai.com/listings/kids-and-family/play_center/), [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/109566434.html), [danielrhr](https://www.instagram.com/p/DSxAOhWEWB5/)
-- Игровая зона в Jing'an Kerry Centre
-
-**French Concession и Хуайхай-роуд**
-
-- Игровая зона в ТЦ IAPM
-
-**Сюйцзяхуэй и West Bund**
-
-- **Time Park** (超时空TimePark运动潮玩乐园) `для детей постарше, зоны для малышей нет` — батуты с поролоновой ямой, скалодром, лазертаг, автоматы · 200 ¥ со взрослого без ограничения времени · Xuhui Vanke Mall, напротив Peet's Coffee, 9191 Humin Rd · метро Shanghai South Railway Station, выход 8, 420 м · далеко — [_unfiltered_china_](https://www.instagram.com/p/DgovezyvAE4/)
-
-**Пудун: Цзиньцяо, Century Park, Экспо**
-
-- **Музей науки и технологий** — интерактив, роботы, космос, водная зона · метро 上海科技馆 (2) · в непогоду
-	- **Открылся в 2026 после почти 3 лет ремонта:** 10 зон от дикой природы и строения Земли до космоса, 80% экспонатов можно трогать, опыты, роботы; крупнейший в Китае купольный кинотеатр и LED-кинотеатр. На всё — несколько часов. Выходы метро 7 и 8 — прямо к площади — [china_guide](https://www.instagram.com/p/DgH8bo5OzzH/), [Синьхуа](https://www.news.cn/tech/20260128/90307bedb84b4652acbeaaec5b3cade3/c.html), [Пэнпай](https://www.thepaper.cn/newsDetail_forward_32351786)
-	- **Пн выходной** — [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/) `сеть больше не закрывается вся по пн, у научного музея — пн; цену — Trip.com`. Рядом Shanghai Museum East
-	- 9:00–17:00, билеты до 16:00, `浦东新区世纪大道2000号`. Бесплатная игровая на 1 этаже — от 3 лет — [shanghaimomcation](https://www.instagram.com/p/DYWOaBMoWHq/), [mariakadyrova_shanghai](https://www.instagram.com/p/DZ7fXKYDLNo/?img_index=1)
-- **Peppa Pig World of Play** — игровая · LCM Plaza · по желанию
-- **Mini Mars, Цзиньцяо** — **рядом с Green Court**: 518 Lantian Rd, 1F-07 `浦东新区蓝天路518号1F-07` · 9:30–20:00 · Baby Zone до 2 лет, «песочные часы» с шариками, супермаркет, аптека, клиника, кафе · один отзыв ругает чистоту — посмотреть до оплаты — [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/109566434.html)
-- **NEOBIO / 奈尔宝** — самая известная сеть игровых, 1–8 лет, 50 точек. GPS-браслет — родители видят ребёнка в мини-программе. Везде: библиотека, «модельный город» (супермаркет, кухня, стройка, автомастерская, клиника), сухие бассейны, лазалки, кафе · платно: наряд принцессы, выпечка · ~3–5 ч · в непогоду
-	- **Family Park / Family Center** (奈尔宝家庭中心): взрослый + ребёнок ~298 ¥ в будни, ~398 ¥ в выходные, ещё взрослый ~99 ¥ · обычно 10:00–21:00, пн закрыто ⚠️ `по филиалу`. Цяньтань `ближе к Green Court, адрес — Amap 奈尔宝 前滩` · Синхэвань, 5 корпус, 3788 Duhui Rd, Миньхан `первый, 5 000 м²` · Юйюань · Sky Vanke
-	- **Детский научный музей** (奈尔宝儿童科技馆, NEOBIO Museum) — для детей постарше, 3 этажа · West Bund, у 西岸凤巢
-	- [theeagertraveller](https://www.instagram.com/p/DdgprAzp5iD/), [Ctrip: Синхэвань](https://gs.ctrip.com/html5/you/sight/shanghai330/4731364.html), [Winshang](https://m.winshang.com/news743340.html), [That's Shanghai](https://www.thatsmags.com/shanghai/post/35507/neobio-interactive-science-technology-museum-is-here)
-
-**Север: Хункоу, Северный Бунд, Путо**
-
-- **MELAND CLUB** — большая игровая: лабиринт, сухие бассейны, водная зона, кафе · Ruihong Tiandi Sun Palace
-	- Флагман: 3 этажа, ~4 000 м², бассейн на 50 000 шариков, трёхэтажный лабиринт, песочница, водный мир, пожарная часть, супермаркет и кухня, ветклиника, библиотека, батуты; кафе с детским меню ~80 ¥. Браслет — можно выходить и возвращаться весь день. Платно: наряд принцессы, выпечка · 181 Ruihong Rd, 3 этаж, L3-9 `虹口区瑞虹路181号瑞虹天地太阳宫3楼L3-9号` — [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/5718266.html)
-	- Филиалы `дешевле, меньше`: Уцзяочан, Hopson One (合生汇), 2188 Xiangyin Rd, 3 этаж — Klook ~14 $ взрослый с ребёнком · Миньхан, MixC, 1599 Wuzhong Rd, 3 этаж · Vanke — [Klook](https://www.klook.com/activity/166723-meland-shanghai-heshenghui-store/)
-	- С 7 мес., взрослый + ребёнок ~37,5 $, ещё взрослый ~13 $ на Klook. Нескользящие носки обязательны (5 ¥ на входе), до 3 лет — в подгузнике. Пн 10:00–18:00, вт–вс 10:00–21:00 — [Klook](https://www.klook.com/activity/167692-meland-club-shanghai-ruihong-tiandi-sun-palace-store/), [alena_muteva](https://www.instagram.com/p/DY1-daXJL0W/)
-- **PoPome** — двухэтажная игровая · Yuexing Global Harbor, метро Jinshajiang Road · в дождь
-
-**Запад: Чаннин**
-
-- **Capyland** — кафе с **живыми капибарами** · Wuyi Rd 196, 381 · Haohao Coffee, корпус 3, Чаннин ⚠️ `адрес со скриншота, найти «Capyland» в Amap` → [[#Запад и юг: Чаннин, Миньхан]]
-
-**За городом и далеко**
-
-- **Haichang Ocean Park** — морской парк, шоу китов и дельфинов · Линган, далеко · по желанию
-- **Yuxin Bookstore** — футуристичный книжный, детский этаж с театром, зеркальные пол и потолок, 30 000 книг по кругу, чайная · бесплатно, 10:00–22:00 · Цзиньшань, у LEGOLAND `金山乐高乐园度假区·爱琴海·缤纷里商业街区北里` · поезд из Hongqiao (18 мин) или Shanghai South (19 мин) до Jinshan North + 5–10 мин такси · по желанию — [mariakadyrova_shanghai](https://www.instagram.com/p/DUat_6NDFuY/)
-
 ## Детские товары и питание
 
 >[!info] **Подгузники и питание** — в маленьких магазинах у дома их нет, только супермаркеты и доставка
@@ -1094,7 +1018,7 @@
 
 - **HKRI Taikoo Hui** (兴业太古汇) — Цзинъань · 789 West Nanjing Rd · метро West Nanjing Rd (2/12/13) · Louis Vuitton, Chanel, COS, lululemon, Starbucks Reserve Roastery, NikeSKIMS · 250+ брендов, зелёная стена на фасаде
 - **K11 Art Mall** (K11购物艺术中心) — Хуанпу · 300 Huaihai Middle Rd · метро South Huangpi Rd (1) · Max Mara, Yohji Yamamoto, ICICLE, POP MART, BANDAI · арт-пространство, нишевые дизайнеры на B2
-- **Global Harbor** (环球港) — Путо · 3300 North Zhongshan Rd · метро Jinshajiang Rd (3/4/13) · lululemon, adidas, New Balance, Ralph Lauren, H&M · 400+ брендов, купола; игровая PoPome → [[#Игровые и детские места]]
+- **Global Harbor** (环球港) — Путо · 3300 North Zhongshan Rd · метро Jinshajiang Rd (3/4/13) · lululemon, adidas, New Balance, Ralph Lauren, H&M · 400+ брендов, купола; игровая PoPome → [[#Север: Хункоу, Северный Бунд, Путо]]
 - **Super Brand Mall** (正大广场) — Луцзяцзуй · 168 Lujiazui West Rd · метро Lujiazui (2) · Zara, Uniqlo, Muji, SEPHORA, MINISO, POP MART · 13 этажей, вид на телебашню, практичный семейный ТЦ у набережной
 
 *Масс-маркет*
@@ -1296,7 +1220,7 @@
 
 **Далеко**
 
-- **Zikawei Library** → [[#Сюйцзяхуэй и West Bund]] — [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/) · **Yuxin Bookstore** → [[#Игровые и детские места]]
+- **Zikawei Library** → [[#Сюйцзяхуэй и West Bund]] — [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/)
 - **Light Space Xinhua** (新华文创·光的空间), Миньхан — Тадао Андо: зал-«яйцо», звёздный купол, спиральная лестница · Aegean Place, 7 этаж, 1588 Wuzhong Rd `吴中路1588号爱琴海购物公园7层` · 10:00–22:00 · метро Longbai Xincun ⚠️ `данные 2023` — [China Daily](https://govt.chinadaily.com.cn/s/202306/13/WS64882ed4498ea274927bf599/light-space-xinhua-bookstore-shanghai.html), [Time Out](https://www.timeoutshanghai.com/venue/Books-Bookshops/62405/Lightspace-Xinhua-Bookstore.html)
 - **Zhongshuge** (钟书阁), Сунцзян — стеклянный фасад с текстами на 20+ языках, стеклянный пол, готические арки, «звёздный» потолок · Thames Town, Alley 900 North Sanxin Rd; есть в Сюйхуэе ⚠️ `адрес — Amap`, в Цзинъане закрыт — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html), [Бэньдибао](https://sh.bendibao.com/news/2025623/298409.shtm)
 
