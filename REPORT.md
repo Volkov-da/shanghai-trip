@@ -1126,6 +1126,9 @@
 - Сапоги, очки, рюкзаки · Wulumuqi Middle Rd 336
 - **Tamburins** — парфюмерия, в HAUS NOWHERE
 - **Drunk Rabbit** ⚠️ `название из видео dokolina, не нашлось — Amap и Xiaohongshu`
+- **Urban Revivo** (UR) — китайский масс-маркет уровня Zara, «главная любовь» автора pospelife; флагман «Urban Theatre» бюро Jakob + MacFarlane · 688 Huaihai Middle Rd, 1 этаж `淮海中路688号华狮688广场1层` · 10:00–22:00 ⚠️ `SmartShanghai давно не обновлял` — [SmartShanghai](https://www.smartshanghai.com/venue/19881/urban_revivo_joffre_688), [ArchDaily](https://www.archdaily.com/974595/urban-revivo-store-jakob-plus-macfarlane-architects), [pospelife](https://www.instagram.com/p/DfUKxQXoI-Z/)
+- **ONE MOMENT** (OM) — «складской» магазин молодёжной женской одежды в духе Brandy Melville: огромные залы, вещи по цветам, новинки каждую неделю; платья и верхняя одежда ~400–800 ¥ (~55–110 €); шанхайский, с 2023: ретро, банты, кружево, оборки · флагман 1 200 м², 3 этажа, Parkson, 918 Huaihai Middle Rd `淮海中路918号 淮海百盛`; ещё Gate M, West Bund Dream Center — [Winshang](https://m.winshang.com/news738801.html), [Winshang](https://m.winshang.com/news735285.html), [pospelife](https://www.instagram.com/p/DfUKxQXoI-Z/)
+- **Basement FG** (BF) — «складской» магазин молодёжной женской одежды в духе Brandy Melville: огромные залы, вещи по цветам, новинки каждую неделю; стритвир и база ~60–300 ¥ (~8–40 €); пекинский, американский стритвир и oversize, размеры свободнее Brandy Melville; особняк 1932 года, связанный с Ду Юэшэном · 82 Xinle Rd, у Xiangyang North Rd `新乐路82号` · пн–пт 11:00–21:30, сб–вс 11:00–22:00 ⚠️ `данные 2024` — [SmartShanghai](https://www.smartshanghai.com/venue/32387/basement_fg), [The Paper](https://m.thepaper.cn/newsDetail_forward_33408414), [pospelife](https://www.instagram.com/p/DfUKxQXoI-Z/)
 
 **Синьтяньди и Тяньцзыфан**
 
@@ -1149,6 +1152,7 @@
 - **Hirono** (小野) — первый в мире магазин персонажа Pop Mart, «аптека для настроения»: фигурки, blind box, одежда, украшения, пледы, кофе, выставка · ТЦ 中环广场 (Shanghai Central Plaza), Huaihai Middle Rd ⚠️ `этаж — Amap «Hirono小野 中环广场»` — [nanakang___](https://www.instagram.com/p/DfwcxeigFT7/), [Цземянь](https://m.jiemian.com/article/12383575.html)
 - **Huawei** — глобальный флагман в историческом здании Hardoon, East Nanjing Rd — [City News Service](https://www.citynewsservice.cn/articles/xm5gb0rk)
 - **Anta** (安踏) — крупнейший китайский спортбренд, кроссовки · флагман на пешеходной East Nanjing Rd ⚠️ `номер дома — Amap`; ANTAZERO на Wukang Rd, Anta Guanjun в IAPM — [elizavetachaika](https://www.instagram.com/p/Df7qoTnKNOa/), [Frame](https://frameweb.com/project/anta-flagship-store-shanghai), [IPE](https://wwwen.ipe.org.cn/GreenSupplyChain/BrandStoryDetail.aspx?id=104), [PRC](https://www.prc-magazine.com/gensler-partners-with-anta-official-sportwear-partner-of-the-beijing-winter-olympics/)
+- **W.Management** (WM) — «складской» магазин молодёжной женской одежды в духе Brandy Melville: огромные залы, вещи по цветам, новинки каждую неделю; Y2K, американское ретро; ~60–300 ¥ (~8–40 €); из Нинбо/Ханчжоу, с 2023, «сладко-дерзкий» стиль, размеры S, M, L и свободный F · Нанкинская ⚠️ `адрес — Amap` — [36Kr](https://eu.36kr.com/zh/p/3854347434398980), [The Paper](https://m.thepaper.cn/newsDetail_forward_33408414), [pospelife](https://www.instagram.com/p/DfUKxQXoI-Z/)
 
 **Народная площадь**
 
@@ -1189,19 +1193,6 @@
 **Пудун, далеко: Гаоцяо**
 
 - **Лепёшки Gaoqiao** (高桥松饼) — слоёные, с бобовой пастой, рецепт 1920-х, 8–38 ¥, очень хрупкие — только в ручную кладь · старая улица Гаоцяо (浦东新区高桥老街), магазины 王泰和 и 正兴 ⚠️ `далеко — поискать в First Food` — [alexey_golikov](https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-)
-
-**Местные бренды, о которых мало пишут** — [pospelife](https://www.instagram.com/p/DfUKxQXoI-Z/)
-
->[!note] **Коротко**
-> 1. **Urban Revivo** — китайский масс-маркет уровня Zara, «главная любовь» автора
-> 2. **W.Management, Basement FG, ONE MOMENT** — «складские» магазины молодёжной женской одежды в духе Brandy Melville: огромные залы, вещи по цветам, новинки каждую неделю; Y2K, американское ретро, «дерзкая» девичья мода
-> 3. W.Management и Basement FG — стритвир и база **~60–300 ¥** (~8–40 €); ONE MOMENT — платья и верхняя одежда **~400–800 ¥** (~55–110 €)
-> 4. Три — на Хуайхай и рядом, за одну прогулку: Urban Revivo (688), ONE MOMENT (918), Basement FG (Xinle Rd). W.Management — на Нанкинской
-
-- **Urban Revivo** (UR) — флагман «Urban Theatre» бюро Jakob + MacFarlane · 688 Huaihai Middle Rd, 1 этаж `淮海中路688号华狮688广场1层` · 10:00–22:00 ⚠️ `SmartShanghai давно не обновлял` — [SmartShanghai](https://www.smartshanghai.com/venue/19881/urban_revivo_joffre_688), [ArchDaily](https://www.archdaily.com/974595/urban-revivo-store-jakob-plus-macfarlane-architects)
-- **ONE MOMENT** (OM) — шанхайский, с 2023: ретро, банты, кружево, оборки · флагман 1 200 м², 3 этажа, Parkson, 918 Huaihai Middle Rd `淮海中路918号 淮海百盛`; ещё Gate M, West Bund Dream Center — [Winshang](https://m.winshang.com/news738801.html), [Winshang](https://m.winshang.com/news735285.html)
-- **Basement FG** (BF) — пекинский, американский стритвир и oversize, размеры свободнее Brandy Melville; особняк 1932 года, связанный с Ду Юэшэном · 82 Xinle Rd, у Xiangyang North Rd `新乐路82号` · пн–пт 11:00–21:30, сб–вс 11:00–22:00 ⚠️ `данные 2024` — [SmartShanghai](https://www.smartshanghai.com/venue/32387/basement_fg), [The Paper](https://m.thepaper.cn/newsDetail_forward_33408414)
-- **W.Management** (WM) — из Нинбо/Ханчжоу, с 2023, «сладко-дерзкий» стиль, размеры S, M, L и свободный F · Нанкинская ⚠️ `адрес — Amap` — [36Kr](https://eu.36kr.com/zh/p/3854347434398980), [The Paper](https://m.thepaper.cn/newsDetail_forward_33408414)
 
 **Китайские бренды в ТЦ** — [kulbaeva_](https://www.threads.com/@kulbaeva_/post/Df2PyZAlFDS)
 
