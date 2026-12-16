@@ -531,19 +531,17 @@
 **Достопримечательности**
 
 - **Парк Яньчжун** (延中绿地, Yanzhong Green Land) — «центральный парк» Шанхая: цепочка зелёных скверов вдоль эстакады Yan'an Middle Rd между Народной площадью, Хуайхай-роуд и Синьтяньди, ~23 га, пруды с карпами, тихо, без аттракционов · бесплатно, открыт круглосуточно · коляска ✅, место для дневного сна
-	- ❌ Фестиваль света здесь уже закончился: 17.09–16.10.2026, 16.10 вечером инсталляции погасили — в нашу поездку светового шоу нет · вход со стороны Xizang Middle Rd / Jinling Middle Rd или Huangpi South Rd — [Шанхай Gov](https://english.shanghai.gov.cn/en-PlanANightOut/20260909/5746f18eb7bd48b599855653cb72abde.html), [China Daily](https://cn.chinadaily.com.cn/a/202610/22/WS6ad9b510e4b09a165c790e1c.html), [SmartShanghai](https://www.smartshanghai.com/venue/12198/yanzhong_guangchang_park_east)
 
 **Еда**
 
 *Обеды и ужины*
 
 - **No. 3 Warehouse** (3号仓库) — креативная китайская кухня, необычный интерьер, десерты-«ёжики», утка с дыней, фуа-гра и икрой, ~50 € на двоих · ТЦ New World City, 4 этаж, 2-68 West Nanjing Rd — [vasya.talks](https://www.instagram.com/p/DfKjzWthWkf/), [baglaeva_adisa](https://www.instagram.com/p/DdUEreAqUU2/)
-- **京云华** — китайский ресторан там же, 9F-12 — [janettv__](https://www.instagram.com/p/DdVn1bPRajA/)
+- **京云华** — утка по-пекински, 9F-12 — [janettv__](https://www.instagram.com/p/DdVn1bPRajA/)
 - **Jia Jia Tang Bao** (佳家汤包) — сяолунбао с тонким тестом с 1986 года, хвалят с крабом; очередь быстрая · 127 Huanghe Rd `黄河路127号` `переехали на 50 м со старого адреса 90 Huanghe Rd` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [SmartShanghai](https://www.smartshanghai.com/venue/22056/jia_jia_tang_bao_Huanghe_lu), [Trip.com](https://nz.trip.com/restaurant/china/shanghai/detail/Jia%20Jia%20Tang%20Bao%20(Huang%20He%20Road)-11144394) ✅
 - **Yang's Dumplings** (小杨生煎) — сеть, жареные булочки 生煎 с бульоном и хрустящим дном · напротив Jia Jia, 97 Huanghe Rd `黄河路97号`; ещё 54–60 Wujiang Rd, Цзинъань, и другие — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [SmartShanghai](https://www.smartshanghai.com/listings/dumplings)
 - **Lailai Xiaolong** (乔艾莱莱小笼) — сяолунбао, Bib Gourmand, огромные порции. Заказать: 蟹粉鲜肉小笼 `с крабом`, 纯鲜肉小笼 `со свининой`, 蟹粉虾仁大馄饨 `вонтоны с креветкой` · 40–70 ¥ (5–9 €) · 506 Tianjin Rd `天津路506号` · только наличные, днём перерыв на час, в пик — общий стол ✅ — [tati_nechvolod](https://www.instagram.com/p/DeV6ZOcmJPE/)
-- **Gong De Lin** (功德林) — вегетарианская кухня с 1922 года, Bib Gourmand: «мясо» и «рыба» из сои, грибов, овощей. Заказать: 功德素鸭 `«утка»`, 功德素蟹粉 `«краб»`, 四喜烤麸 `глютен с грибами`; при ресторане лавка с выпечкой · 60–120 ¥ (8–16 €) · 445 West Nanjing Rd `南京西路445号` ✅ — [tati_nechvolod](https://www.instagram.com/p/DeV6ZOcmJPE/)
-- **Gaga** — боулы, салаты, фри · ТЦ Raffles City, L1 — [korotych.ksenia](https://www.instagram.com/p/Dfv427sxjES/)
+- **Gaga** — напитки, боулы, салаты, западная еда  · ТЦ Raffles City, L1 — [korotych.ksenia](https://www.instagram.com/p/Dfv427sxjES/)
 
 ## Старый город: Юйюань
 
@@ -551,6 +549,7 @@
 
 - **Power Station of Art** (上海当代艺术博物馆) — музей современного искусства в бывшей электростанции на набережной, южнее Старого города; внутри книжный Dododo → [[#Книжные магазины]] · 11:00–19:00, вход до 18:00, пн выходной · 678 Miaojiang Rd `黄浦区苗江路678号` · метро South Xizang Road (4/8), выход 2 — [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/), [Yicai](https://www.yicai.com/news/103049817.html)
 - **Сад Юйюань + Храм городского бога** — 30–40 ¥ ⚠️ · ступени, эргорюкзак · к 9:00, пн закрыт `сад до 16:30, вечером — только базар; спокойнее — сад Shenyuan, [[#Пудун: Цзиньцяо, Century Park, Экспо]]`
+	- **Храм городского бога** (上海城隍庙, Chenghuang Miao) — действующий даосский храм XV века, «покровитель города», стоит вплотную к саду Юйюань; красные стены, залы с божествами, курят благовония · билет — отдельно от сада, покупать у входа ⚠️ `цена` · 8:30–16:30 · 249 Middle Fangbang Rd `方浜中路249号` — [The Paper](https://m.thepaper.cn/newsDetail_forward_32604073), [Бэньдибао](https://m.sh.bendibao.com/news/293964.html)
 	- Вход до 16:00, ~1 час. Чайный дом Huxinting (~300 ¥ на человека) — переплата. Внутри толпа, архитектура вокруг — бесплатно `метро 豫园` — [leva_cheng](https://www.instagram.com/p/De9th_AjARp/). Сувениры чуть в стороне в разы дешевле. Вечером с подсветкой красивее — [YouTube](https://www.youtube.com/watch?v=o3h_OZvSXkg), [TRVLOGUE](https://www.trvlogue.com/en/yu-garden-shanghai-tickets)
 
 **Еда**
