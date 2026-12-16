@@ -1064,12 +1064,11 @@
 - **Gentle Monster** — очки · Xintiandi и HAUS NOWHERE
 - **Blan Bunny** — чай и сухофрукты, магазин «Алиса в Стране чудес» с зайцами: чай в жестяных банках ~50–100 ¥, сервизы, дегустация, сувениры, магниты · Тяньцзыфан, 3–6 Lane 210 Taikang Rd `泰康路210弄3-6号`; ещё Panlong Tiandi и ТЦ EKA, 535 Jinqiao Rd `район Green Court` — [mishlentoday](https://www.instagram.com/p/DfzNULTP09e/), [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-SpecialtyShoppingAreas/20250806/744a5d61cd9644279abbac8f34678416.html), [SmartShanghai](https://www.smartshanghai.com/listings/tea)
 
-**Сюйцзяхуэй**
-
-*Детские магазины* `оба ТЦ рядом, у метро Xujiahui — один выход`
+**Сюйцзяхуэй и West Bund**
 
 - **Grand Gateway 66, 4 этаж** — **Fine Little Home** (мебель, декор, игрушки: OYOY, Mathy by Bols, Plan Toys, Jellycat), **Moulin Roty** (французские деревянные и мягкие игрушки, куклы, пледы), Bonpoint, Petit Bateau, Reima · 1 Hongqiao Rd `虹桥路1号` ⚠️ `данные гида 12.2025` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
 - **Bloom and Root** — европейский мультибренд детской одежды 0–16 лет, первый в Китае · Neo Young 6, L4, 932 Hengshan Rd — [правительство Шанхая](https://english.shanghai.gov.cn/en-FirstStores/20260602/fedf06e0e111466196c2e21db050fc85.html), [о ТЦ](https://english.shanghai.gov.cn/en-ShoppingCenters/20260518/a206c9bd589042b79d2e8feade770dd2.html)
+- **Balabala × Hello Kitty** (巴拉巴拉) — крупнейший детский бренд одежды в Китае; тематический магазин Hello Kitty: одежда-коллаборации, IP-товары, интерактивные зоны, тема меняется раз в 3–6 мес. ⚠️ `к декабрю тема может смениться` · 2121 Longteng Ave `龙腾大道2121号`, рядом West Bund Dream Center · с 23.09.2026 — [Winshang](https://m.winshang.com/news742416.html), [Sina](https://news.sina.cn/minsheng/2026-09-30/detail-initqvcf5760566.d.html?vt=4)
 
 **Бунд и Нанкинская улица**
 
@@ -1135,6 +1134,10 @@
 - **Тяньшаньский чайный рынок** — тысячи сортов чая и посуда
 - **G3studio** (快乐冠军大头贴) — плёночные камеры на сувенир 148, 168 и 188 ¥, необычные сувениры, фотобудка, кофе с вашим фото · 1361 Yuyuan Rd, Чаннин `愚园路1361号` · метро Zhongshan Park, выход 8, ~330 м — [il520li](https://www.instagram.com/p/DbsvK0CSvvq/)
 
+*Детские магазины*
+
+- **allblu** (幼岚) — китайский бренд базовой детской одежды: мягкие ткани, простой крой, есть линия для взрослых; первый офлайн-магазин с 08.2024 — **Columbia Circle** (上生·新所), 2-я очередь ⚠️ `корпус — Amap` — [Digitaling](https://www.digitaling.com/articles/1438520.html)
+
 **Пудун: Цяньтань**
 
 *Детские магазины*
@@ -1161,7 +1164,7 @@
 **Китайские бренды в ТЦ** — [kulbaeva_](https://www.threads.com/@kulbaeva_/post/Df2PyZAlFDS)
 
 - **Bosideng** (波司登) — пуховики и куртки, хвалят; флагман на East Nanjing Rd открыт после ремонта 25.10.2025 ⚠️ `номер дома — Amap` — [Bosideng](https://www.bosideng.com/en/news/detail/122.html). Ещё советуют пуховики **Snow Flying** (雪中飞) и **YAYA** (鸭鸭) ⚠️
-- **MO&Co.** — как Massimo Dutti · **JNBY** (江南布衣) — необычные вещи · **361°** — спорт
+- **MO&Co.** — как Massimo Dutti · **JNBY** (江南布衣) — необычные вещи, детская линия **jnby by JNBY** — [Jing Daily](https://jingdaily.com/luxury-childrens-brands-chinese-mothers/) · **361°** — спорт
 - **SANFU** (三福) — бижутерия и серебро; сеть модных мелочей для молодёжи: одежда, косметика, аксессуары, игрушки — [Lazada Brandwiki](https://brandwiki.lazada.sg/sanfu/)
 - **Neva Hu** — молодёжная одежда ⚠️ · **Amansa** — масс-маркет, дороговато, но хорошо ⚠️ `оба в поиске не нашлись — Amap`
 - Urban Revivo, ICICLE, Qingzhi — выше
