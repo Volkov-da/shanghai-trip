@@ -21,7 +21,7 @@
 7. Для ребёнка
 	- [[#Детские товары и питание]]
 8. [[#Шопинг]]
-	- [[#Tax-free]] · [[#Торговые центры]] · [[#Магазины по районам]] · [[#Искать в Amap]] · [[#Книжные магазины]]
+	- [[#Tax-free]] · [[#Торговые центры]] · [[#Магазины по районам]] · [[#Искать в Amap]]
 9. [[#На месте]]
 	- [[#Китайские слова]] · [[#Открытки домой]] · [[#Клиники]] · [[#Безопасность и мошенники]]
 
@@ -300,7 +300,7 @@
 |---|---|---|
 | **Shanghai Museum East** | ≈ 15 мин | метро — одна станция → [[#Пудун: Цзиньцяо, Century Park, Экспо]] |
 | **Музей науки и технологий** | ≈ 15 мин | рядом с Museum East → [[#Пудун: Цзиньцяо, Century Park, Экспо]] |
-| **Century Park**, **Shanghai Library East** | ≈ 15 мин | парк и библиотека → [[#Книжные магазины]] |
+| **Century Park**, **Shanghai Library East** | ≈ 15 мин | парк и библиотека → [[#Пудун: Цзиньцяо, Century Park, Экспо]] |
 | **Океанариум**, **Duoyun Books**, **парк у Жемчужины** | ≈ 25–35 мин ⚠️ | Луцзяцзуй → [[#Луцзяцзуй, Пудун]] |
 | **Greenhouse Garden**, **сад Shenyuan** | ≈ 30 мин ⚠️ | Экспо → [[#Пудун: Цзиньцяо, Century Park, Экспо]] |
 | **Рождественская ярмарка**, Bund Source | ≈ 35–45 мин ⚠️ | до 27.12, пн–вт закрыто, к ~16:30 → [[#Бунд и Нанкинская улица]] |
@@ -519,6 +519,14 @@
 
 - **Bund Finance Center (BFC)** — Fine Little Home; Read & Social: детские книги на английском, игрушки Муми-троллей ⚠️ `данные гида 12.2025` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
 
+**Книжные магазины** `часы — Amap`
+
+*Улица Фучжоу* (福州路) `«книжная улица», три магазина рядом, 5–10 мин от Бунда · метро East Nanjing Rd (2, 10)`
+
+- **Foreign Language Bookstore** (上海外文书店) — с 1950 года, красный кирпич, 4 этажа, 50–60 тыс. книг на 35 языках; 4 этаж — манга, аниме-сувениры · 390 Fuzhou Rd `福州路390号` — [jennaisblonde](https://www.instagram.com/p/DgCuSiTq4LN/), [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
+- **Shanghai Book City** (上海书城) — 7 этажей, обновлён в 2023, фасад-стопка книг светится вечером · 465 Fuzhou Rd `福州路465号` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
+- **Baixin Books** (百新书店) — с 1912, после реконструкции 2024: книги, канцелярия, выставки, кафе, пластинки · 620 Fuzhou Rd `福州路620号` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
+
 **Еда**
 
 *Завтраки, выпечка, сладости*
@@ -559,10 +567,14 @@
 
 **Достопримечательности**
 
-- **Power Station of Art** (上海当代艺术博物馆) — музей современного искусства в бывшей электростанции на набережной, южнее Старого города; внутри книжный Dododo → [[#Книжные магазины]] · 11:00–19:00, вход до 18:00, пн выходной · 678 Miaojiang Rd `黄浦区苗江路678号` · метро South Xizang Road (4/8), выход 2 — [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/), [Yicai](https://www.yicai.com/news/103049817.html)
+- **Power Station of Art** (上海当代艺术博物馆) — музей современного искусства в бывшей электростанции на набережной, южнее Старого города; внутри книжный Dododo · 11:00–19:00, вход до 18:00, пн выходной · 678 Miaojiang Rd `黄浦区苗江路678号` · метро South Xizang Road (4/8), выход 2 — [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/), [Yicai](https://www.yicai.com/news/103049817.html)
 - **Сад Юйюань + Храм городского бога** — 30–40 ¥ ⚠️ · к 9:00, пн закрыт `сад до 16:30, вечером — только базар; спокойнее — сад Shenyuan, [[#Пудун: Цзиньцяо, Century Park, Экспо]]`
 	- **Храм городского бога** (上海城隍庙, Chenghuang Miao) — действующий даосский храм XV века, «покровитель города», стоит вплотную к саду Юйюань; красные стены, залы с божествами, курят благовония · **платный: ~10 ¥**, отдельно от сада, на кассе у входа; улицы вокруг и базар — бесплатно · 8:30–16:30 · 249 Middle Fangbang Rd `方浜中路249号` — [The Paper](https://m.thepaper.cn/newsDetail_forward_32604073), [Бэньдибао](https://m.sh.bendibao.com/news/293964.html), [Travel of China](https://www.travelofchina.com/city-god-temple-of-shanghai/)
 	- Вход до 16:00, ~1 час. Чайный дом Huxinting (~300 ¥ на человека) — переплата. Внутри толпа, архитектура вокруг — бесплатно `метро 豫园` — [leva_cheng](https://www.instagram.com/p/De9th_AjARp/). Сувениры чуть в стороне в разы дешевле. Вечером с подсветкой красивее — [YouTube](https://www.youtube.com/watch?v=o3h_OZvSXkg), [TRVLOGUE](https://www.trvlogue.com/en/yu-garden-shanghai-tickets)
+
+**Книжные магазины** `часы — Amap`
+
+- **Dododo book** (对对对书店) — круглые полки Matali Crasset, искусство, архитектура, дизайн · 678 Miaojiang Rd, 1 этаж — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260422/c2ff0ece50d940838a35422c9629e311.html)
 
 **Еда**
 
@@ -676,6 +688,12 @@
 - **Modern Littles** — куклы Oli & Carol, деревянные звери Holzteiger, Mushie · шоурум The Attic, 228 Anfu Rd, корпус 6, 3 этаж `安福路228号6幢3层`, по записи; или мини-программа WeChat ⚠️ — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/), [SmartShanghai](https://www.smartshanghai.com/venue/26326/the_attic_anfu_lu)
 - **Chloe Chen** — бутик для девочек, игрушки: калейдоскопы, деревянные, музыкальные инструменты · Ferguson Lane ⚠️ `номер дома — Amap` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
 
+**Книжные магазины** `часы — Amap`
+
+- **Film Books** (FILM电影时光书店) — испанская вилла с тройной аркой, фототочка, 600+ книг о кино · 322 Anfu Rd, 1 этаж `здание Adidas Originals` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
+- **Dayin Bookmall** (大隐书局) — в здании Wukang, тёплый свет, дерево · 1834-1 Huaihai Middle Rd, напротив дома-музея Сун Цинлин — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
+- **Sinan Books** (思南书局) — 517 Fuxing Middle Rd, у Sinan Mansions · 10:00–21:30 ⚠️ `данные 2020`; поэтический книжный сети — в бывшей русской церкви на Gaolan Rd ⚠️ — [SmartShanghai](https://www.smartshanghai.com/venue/15360/sinan_books_fuxing_zhong_lu)
+
 **Еда**
 
 *Завтраки, выпечка, сладости*
@@ -741,7 +759,7 @@
 **Достопримечательности**
 
 - **Библиотека Zikawei Library** (徐家汇书院) — обязательно · бесплатно · ✅, детская читальная зона, тепло · пн закрыто
-	- Новое здание среди исторических · 158 Caoxi North Rd `徐汇区漕溪北路158号` · метро Xujiahui (1, 9, 11), выход 3 · 9:00–21:00, вход до 20:30 ⚠️ `где-то 9:00–17:00` — [gabril_irina](https://www.instagram.com/p/DfrCujCo6Z4/), [Shine](https://www.shine.cn/news/metro/2301014632), [Meet in Shanghai](https://www.meet-in-shanghai.net/en/guide/xujiahui-origin-city-walk-424594/)
+	- Новое здание среди исторических · 158 Caoxi North Rd `徐汇区漕溪北路158号` · метро Xujiahui (1, 9, 11), выход 3 · 9:00–21:00, вход до 20:30 ⚠️ `где-то 9:00–17:00` — [gabril_irina](https://www.instagram.com/p/DfrCujCo6Z4/), [Shine](https://www.shine.cn/news/metro/2301014632), [Meet in Shanghai](https://www.meet-in-shanghai.net/en/guide/xujiahui-origin-city-walk-424594/), [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/)
 - **Шанхайский ботанический сад** (上海植物园, Shanghai Botanical Garden) — большой городской ботсад, 82 га, 3 500+ видов растений · **вход в сад бесплатный**, оранжереи — отдельный билет ⚠️ `~40 ¥ — проверить` · 3–4 ч · последний вход обычно в 16:30
 	- **Оранжереи** (展览温室), ~6 000 м², тепло — для холодного дня. Оранжерея 1: тропический лес и «комнатный сад», бромелии, ароидные, бегонии. Оранжерея 2: 4 зала — необычные цветы, суккуленты, **хищные растения**, редкие тропические. Ещё сад пенджинга (китайские бонсай) и орхидеи — [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-CityTour/20260112/465e45e8caaa43a192ce95925ba15c92.html), [The Paper](https://m.thepaper.cn/baijiahao_19884142)
 	- 1111 Longwu Rd, Сюйхуэй `徐汇区龙吴路1111号` · метро Shilong Road (3) · рядом храм Лунхуа · не путать с **Shanghai Greenhouse Garden** на Экспо → [[#Пудун: Цзиньцяо, Century Park, Экспо]] — [Trip.com](https://www.trip.com/travel-guide/attraction/shanghai/shanghai-botanical-garden-75612?poiType=3), [LTL](https://ltl-shanghai.com/shanghai-botanical-garden/), [Cities Insider](https://citiesinsider.com/country/china/shanghai/parks-and-green-spaces/en)
@@ -818,6 +836,17 @@
 
 - **Цяньтань, Crystal Plaza** (晶耀前滩): **Wynken** — лондонская детская одежда 0–12 лет, минимализм, экоткани, первый в Китае · 3085 Yaoti Rd, East Zone, 2 этаж `耀体路3085号东区2楼`. Там же Motherswork и Rolling Kids — мультибренд с французской детской косметикой Doucea — [City News Service](https://www.citynewsservice.cn/articles/cns/lifestyle/first-in-shanghai-keada-apm-cube-and-wynken-shine-in-shanghai-with-dazzling-new-concepts-3n70d66m), [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
 
+**Книжные магазины** `часы — Amap`
+
+*Цяньтань, Taikoo Li*
+
+- **Tsutaya Books** (茑屋书店) — стеклянные стены, деревянные полки, свет через крышу, кофе · Taikoo Li Qiantan, Alley 500 Dongyu Rd — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
+- **Kubrick** (库布里克书店) — у кинотеатра: кино и литература, большие окна, кофе · Taikoo Li Qiantan, Stone Zone, 3 этаж — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260422/c2ff0ece50d940838a35422c9629e311.html)
+
+*Century Park*
+
+- **Shanghai Library East** (上海图书馆东馆) — самая большая библиотека Китая в одном здании, бесплатно · 300 Yingchun Rd / 300 Hehuan Rd `浦东新区合欢路300号` · пн закрыто ⚠️ `часы` — [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/), [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20231221/8d396938a6ab43ac87fc29e7288aa393.html)
+
 ## Север: Хункоу, Северный Бунд, Путо
 
 **Достопримечательности**
@@ -835,6 +864,11 @@
 	- Филиалы `дешевле, меньше`: Уцзяочан, Hopson One (合生汇), 2188 Xiangyin Rd, 3 этаж — Klook ~14 $ взрослый с ребёнком · Миньхан, MixC, 1599 Wuzhong Rd, 3 этаж · Vanke — [Klook](https://www.klook.com/activity/166723-meland-shanghai-heshenghui-store/)
 	- С 7 мес., взрослый + ребёнок ~37,5 $, ещё взрослый ~13 $ на Klook. Нескользящие носки обязательны (5 ¥ на входе), до 3 лет — в подгузнике. Пн 10:00–18:00, вт–вс 10:00–21:00 — [Klook](https://www.klook.com/activity/167692-meland-club-shanghai-ruihong-tiandi-sun-palace-store/), [alena_muteva](https://www.instagram.com/p/DY1-daXJL0W/)
 - **PoPome** — двухэтажная игровая · Yuexing Global Harbor, метро Jinshajiang Road · в дождь
+
+**Книжные магазины** `часы — Amap`
+
+- **Hoshu Superyacht** (虹书舫) — книжный-яхта на Сучжоу, с 2026: мировая классика, нобелевские лауреаты, кафе · у моста Вайбайду, рядом утка 四季民福 ⚠️ `адрес — Amap` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
+- **JIC Books** (建投书局) — вид на Хуанпу, старинный читальный зал, биографии · 18 Gongping Rd, корпус 8 `公平路18号8号楼` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
 
 **Еда**
 
@@ -857,7 +891,7 @@
 
 - **Старый городок Цибао** (七宝老街, Qibao) — бесплатно · ✅ · будни
 	- Тысячелетний водный городок, ближайший к центру: каналы, три моста, старые улочки. **Южная улица — еда:** рулька 七宝蹄, луковые лепёшки 葱油饼 `за ними очередь`, большие тангъюани, танхулу; часть лавок упаковывает вакуумом с собой. **Северная улица** — серебро, антиквариат, ремёсла. Дома во многом перестроены, по выходным толпы. Рядом храм Цибао и ТЦ Vanke · улица открыта всегда, маленькие музеи ~9:00–18:00 · Миньхан, метро Qibao (9), выход 2, 10–15 мин пешком; такси от Народной площади ~18 км, ~25 мин — [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/1832934.html), [Qunar](https://touch.travel.qunar.com/comment/6090333), [Tuniu](https://m.tuniu.com/g166/guide-0-0/)
-- **Columbia Circle** (上生新所) — бесплатно · ✅ · днём · бывший Columbia Country Club 1920-х, особняк Сунь Кэ работы Ладислава Гудеца, бассейн-фототочка, кафе, книжный Tsutaya → [[#Книжные магазины]] · 1262 Yan'an West Rd `延安西路1262号` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfxkEvFEbFb), [SmartShanghai](https://www.smartshanghai.com/venue/15414/columbia_circle) ✅
+- **Columbia Circle** (上生新所) — бесплатно · ✅ · днём · бывший Columbia Country Club 1920-х, особняк Сунь Кэ работы Ладислава Гудеца, бассейн-фототочка, кафе, книжный Tsutaya · 1262 Yan'an West Rd `延安西路1262号` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfxkEvFEbFb), [SmartShanghai](https://www.smartshanghai.com/venue/15414/columbia_circle) ✅
 	- Квартал ~4,8 га с тремя историческими зданиями: **Columbia Country Club** — американский клуб 1920-х в испано-колониальном стиле; **Navy Club с бассейном** — главная фототочка; **вилла Сунь Кэ** (сына Сунь Ятсена) работы Гудеца — только снаружи. Между ними — заводские корпуса 1950-х бывшего института биопрепаратов; теперь кафе, магазины, выставки, маркеты · второй вход: 222 Lane Panyu Rd `番禺路222弄` · ~10:00–1:30, у магазинов свои часы — [SmartShanghai](https://www.smartshanghai.com/venue/15414/columbia_circle), [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-SpecialtyShoppingAreas/20231217/5e5702d0882c44249166a0471a4541c8.html), [ifeng](https://i.ifeng.com/c/8wo6jCdFTI4)
 - **«Китайско-европейская улица»** (上海中欧街) — квартал в европейском стиле, импортные товары · Building 6, Lane 567, Puxing Highway · метро 8, Luheng Road `~40–50 мин от центра` — [alena_muteva](https://www.instagram.com/p/DZA_s4SuQof/)
 
@@ -866,6 +900,12 @@
 *Детские магазины*
 
 - **allblu** (幼岚) — китайский бренд базовой детской одежды: мягкие ткани, простой крой, есть линия для взрослых; первый офлайн-магазин с 08.2024 — **Columbia Circle** (上生·新所), 2-я очередь ⚠️ `корпус — Amap` — [Digitaling](https://www.digitaling.com/articles/1438520.html)
+
+**Книжные магазины** `часы — Amap`
+
+- **Tsutaya Books** (茑屋书店, 上生新所店) — первый Tsutaya в Шанхае, испанский особняк 1924 года: камин, коринфские колонны, полки-арки, 2 этажа · Building 7, 1262 Yan'an West Rd `长宁区延安西路1262号上生新所7栋` · 10:00–22:00 ⚠️ `или до 23:00` — [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/), [SmartShanghai](https://www.smartshanghai.com/venue/21959/tsutaya-books-yanan-xi-lu), [China Daily](https://govt.chinadaily.com.cn/s/202306/13/WS64883142498ea274927bf59d/tsutaya-books-shanghai.html)
+- **Light Space Xinhua** (新华文创·光的空间), Миньхан — Тадао Андо: зал-«яйцо», звёздный купол, спиральная лестница · Aegean Place, 7 этаж, 1588 Wuzhong Rd `吴中路1588号爱琴海购物公园7层` · 10:00–22:00 · метро Longbai Xincun ⚠️ `данные 2023` — [China Daily](https://govt.chinadaily.com.cn/s/202306/13/WS64882ed4498ea274927bf599/light-space-xinhua-bookstore-shanghai.html), [Time Out](https://www.timeoutshanghai.com/venue/Books-Bookshops/62405/Lightspace-Xinhua-Bookstore.html)
+- **Zhongshuge** (钟书阁), Сунцзян — стеклянный фасад с текстами на 20+ языках, стеклянный пол, готические арки, «звёздный» потолок · Thames Town, Alley 900 North Sanxin Rd; есть в Сюйхуэе ⚠️ `адрес — Amap`, в Цзинъане закрыт — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html), [Бэньдибао](https://sh.bendibao.com/news/2025623/298409.shtm)
 
 **Еда**
 
@@ -1178,9 +1218,7 @@
 - **好特卖 HotMaxx** — дисконтер: снеки, напитки, косметика со скидкой (часто короткий срок годности), отдел **IP 盲盒** — blind box и фигурки дешевле, чем в фирменных; «зашла за одной игрушкой — вышла с пятью пакетами» · ~сотня магазинов, обычно B1 или 2 этаж ТЦ, Amap `好特卖` ⚠️ `в 2023 находили поддельную косметику — её не брать` — [alexandra.dudina](https://www.instagram.com/p/DgCJ5TcKNEd/), [Sina](https://t.cj.sina.com.cn/articles/view/2652921813/9e205fd5001018ld0), [Wenhui](https://i.ifeng.com/c/8SzgdeDO7Od), [Winshang](https://m.winshang.com/news731327.html)
 - **Old Shanghai Snowflake** (老上海雪花膏) — традиционный крем, недорогой подарок
 - **Donguri Republic** — магазин студии Ghibli
-- **Farmer Bob** — дизайнерские игрушки, 3-метровая скульптура
 - **Twinkle Color** — мини-версии люкса дешевле бутиков · Raffles City
-- **ZZER** — винтажные люксовые сумки ⚠️ `нужно приложение с китайским номером, оплата Alipay`
 - **Gull** — одежда
 - **Onitsuka Tiger** — на улице Юнъюань
 - ⚠️ Магазин на Kangding Rd 358 — описание неполное
@@ -1189,54 +1227,6 @@
 - **Old Order** — модные кроссовки с 2019, много моделей, хит SKATER-001 — [elizavetachaika](https://www.instagram.com/p/Df7qoTnKNOa/), [minaeva.anna](https://www.instagram.com/p/DY5ATy5tCxL/), [old-order.com](https://old-order.com/pages/about-us)
 - **Ao Yes** (凹是) — шанхайский «новый китайский стиль», коллаборации с Zara, Disney, Nike — [elizavetachaika](https://www.instagram.com/p/DehRQ_iqwnX/), [SSENSE](https://www.ssense.com/en-qa/women/designers/ao-yes), [Jing Daily](https://jingdaily.com/posts/meet-ao-yes-the-brand-leading-neo-chinese-style)
 - **Yirantian** — китайский дизайнер, носит Хейли Бибер — [elizavetachaika](https://www.instagram.com/p/DehRQ_iqwnX/)
-
-## Книжные магазины
-
->[!note] Часы почти нигде не указаны — смотреть в Amap
-
-**Бунд: улица Фучжоу** (福州路) `«книжная улица», три магазина рядом, 5–10 мин от Бунда · метро East Nanjing Rd (2, 10)`
-
-- **Foreign Language Bookstore** (上海外文书店) — с 1950 года, красный кирпич, 4 этажа, 50–60 тыс. книг на 35 языках; 4 этаж — манга, аниме-сувениры · 390 Fuzhou Rd `福州路390号` — [jennaisblonde](https://www.instagram.com/p/DgCuSiTq4LN/), [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
-- **Shanghai Book City** (上海书城) — 7 этажей, обновлён в 2023, фасад-стопка книг светится вечером · 465 Fuzhou Rd `福州路465号` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
-- **Baixin Books** (百新书店) — с 1912, после реконструкции 2024: книги, канцелярия, выставки, кафе, пластинки · 620 Fuzhou Rd `福州路620号` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
-
-**Северный Бунд**
-
-- **Hoshu Superyacht** (虹书舫) — книжный-яхта на Сучжоу, с 2026: мировая классика, нобелевские лауреаты, кафе · у моста Вайбайду, рядом утка 四季民福 ⚠️ `адрес — Amap` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
-- **JIC Books** (建投书局) — вид на Хуанпу, старинный читальный зал, биографии · 18 Gongping Rd, корпус 8 `公平路18号8号楼` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
-
-**Луцзяцзуй**
-
-- **Duoyun Books** (朵云书院) — самый высокий книжный, 52 этаж Shanghai Tower, 239 м, наша главная смотровая → [[#Луцзяцзуй, Пудун]]
-
-**Цяньтань** `рядом детские магазины Crystal Plaza → [[#Пудун: Цзиньцяо, Century Park, Экспо]]`
-
-- **Tsutaya Books** (茑屋书店) — стеклянные стены, деревянные полки, свет через крышу, кофе · Taikoo Li Qiantan, Alley 500 Dongyu Rd — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
-- **Kubrick** (库布里克书店) — у кинотеатра: кино и литература, большие окна, кофе · Taikoo Li Qiantan, Stone Zone, 3 этаж — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260422/c2ff0ece50d940838a35422c9629e311.html)
-
-**Century Park**
-
-- **Shanghai Library East** (上海图书馆东馆) — самая большая библиотека Китая в одном здании, бесплатно · 300 Yingchun Rd / 300 Hehuan Rd `浦东新区合欢路300号` · пн закрыто ⚠️ `часы` — [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/), [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20231221/8d396938a6ab43ac87fc29e7288aa393.html)
-
-**Columbia Circle**
-
-- **Tsutaya Books** (茑屋书店, 上生新所店) — первый Tsutaya в Шанхае, испанский особняк 1924 года: камин, коринфские колонны, полки-арки, 2 этажа · Building 7, 1262 Yan'an West Rd `长宁区延安西路1262号上生新所7栋` · 10:00–22:00 ⚠️ `или до 23:00` — [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/), [SmartShanghai](https://www.smartshanghai.com/venue/21959/tsutaya-books-yanan-xi-lu), [China Daily](https://govt.chinadaily.com.cn/s/202306/13/WS64883142498ea274927bf59d/tsutaya-books-shanghai.html)
-
-**French Concession**
-
-- **Film Books** (FILM电影时光书店) — испанская вилла с тройной аркой, фототочка, 600+ книг о кино · 322 Anfu Rd, 1 этаж `здание Adidas Originals` — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
-- **Dayin Bookmall** (大隐书局) — в здании Wukang, тёплый свет, дерево · 1834-1 Huaihai Middle Rd, напротив дома-музея Сун Цинлин — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html)
-- **Sinan Books** (思南书局) — 517 Fuxing Middle Rd, у Sinan Mansions · 10:00–21:30 ⚠️ `данные 2020`; поэтический книжный сети — в бывшей русской церкви на Gaolan Rd ⚠️ — [SmartShanghai](https://www.smartshanghai.com/venue/15360/sinan_books_fuxing_zhong_lu)
-
-**Power Station of Art, набережная Хуанпу**
-
-- **Dododo book** (对对对书店) — круглые полки Matali Crasset, искусство, архитектура, дизайн · 678 Miaojiang Rd, 1 этаж — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260422/c2ff0ece50d940838a35422c9629e311.html)
-
-**Далеко**
-
-- **Zikawei Library** → [[#Сюйцзяхуэй и West Bund]] — [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/)
-- **Light Space Xinhua** (新华文创·光的空间), Миньхан — Тадао Андо: зал-«яйцо», звёздный купол, спиральная лестница · Aegean Place, 7 этаж, 1588 Wuzhong Rd `吴中路1588号爱琴海购物公园7层` · 10:00–22:00 · метро Longbai Xincun ⚠️ `данные 2023` — [China Daily](https://govt.chinadaily.com.cn/s/202306/13/WS64882ed4498ea274927bf599/light-space-xinhua-bookstore-shanghai.html), [Time Out](https://www.timeoutshanghai.com/venue/Books-Bookshops/62405/Lightspace-Xinhua-Bookstore.html)
-- **Zhongshuge** (钟书阁), Сунцзян — стеклянный фасад с текстами на 20+ языках, стеклянный пол, готические арки, «звёздный» потолок · Thames Town, Alley 900 North Sanxin Rd; есть в Сюйхуэе ⚠️ `адрес — Amap`, в Цзинъане закрыт — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html), [Бэньдибао](https://sh.bendibao.com/news/2025623/298409.shtm)
 
 # На месте
 
