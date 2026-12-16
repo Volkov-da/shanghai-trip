@@ -810,7 +810,6 @@
 **Достопримечательности**
 
 - **North Bund Green Land** — панорама Пудуна почти без туристов, кофейни с видом
-- **1933 Old Millfun** — бывшая скотобойня, арт-пространство, магазины, кафе
 - **1000 Trees** — ТЦ-«гора» с деревьями на террасах, магазин экзоскелетов HyperShell; рядом арт-квартал **M50** — [YouTube](https://www.youtube.com/watch?v=nCXbShyNIts)
 - **Парк Лу Синя** (鲁迅公园, бывший Hongkou Park) — парк местных, на острове кафе **One Step**, см. «Еда» · метро Hongkou Football Stadium (3, 8) — [The Paper](https://m.thepaper.cn/newsDetail_forward_32733829)
 - **Fotografiska Shanghai** (影像艺术中心) — музей фотографии на Сучжоу, 4 этажа, кафе с террасой, джелатерия · 80 ¥ в будни, 100 ¥ в выходные, дети до 7 лет или до 1,2 м бесплатно · 10:30–23:00 · 127 Guangfu Rd `静安区光复路127号`, рядом M50 — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfxkEvFEbFb), [официальный сайт](https://shanghai.fotografiska.com/en/visit), [SmartShanghai](https://www.smartshanghai.com/event/75336) ✅
@@ -886,6 +885,7 @@
 - ❌ **Circus World, шоу ERA** — вечером, после отбоя
 - ❌ **Disneyland** и аутлет **Shanghai Village** рядом
 - ❌ **Водный городок Чжуцзяцзяо** — не едем `решение 11.12.2026`
+- ❌ **1933 Old Millfun** — бывшая скотобойня, не идём `решение 16.12.2026`
 
 # Еда
 
