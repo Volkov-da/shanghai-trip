@@ -510,33 +510,21 @@
 	- **Комбо:** туда-обратно + «Космический музей» (太空秘境体验馆) — 105 ¥ взрослый, 70 ¥ льготный; в одну сторону + Восточная жемчужина (2-й шар) + круиз — 238 ¥ · на кассе Пуси есть и комбо с Oriental Pearl — [dubovickaya](https://www.instagram.com/p/DgKXHxKzHeX/)
 	- **Пуси:** вход у площади Чэнь И, касса B1, 349 Zhongshan East 1st Rd, у East Nanjing Rd · метро East Nanjing Road, линия 2
 	- **Пудун:** выход к западу от Oriental Pearl, у океанариума; касса B1, 2789 Binjiang Ave · метро Lujiazui
-	- Голосовое сопровождение в темноте маленьким может показаться страшным — [AAA](https://www.aaa.com/tripcanvas/attraction/bund-sightseeing-tunnel-VA10384)
-
+	- 
 **Шопинг:** [[#Магазины по районам]]
 
 **Еда**
 
-*Завтраки, выпечка, сладости*
-
-- **Клубника в карамели** (冰糖草莓, 糖葫芦) — на Нанкинской `ребёнку нельзя: твёрдая карамель, легко подавиться` — [leva_cheng](https://www.instagram.com/p/DeT6ZdajPAK/)
-
 *Обеды и ужины*
 
-- **四季民福** (Peking Chamber) — утка по-пекински у моста Вайбайду · `虹口区吴淞路130号`, 3 этаж, до 22:30 — [arina.fits](https://www.instagram.com/p/DfF7UicKLQD/)
-- **Shang Tang** (云南小馆) — юньнаньская кухня · Jiujiang Rd 686
-- **高老九重庆火锅** (Gao Lao Jiu) — чунцинский хот-пот: необычные закуски, огромные напитки, фрукты, безлимитное мороженое, хвалят лягушек ⚠️ `бульон острый — ребёнку 清汤 или томатный` · 399 Jiujiang Rd, Huasheng Building, 2 этаж `上海市黄浦区九江路399号华盛大厦2楼` · сеть — [yanslvv.cn](https://www.instagram.com/p/Df7d1z3xD6x/), [Tuniu](https://m.tuniu.com/g8499360/around-restaurant/)
-- **Хот-пот «как у местных»** ⚠️ `без названия` — самообслуживание: зелень и овощи на витринах, живые крабы и морепродукты с ценниками, свежевыжатые соки, на выходе бесплатное мороженое · по автору — ТЦ Shanghai No.1 Department Store, 5 этаж, 830 East Nanjing Rd `南京东路830号 第一百货 5楼` ⚠️ `в комментариях: по адресу место не как в видео и дорого — сверить в Amap/Dianping` — [lizademm](https://www.instagram.com/p/DfO-cn7uIdQ/)
-- **Yong Feng Mian Guan** (永豐面馆) — халяльная лапшичная с 1962 года, гид Michelin. Заказать: 葱油拌面 `лапша с луком`, 红烧牛肉面 `с говядиной`, 卤味拼盘 `ассорти`, яичница 荷包蛋 · 35–70 ¥ (5–9 €) · 320 Hankou Rd `汉口路320号` · только наличные ✅ — [tati_nechvolod](https://www.instagram.com/p/DeV6ZOcmJPE/)
-- **Yangzhou Fan Dian** (扬州饭店) — хуайянская кухня, Bib Gourmand, «для семей». Заказать: 大煮干丝 `тофу-лапша в бульоне`, 清炖狮子头 `фрикадельки`, 扬州炒饭 `жареный рис` · 80–160 ¥ (11–22 €) · 345 Middle Fujian Rd `福建中路345号` · 11:00–14:30, 16:30–22:00 · иностранные карты не берут ✅ — [tati_nechvolod](https://www.instagram.com/p/DeV6ZOcmJPE/)
+- **四季民福** (Peking Chamber) — утка по-пекински  · `虹口区吴淞路130号`, 3 этаж, до 22:30 — [arina.fits](https://www.instagram.com/p/DfF7UicKLQD/)
+- **高老九重庆火锅** (Gao Lao Jiu) — чунцинский хот-пот: необычные закуски, огромные напитки, фрукты, безлимитное мороженое, хвалят лягушек ⚠️ `бульон острый — ребёнку 清汤 или томатный` · 399 Jiujiang Rd, Huasheng Building, 2 этаж `上海市黄浦区九江路399号华盛大厦2楼` · сеть — [yanslvv.cn](https://www.instagram.com/p/Df7d1z3xD6x/)
 - **Wagas** и пекарня **Baker & Spice** — западная еда ~100–130 ¥, ребёнку понравилась паста с курицей · Jiujiang Rd 288 — [nataly_shanghai](https://www.instagram.com/p/DeWcfESzYGT/), [korotych.ksenia](https://www.instagram.com/p/Dfv427sxjES/)
-- **Mercato** — итальянский, Мишлен, вид на город · Three on the Bund, 3 этаж
 - **東盛炭烤自助料理** (Dongsheng, `东盛自助料理`) — **безлимит**: шведский стол, мясо жарят сами на углях. Ангус, лосось, тигровые креветки, пельмени, шоколадный фонтан, мороженое · обед 129 ¥, ужин 139 ¥ · напитки входят `так у alena_muteva и в отзыве 11.12; в старых отзывах — отдельно` · хорошая вытяжка, одежда едой не пахнет · не больше 2 ч · искать по иероглифам `с малышом — к открытию в 16:30, гриль горячий`
 	- Нанкинская: ТЦ Mosaic (悦荟广场), 353 East Nanjing Rd, **5 этаж**, L5-501B/501C/502 `上海市黄浦区南京东路353号悦荟广场5楼 L5-501B、501C、502号` · метро East Nanjing Road, выход 2 · пн–чт 11:00–14:30, 17:00–22:00 · пт 10:30–14:30, 16:30–22:00 · сб–вс 10:30–22:30 · 7/10 у блогера, в отзыве 11.12 «объелись до отвала» — [alena_muteva](https://www.instagram.com/p/DgKUUvCNVjL/), [Amap](https://surl.amap.com/swcQ5I1aIs)
 	- Чжанцзян, Пудун: Changtai Plaza, A10, 2 этаж, 2901 Jinke Rd `金科路2901号长泰广场A10座2层` · метро Jinke Rd (2), выход 4, ~330 м · 11:00–14:30, 16:30–22:00 · очередь до 2 ч
-	- Хуайхай: 755 Huaihai Middle Rd, 5 этаж ⚠️ `данные 2022`
-	- [bulya___](https://www.instagram.com/p/DgBr6fyMUly/), [lorastories_](https://www.instagram.com/p/DfzPSHRAfFJ/), [alena_muteva](https://www.instagram.com/p/DgKUUvCNVjL/), [Ctrip](https://you.ctrip.com/food/2/24839791.html), [Dianping](https://m.dianping.com/discovery/617312424), [360 Map](https://m.map.360.cn/m/search/detail/pid=d74a1fc5c5b04f2d)
-- **WEI AI Buffet** (味爱自助百汇, 宏伊国际广场店) — **безлимит** 2 ч: лосось, суши, мясо для личного хот-пота, закуски, десерты, напитки. 149 ¥ (~20 €), дети 1,2–1,4 м — 80 ¥, **до 1,2 м бесплатно**. Депозит 100 ¥ — могут удержать, если много недоесть · Hongyi International Plaza, 299 East Nanjing Rd ⚠️ `цены 07.2026` — [haihai_shanghai](https://www.instagram.com/p/Da8O48bMUlM/)
-- **1886 German Auto Restaurant** — для детей: автомобильный интерьер · ~136 ¥ · Shiliupu Waterfront, Bund — [chinatour.id](https://www.instagram.com/p/DV8OlKsCeRm/?img_index=1)
+	- Хуайхай: 755 Huaihai Middle Rd, 5 этаж ⚠️ `данные 2022` [alena_muteva](https://www.instagram.com/p/DgKUUvCNVjL/)
+- **WEI AI Buffet** (味爱自助百汇, 宏伊国际广场店) — **безлимит** 2 ч: лосось, суши, мясо для личного хот-пота, закуски, десерты, напитки. 149 ¥ (~20 €), дети 1,2–1,4 м — 80 ¥, **до 1,2 м бесплатно**. Депозит 100 ¥ — могут удержать, если много недоесть · Hongyi International Plaza, 299 East Nanjing Rd, после эскалатора · летом закрывался, **снова открыт с 29.11.2026** ⚠️ `цены 07.2026` — [haihai_shanghai](https://www.instagram.com/p/Da8O48bMUlM/)
 
 ## Народная площадь
 
@@ -722,6 +710,7 @@
 
 *Обеды и ужины*
 
+- **Haidilao Da Pai Dang** (海底捞大排档) — хот-пот-«рынок»: 11 прилавков, 200+ продуктов, живые морепродукты, мясо режут при тебе; берёшь сам на 4-ярусную тележку, тарелки по цвету — своя цена, морепродукты в основном ~15 ¥ за тарелку, ~100 ¥ на человека, на ~20% дешевле обычного Haidilao; десерты и снеки бесплатно, на выходе мороженое · 2000 м², 450 мест, очереди · 4 этаж ТЦ Jin Yulan Plaza, 1 Dapu Rd `黄浦区打浦路1号金玉兰广场4楼` ⚠️ `вероятно, это место из видео lizademm: она дала адрес 830 East Nanjing Rd, но там обычный Haidilao, дорого` — [lizademm](https://www.instagram.com/p/DfO-cn7uIdQ/), [潮新闻](https://tidenews.com.cn/video.html?id=3332983), [新浪](https://finance.sina.cn/2026-06-24/detail-inientua3053466.d.html), [HK01](https://global.hk01.com/旅游/60352355/首家海底捞大排档登陆罗湖-海鲜牛肉新鲜现切-220-款食材任选)
 - **Rong Cuisine** (荣小馆) — кухня Тайчжоу, морепродукты, Bib Gourmand, младший бренд Xin Rong Ji, «для семей». Заказать: 沙蒜豆面 `лапша с морепродуктами`, 脆炸乳鸽 `голубь`, 原味仔排 `рёбрышки` · 150–220 ¥ (20–30 €) · 128 Taicang Rd, 1–2 этаж `太仓路128号` · бронь только кабинетов ✅ — [tati_nechvolod](https://www.instagram.com/p/DeV6ZOcmJPE/)
 - **Polux** — французское бистро Поля Пере, Bib Gourmand: луковый суп, тартар, яйца бенедикт · 120–200 ¥ (16–27 €) · Xintiandi Beili, дом 5, 181 Taicang Rd · 10:00–22:00, можно на завтрак · бронь желательна ✅ — [tati_nechvolod](https://www.instagram.com/p/DeV6ZOcmJPE/)
 - **DOPASTTA** (帕萨朵手工意面) — паста ручной работы, сеть, добавка бесплатно, ~70–100 ¥ · Xintiandi Plaza B1, 32 `淮海中路333号新天地广场B1层32室`; Сюйцзяхуэй `天钥桥路333号腾飞大厦1层`; Цзинъань `胶州路669-1号` — [arischenka.m](https://www.instagram.com/p/Dd69iUnPM2n/), [alexrostov.pro](https://www.instagram.com/p/DfM4FeKOm_u/)
