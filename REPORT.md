@@ -400,7 +400,7 @@
 | Место | Такси | Что там |
 |---|---|---|
 | **RAW**, **Mamatata**, **Fat Cow**, **Sloopy Gin** | ≈ 5 мин | Yanping Rd: стейки, грузинская, бургеры, пекарня → [[#Цзинъань]] |
-| **SOYFISH**, 189 Changshou Rd | ≈ 5–10 мин | суши, та же улица → [[#Сети по всему городу]] |
+| **SOYFISH**, 189 Changshou Rd | ≈ 5–10 мин | суши, та же улица → [[#Север: Хункоу, Северный Бунд, Путо]] |
 | **KOSMOS**, 819 Shaanxi North Rd | ≈ 10 мин ⚠️ | русская и славянская кухня → [[#Цзинъань]] |
 | **Classique**, 1124 Beijing West Rd | ≈ 10–15 мин ⚠️ | французский безлимитный буфет → [[#Цзинъань]] |
 | **Global Harbor** | ≈ 10–15 мин ⚠️ | ТЦ 400+ магазинов → [[#Торговые центры]] |
@@ -515,6 +515,10 @@
 
 **Еда**
 
+*Завтраки, выпечка, сладости*
+
+- **Papito Pancakes** (可丽饼) — крепы сладкие и несладкие · 340 East Nanjing Rd `南京东路340号` · 9:00–22:00 — [pelkhan](https://www.instagram.com/p/DegL-ngtocz/)
+
 *Обеды и ужины*
 
 - **四季民福** (Peking Chamber) — утка по-пекински  · `虹口区吴淞路130号`, 3 этаж, до 22:30 — [arina.fits](https://www.instagram.com/p/DfF7UicKLQD/)
@@ -525,6 +529,7 @@
 	- Чжанцзян, Пудун: Changtai Plaza, A10, 2 этаж, 2901 Jinke Rd `金科路2901号长泰广场A10座2层` · метро Jinke Rd (2), выход 4, ~330 м · 11:00–14:30, 16:30–22:00 · очередь до 2 ч
 	- Хуайхай: 755 Huaihai Middle Rd, 5 этаж ⚠️ `данные 2022` [alena_muteva](https://www.instagram.com/p/DgKUUvCNVjL/)
 - **WEI AI Buffet** (味爱自助百汇, 宏伊国际广场店) — **безлимит** 2 ч: лосось, суши, мясо для личного хот-пота, закуски, десерты, напитки. 149 ¥ (~20 €), дети 1,2–1,4 м — 80 ¥, **до 1,2 м бесплатно**. Депозит 100 ¥ — могут удержать, если много недоесть · Hongyi International Plaza, 299 East Nanjing Rd, после эскалатора · осенью был закрыт, **снова открыт с 29.11.2026** ⚠️ `цены 07.2026` — [haihai_shanghai](https://www.instagram.com/p/Da8O48bMUlM/)
+- **Sushiro** (寿司郎) — суши на ленте, тарелка от 10 ¥, чек до ~100 ¥ на человека · **Shimao Festival City**, 829 East Nanjing Rd, L1 · очереди по несколько часов — брать номер онлайн заранее — [Huxiu](https://www.huxiu.com/article/4816689.html), [Winshang](https://m.winshang.com/news743263.html)
 
 ## Народная площадь
 
@@ -542,6 +547,7 @@
 - **Yang's Dumplings** (小杨生煎) — сеть, жареные булочки 生煎 с бульоном и хрустящим дном · напротив Jia Jia, 97 Huanghe Rd `黄河路97号`; ещё 54–60 Wujiang Rd, Цзинъань, и другие — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [SmartShanghai](https://www.smartshanghai.com/listings/dumplings)
 - **Lailai Xiaolong** (乔艾莱莱小笼) — сяолунбао, Bib Gourmand, огромные порции. Заказать: 蟹粉鲜肉小笼 `с крабом`, 纯鲜肉小笼 `со свининой`, 蟹粉虾仁大馄饨 `вонтоны с креветкой` · 40–70 ¥ (5–9 €) · 506 Tianjin Rd `天津路506号` · только наличные, днём перерыв на час, в пик — общий стол ✅ — [tati_nechvolod](https://www.instagram.com/p/DeV6ZOcmJPE/)
 - **Gaga** — напитки, боулы, салаты, западная еда  · ТЦ Raffles City, L1 — [korotych.ksenia](https://www.instagram.com/p/Dfv427sxjES/)
+- **SOYFISH** (海瞬) — суши-бар, сет 6 роллов на двоих 178 ¥ · NX258, 258 West Nanjing Rd · пн–пт 11:00–14:30, 17:00–22:00, сб–вс 11:00–22:00 — [mikachova_anya](https://www.instagram.com/p/Ddi65gPOUKj/), [elviravalkova](https://www.instagram.com/p/DfrjgToREov/)
 
 ## Старый город: Юйюань
 
@@ -617,6 +623,8 @@
 
 - **Sloopy Gin** — кафе-пекарня, пончики с джемом, бывает очередь · 425 Yanping Rd, 1 этаж, 104 `延平路425号1楼104号底商` — [svoi.shanghai](https://www.instagram.com/p/DfeoK5hx0Al/)
 - **AMAM LonBakery Town** — кондитерская «старый Лондон»: торты, пирожные, выпечка, мерч (кружки, плюшевая собака), красивая упаковка. Десерт ~20–30 ¥, в комментариях спорят, вкусно ли · Wujiang Rd 269, ТЦ Huangpuhui, 1 этаж, 105, у Taixing Rd `吴江路269号湟普汇商场1层105号`; ещё Синьтяньди, у UGG — [yana.bernackaya](https://www.threads.com/@yana.bernackaya/post/Df8EiC6DiG-), [SmartShanghai](https://www.smartshanghai.com/venue/34349/amam_lonbakery_town_wujiang_lu)
+- **Butterful & Creamorous** (黄油与面包) — пекарня, флагман · 289–291 Wujiang Rd `吴江路289-291号` · метро West Nanjing Road · 12:00–22:00 — [dm.istomin_](https://www.instagram.com/p/DdTBJWxu8bo/), [SmartShanghai](https://www.smartshanghai.com/venue/34350/butterful_creamorous_wujiang_lu)
+- **Bebacked** — пекарня, очередь, пекут нон-стоп ⚠️ `вероятно, Bebaked — итальянская пекарня-кафе, точка на Yuyuan Rd 愚园路; адрес — Amap` — [hedonisthk](https://hedonisthk.blogspot.com/2026/04/bebaked-yuyuan-road-hottest-bakery-cafe-shanghai-china-amazing-dessert-unique-moutai-basque-cheesecake.html)
 
 *Обеды и ужины*
 
@@ -631,6 +639,9 @@
 - **Simian Tai** — хотпот, тайская кухня · Jing'an Kerry Centre, 3 этаж — [alena_muteva](https://www.instagram.com/p/DafOdjipUc6/)
 - **呆板日式料理** (Dai Ban) — суши, сашими, рисовые боулы · ТЦ CP Jing'an, 6 этаж, 8 Yuyuan Rd `静安寺街道愚园路8号(上海CP静安购物中心)` · 11:00–14:00, 17:00–21:00 — [lisavshanghae](https://www.instagram.com/p/Dexwh0wI980/)
 - **Barbe à Papa** — для детей: ролевая игровая, костюмы · ~155 ¥ · Joy City Jing'an — [chinatour.id](https://www.instagram.com/p/DV8OlKsCeRm/?img_index=1)
+- **SOYFISH** (海瞬) — суши-бар: роллы, мисо, боулы с лососем; сет 6 роллов на двоих 178 ¥ (торо, тигровая креветка, лосось с кунжутом, вагю с сыром, фуа-гра, ролл дня) · 439-6 Yuyuan Rd · пн–пт 11:00–14:30, 17:00–22:00, сб–вс 11:00–22:00 — [mikachova_anya](https://www.instagram.com/p/Ddi65gPOUKj/), [elviravalkova](https://www.instagram.com/p/DfrjgToREov/)
+	- Ещё: NX258 — [[#Народная площадь]] · 189 Changshou Rd — [[#Север: Хункоу, Северный Бунд, Путо]]
+- **肉肉大米** (Rou Rou Da Mi) — **обязательно** · котлеты, как наши, с рисом · Jing'an Joy City, 166 Xizang North Rd `上海市静安区西藏北路166号静安大悦城` — [haihai_shanghai](https://www.instagram.com/p/Dd_dDNtSukY/), [Rachel Gouk](https://rachelgouk.com/?p=19407)
 
 ## French Concession и Хуайхай-роуд
 
@@ -654,6 +665,9 @@
 
 - **Money Shops** — сеть, европейский завтрак до 17:00, бенедикт с лососем · Yongkang Rd 75 — [hannaabond](https://www.instagram.com/p/DUZkfzgCLd6/?img_index=1)
 - **Apoli Itabakery** — пекарня в стиле «Гарри Поттера», у «нью-йоркского» дома — [inst](https://www.instagram.com/reel/DbphxfkNIFj/?srtk=MTYyaTZ4MmxkbGM5eQ==)
+- **Papito Pancakes** (可丽饼) — крепы сладкие и несладкие, хорошо на поздний завтрак · 1035 Changle Rd `长乐路1035号` · 8:00–22:00 — [pelkhan](https://www.instagram.com/p/DegL-ngtocz/)
+	- Ещё: 340 East Nanjing Rd — [[#Бунд и Нанкинская улица]] · Xingfuli — [[#Запад и юг: Чаннин, Миньхан]] · ТЦ Huanyuhui, L128 `中海环宇荟L128` · 11:00–23:50 ⚠️ `какой ТЦ — Amap` · аутлет Bicester Village `上海比斯特购物村` · 10:00–21:30
+- **FINE Pancake & Canteen** — «лучшие панкейки в Шанхае», маленькое кафе · 192 Wulumuqi Middle Rd, у Wuyuan Rd `乌鲁木齐中路192号` · 8:00–21:00 ⚠️ `адрес Fine Cafe & Canteen по Time Out — проверить в Amap` — [zatoneckuchno](https://www.instagram.com/p/DgJ00TZR35r/), [Time Out](https://www.timeoutshanghai.com/venue/Restaurants-Cafes/47049/Fine-Cafe--Canteen-.html)
 
 *Кофе и чай*
 
@@ -672,6 +686,7 @@
 - **Chun** (春) — шанхайская домашняя кухня, Bib Gourmand, через дом от Lan Xin. Заказать: 油爆河虾 `речные креветки`, 田螺塞肉 `улитки с мясом`, 响油鳝糊 `угорь` · 60–120 ¥ (8–16 €) · 124 Jinxian Rd `进贤路124号` · 9:30–14:30, 16:00–21:00 · только наличные ✅ — [tati_nechvolod](https://www.instagram.com/p/DeV6ZOcmJPE/)
 - **Alimentari** — сеть итальянских кафе-гастрономов: паста, пицца, бранчи · Alimentari Grande, 20 Donghu Rd `东湖路20号`, 8:30–00:00; Mulino `пекарня` — 241 Maoming North Rd; Grill — 358 Kangding Rd, Цзинъань — [iamalena.ch](https://www.instagram.com/p/DdWSgHNuiqg/), [City News Service](https://www.citynewsservice.cn/service/png5p8kv), [SmartShanghai](https://www.smartshanghai.com/listings/all/?chain=alimentari)
 - **Bella Napoli** — итальянская · Changle Rd 946
+- **TABANI** — русская кухня: борщ, драники, блины, гречка; владельцы говорят по-русски · 191 Hengshan Rd, Yongping Lane `衡山路191号` · метро Hengshan Road (1) — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [SmartShanghai](https://www.smartshanghai.com/venue/34151/tabani)
 
 ## Синьтяньди и Тяньцзыфан
 
@@ -734,6 +749,8 @@
 *Обеды и ужины*
 
 - **Ren He Guan** (人和馆) — шанхайская кухня, интерьер 1930-х, живая музыка, 1 звезда Michelin, «для семей». Заказать: 红烧肉 `тушёная свинина, порция 27 ¥`, 蟹粉捞饭 `рис с крабом`, 熏鱼 `копчёная рыба`, 酒酿圆子 `десерт`. Часто полно — к открытию · 407 Zhaojiabang Rd `徐汇区肇嘉浜路407号` · 11:00–14:00, 17:00–21:30, в выходные вечером с 16:30 — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [Michelin](https://guide.michelin.com/sg/zh_CN/shanghai-municipality/shanghai/restaurant/ren-he-guan-zhaojiabang-road), [SmartShanghai](https://www.smartshanghai.com/venue/19171/ren_he_guan_zhaojiabang_lu) ✅
+- **肉肉大米** (Rou Rou Da Mi) — **обязательно** · **котлеты, как наши**, с рисом · Metro City, B1-28, 1111 Zhaojiabang Rd `上海市徐汇区肇嘉浜路1111号美罗城B1层` — [haihai_shanghai](https://www.instagram.com/p/Dd_dDNtSukY/), [Rachel Gouk](https://rachelgouk.com/?p=19407)
+	- Ещё: Jing'an Joy City — [[#Цзинъань]] · TODTOWN — [[#Запад и юг: Чаннин, Миньхан]]
 
 ## Пудун: Цзиньцяо, Century Park, Экспо
 
@@ -804,6 +821,8 @@
 
 - **疆味儿烤肉** — синьцзянский шашлык · Tianmu Middle Rd 395 — [alena_muteva](https://www.instagram.com/p/DY2FJVNJyIb/)
 - **Flying Elephant** — русская кухня: борщ, селёдка под шубой · 2750 Gonghexin Rd `共和新路2750号` `далеко от центра` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [SmartShanghai](https://www.smartshanghai.com/listings/dining/russian/)
+- **Sushiro** (寿司郎) — суши на ленте, тарелка от 10 ¥, чек до ~100 ¥ на человека · **Global Harbor** `≈ 10–15 мин от Citadines` · очереди по несколько часов — брать номер онлайн заранее — [Huxiu](https://www.huxiu.com/article/4816689.html), [Winshang](https://m.winshang.com/news743263.html)
+- **SOYFISH** (海瞬) — суши-бар, сет 6 роллов на двоих 178 ¥ · 189 Changshou Rd · пн–пт 11:00–14:30, 17:00–22:00, сб–вс 11:00–22:00 — [mikachova_anya](https://www.instagram.com/p/Ddi65gPOUKj/), [elviravalkova](https://www.instagram.com/p/DfrjgToREov/)
 
 ## Запад и юг: Чаннин, Миньхан
 
@@ -817,6 +836,10 @@
 
 **Еда**
 
+*Завтраки, выпечка, сладости*
+
+- **Papito Pancakes** (可丽饼) — крепы сладкие и несладкие · Xingfuli, 67 `幸福里67号` · 9:00–22:00 ⚠️ `полный адрес — Amap` — [pelkhan](https://www.instagram.com/p/DegL-ngtocz/)
+
 *Кофе и чай*
 
 - **Capyland** — кафе с **живыми капибарами**  · Wuyi Rd 196, 381 · Haohao Coffee, корпус 3, Чаннин ⚠️ `адрес со скриншота, найти «Capyland» в Amap`
@@ -826,6 +849,8 @@
 - **Ning Hai Shi Fu** (宁海食府) ⚠️ — нинбоская кухня, морепродукты, Bib Gourmand. Заказать: 秘制十八斩 `маринованный сырой краб`, 家烧鲳鱼 `рыба по-домашнему`, 宁波汤圆 `рисовые шарики` · 80–160 ¥ (11–22 €) · далеко: Vanke Center, T5, LG2, 988 Shenchang Rd `申长路988号` · +86 21 5793 2777 — [tati_nechvolod](https://www.instagram.com/p/DeV6ZOcmJPE/)
 - **麦MUGI** — суши-омакасе, лучше в обед · отель Yangtze Radisson, 1 этаж, 2111 Yan'an West Rd `长宁区延安西路2111号` — [alena_muteva](https://www.instagram.com/p/DZA2agNOmxj/)
 - **Lilliput Kids Restaurant** — для детей: игровые зоны, тематические комнаты · ~145 ¥ · Gubei Commercial Plaza — [chinatour.id](https://www.instagram.com/p/DV8OlKsCeRm/?img_index=1)
+- **Sushiro** (寿司郎) — суши на ленте, тарелка от 10 ¥, чек до ~100 ¥ на человека · **Zhongshan Park Cloud Nine** (中山公园龙之梦) · очереди по несколько часов — брать номер онлайн заранее — [Huxiu](https://www.huxiu.com/article/4816689.html), [Winshang](https://m.winshang.com/news743263.html)
+- **肉肉大米** (Rou Rou Da Mi) — **обязательно** · котлеты, как наши, с рисом · TODTOWN, Миньхан — [haihai_shanghai](https://www.instagram.com/p/Dd_dDNtSukY/), [Rachel Gouk](https://rachelgouk.com/?p=19407)
 
 ## Адрес уточнить
 
@@ -900,12 +925,6 @@
 
 *Завтраки, выпечка, сладости*
 
-- **Papito Pancakes** (可丽饼) — крепы сладкие и несладкие, хорошо на поздний завтрак — [pelkhan](https://www.instagram.com/p/DegL-ngtocz/)
-	- FC: 1035 Changle Rd `长乐路1035号` · 8:00–22:00
-	- Нанкинская: 340 East Nanjing Rd `南京东路340号` · 9:00–22:00
-	- Xingfuli, 67 `幸福里67号` · 9:00–22:00 ⚠️ `полный адрес — Amap`
-	- ТЦ Huanyuhui, L128 `中海环宇荟L128` · 11:00–23:50 ⚠️ `какой ТЦ — Amap`
-	- Аутлет Bicester Village `上海比斯特购物村` · 10:00–21:30
 - **Пекарни-кафе:** Tous les Jours (多乐之日) `корейская, много точек`, 原麦山丘 (Wheat Hill) `пекинская, шейки с йогуртом` ⚠️ `точки — Amap` — [sssvyataya](https://www.instagram.com/p/Dgplq2IiRYl/)
 
 *Кофе и чай*
@@ -918,24 +937,16 @@
 - **Haidilao** (海底捞) — хот-пот, отличный сервис, детские стулья. Вечером и в выходные очередь 1,5–3 ч — идти в будни днём — [alena_muteva](https://www.instagram.com/p/DarxIExpZlc/), [kargopoltsevaaaa](https://www.instagram.com/p/DfHvVtlsFcw/)
 - **山缓缓** (Shan Huanhuan) — хот-пот в «горном» стиле: дикие травы, грибы, говядина, от ~150 ¥ · по желанию — [il520li](https://www.instagram.com/p/DfRcHp2xutv/), [Jiemian](https://www.jiemian.com/article/11286800.html)
 - **Domino's** (达美乐), **Pizza Hut** (必胜客) — привычное, доставка через Meituan
-- **Sushiro** (寿司郎) — суши на ленте, тарелка от 10 ¥, чек до ~100 ¥ на человека. В Шанхае с 12.2025: **Global Harbor** `≈ 10–15 мин от Citadines`, **Zhongshan Park Cloud Nine** (中山公园龙之梦), **Shimao Festival City**, 829 East Nanjing Rd, L1 · очереди по несколько часов — брать номер онлайн заранее — [Huxiu](https://www.huxiu.com/article/4816689.html), [Winshang](https://m.winshang.com/news743263.html)
 - **Sushi Express** — суши на ленте
-- **肉肉大米** (Rou Rou Da Mi) — **обязательно** · **котлеты, как наши**, с рисом
-	- Metro City, B1-28, 1111 Zhaojiabang Rd, Сюйцзяхуэй `上海市徐汇区肇嘉浜路1111号美罗城B1层` · Jing'an Joy City, 166 Xizang North Rd `上海市静安区西藏北路166号静安大悦城` · TODTOWN, Миньхан — [haihai_shanghai](https://www.instagram.com/p/Dd_dDNtSukY/), [Rachel Gouk](https://rachelgouk.com/?p=19407)
 - **米村拌饭** (Micun Banfan) — китайско-корейская: рис с мясом и суп от 15 ¥, чек ~35 ¥ — [babich_china](https://www.instagram.com/p/Dd3uH-nPmMn/), [medvedveter](https://www.instagram.com/p/DdyysSnOugk/)
-- **SOYFISH** (海瞬) — суши-бар: роллы, мисо, боулы с лососем; сет 6 роллов на двоих 178 ¥ (торо, тигровая креветка, лосось с кунжутом, вагю с сыром, фуа-гра, ролл дня) · 439-6 Yuyuan Rd (Цзинъань) · NX258, 258 West Nanjing Rd (Народная площадь) · 189 Changshou Rd (Путо) · пн–пт 11:00–14:30, 17:00–22:00, сб–вс 11:00–22:00 — [mikachova_anya](https://www.instagram.com/p/Ddi65gPOUKj/), [elviravalkova](https://www.instagram.com/p/DfrjgToREov/)
+- **Super Model** (超模厨房) — боулы, мясо, овощи, салаты · сеть, точки: Maotai Rd `茅台路`, Lingkong, Changzhong Rd ⚠️ `ближайшую — Amap` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g), [Tuniu](https://m.tuniu.com/g9278967/around-spot/)
 
 ## Еда без адреса — искать в Amap
 
 - **Osushi** (料理郎寿司) — конвейерные суши в японском стиле в центре: заказ через терминал, на экране видно готовку и доставку; тарелки — в окошко в столе, за 5 тарелок розыгрыш; общий стол или места поодиночке · ~60 ¥ на человека за 6 блюд с купоном Douyin `ваучер 72 ¥ за 100 ¥` ⚠️ `адреса нет, на картах находят с трудом — искать 料理郎寿司 в Amap` — [sanyu_ch](https://www.instagram.com/p/DVSYmNcDmog/)
-- **Super Model** (超模厨房) — боулы, мясо, овощи, салаты — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g)
-- **FINE Pancake & Canteen** — «лучшие панкейки в Шанхае», маленькое кафе — [zatoneckuchno](https://www.instagram.com/p/DgJ00TZR35r/)
-- **Bebacked** — пекарня, очередь, пекут нон-стоп
 - **WHITE & SOLID** (白实生奶油工坊) — торты на сливках, «самый несладкий», целиком и кусочками с фруктами; навынос и доставка, по пятницам акции, очереди · искать 白实生奶油工坊 `пост рекламный` — [in__n_out_](https://www.instagram.com/p/DctGUdzzPTo/), [Weibo](https://weibo.com/2/detail/comos:niuptaz7470262)
-- Butterful& Creamorous  — [dm.istomin_](https://www.instagram.com/p/DdTBJWxu8bo/)
-- **阿娘面馆** — лапшичная, Мишлен, лапша с икрой краба — [tadddddyy](https://www.instagram.com/p/DTHs4cADAcl/)
 - **鑫月咖啡馆** — традиционные китайские пельмени — [marytravelekb](https://www.instagram.com/p/Df1CzV_oJxc/)
-- **TABANI** — русская кухня: борщ, драники, блины, гречка; владельцы говорят по-русски `Amap/Dianping` — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g)
+
 ## Детские товары и питание
 
 >[!info] **Подгузники и питание** — в маленьких магазинах у дома их нет, только супермаркеты и доставка
