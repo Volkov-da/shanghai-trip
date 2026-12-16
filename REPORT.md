@@ -35,11 +35,11 @@
 > 1. **19.12.2026 – 11.01.2027**, в Шанхае 20.12 – 10.01, 21 ночь. Только Шанхай
 > 2. Перелёт **Gulf Air через Бахрейн** — 2 090,84 € за троих ✅ куплено
 > 3. Жильё: **Green Court Premier Jinqiao, 20–27.12** ✅ → **Citadines Changshou Road, 27.12–03.01** ✅ → 03.01–10.01 не забронировано `7 ночей`
-> 4. Бюджет ≈ 6 860–7 420 € из 9 000 € → [[#Стоимость поездки: факт и прогноз]]
+> 4. Бюджет ≈ 6 750–7 380 € из 9 000 € → [[#Стоимость поездки: факт и прогноз]]
 
 ## Стоимость поездки: факт и прогноз
 
->[!info] **Итого ≈ 6 860–7 420 € из 9 000 €** `обновлено 16.12.2026`
+>[!info] **Итого ≈ 6 750–7 380 € из 9 000 €** `обновлено 16.12.2026`
 > 22 дня, 21 ночь. Курс по брони Booking: 6 003 ¥ = 816 €, **1 € ≈ 7,36 ¥**. Залог Green Court 1 000 ¥ возвратный, в сумму не входит
 
 **1. Оплачено — ≈ 3 046 €**
@@ -48,10 +48,10 @@
 - 14.11.2026 · Green Court, предоплата первой ночи — ≈ 841–858 ¥ ≈ **115 €** ⚠️ `сверить с выпиской Revolut; _документы/Бронь_GreenCourt_ru.pdf`
 - 27.11.2026 · Citadines Changshou, полная предоплата — **840,15 €** `Trip.com, Visa; _документы/Бронь_CitadinesChangshou.pdf`
 
-**2. Предстоит — ≈ 3 810–4 380 €**
+**2. Предстоит — ≈ 3 700–4 330 €**
 
 - Green Court, остаток — ≈ 700 € `6 003 ¥ − предоплата`
-- Жильё 03.01–10.01 — 673–915 € с завтраками ⚠️ `не забронировано, Trip.com 16.12.2026` → [[#Жильё на 03.01–10.01 — ещё не забронировано]]
+- Жильё 03.01–10.01 — 564–872 € ⚠️ `не забронировано, Trip.com 16.12.2026` → [[#Жильё на 03.01–10.01 — ещё не забронировано]]
 - Поздний выезд 10.01 — 0–70 € ⚠️ `вылет 17:00, выезд ~13:30`
 - Еда — ≈ 1 540 € `22 дня × ~70 €`
 - Билеты — 330–410 € `пересчёт 16.12: сафари 190 ¥ × 2 + автобус с кормлением, океанариум 160 ¥ × 2, Greenhouse, Fotografiska, музеи, храмы, тоннель, 3 игровые ≈ 2 450–2 980 ¥`
@@ -449,14 +449,14 @@
 > 1–3 января праздники — бронировать заранее, с бесплатной отменой
 > 10.01 вылет 17:00 из Пудуна: выезд до 12:00, поздний выезд почти не нужен. До аэропорта из Цзиньцяо ≈ 30–35 мин, из FC ≈ 50–70 мин
 
-**Топ-3 на 16.12.2026** `Trip.com, 7 ночей 03.01–10.01, 2 взрослых + ребёнок 1 год, ребёнок бесплатно; цены «с 2 завтраками», в скобках — без завтрака`
+**Топ-3 на 16.12.2026** `Trip.com, 7 ночей 03.01–10.01, 2 взрослых + ребёнок 1 год, ребёнок бесплатно; цены без завтрака, в скобках — с 2 завтраками`
 
 | Вариант | 7 ночей | Отмена |
 |---|---|---|
-| Sincere Changfeng, люкс 65–70 м² | 673 € (564 €) | до 16:00 03.01 |
-| Citadines Yan'an West, студия 55 м² | 685 € (587 €) | до 12:00 03.01 |
-| Citadines Yan'an West, люкс 75–85 м² | 769 € (671 €) | до 12:00 03.01 |
-| Citadines Changshou, наш сьют 70–75 м² | 915 € | до 18:00 03.01 |
+| Sincere Changfeng, люкс 65–70 м² | 564 € (673 €) | до 16:00 03.01 |
+| Citadines Yan'an West, студия 55 м² | 587 € (685 €) | до 18:00 03.01 |
+| Citadines Yan'an West, люкс 75–85 м² | 671 € (769 €) | до 18:00 03.01 |
+| Citadines Changshou, наш сьют 70–75 м² | 872 € с 1 завтраком (915 €) | до 18:00 03.01 |
 
 - У всех — бесплатная отмена до дня заезда; у части тарифов оплата не раньше 31.12. Бюджет на это жильё был 637–899 € → [[#Стоимость поездки: факт и прогноз]]
 
@@ -470,7 +470,7 @@
 	- ✅ Стиральная машина с сушкой; в люксе кухня с плитой, в студии мини-кухня; ванна, фитнес, ресторан. ❌ Бассейна и детской комнаты нет
 	- 9,3 `4 592`. ⚠️ Эстакада под окнами — «шумно днём и ночью»; «отель уставший» — 11 из 100 отзывов. Просить высокий этаж во двор
 3. **Остаться в Citadines Changshou** — без переезда, тот же сьют с видом на реку · [Trip.com](https://ru.trip.com/hotels/detail/?hotelId=114774256)
-	- Самый дорогой: **915 €** за сьют 70–75 м² с 2 завтраками; Представительский люкс 70 м², queen — 855 € с завтраками, 775 € без
+	- Самый дорогой: сьют 70–75 м² — **872 €** с 1 завтраком, тарифа без завтрака нет; Представительский люкс 70 м², queen — 775 € без завтрака
 	- ❌ Номер 55–60 м² там — с 2 односпальными кроватями по 1,2 м
 	- Продлить у стойки или отдельной бронью на Trip.com
 
@@ -667,12 +667,12 @@
 
 - **Музей естественной истории** — обязательно
 	- `北京西路510号 · Beijing West Rd 510` `в некоторых гидах ошибочно 500` · метро 13, Natural History Museum (自然博物馆), выход 1
-	- 9:00–17:00, вход до 16:00, **вторник выходной** `с 03.2026, раньше был пн — [Пэнпай](https://www.thepaper.cn/newsDetail_forward_32574698)`, сб и праздники (1.01) до 20:00. 30 ¥, дети до 1,3 м или до 6 лет бесплатно. **Слот — за 7 дней, с 9:30**, в мини-программе WeChat 上海科技馆自然博物馆天文馆门票, по паспорту; ребёнку тоже нужен ✅ `проверено 16.12.2026` — [Weibo](https://weibo.com/2/detail/comos:nizpkcy9486486), [Пэнпай](https://www.thepaper.cn/newsDetail_forward_32574698)
+	- 9:00–17:00, вход до 16:00, **вторник выходной** `с 03.2026, раньше был пн — [Пэнпай](https://www.thepaper.cn/newsDetail_forward_32574698)`, сб и праздники (1.01) до 20:00. 30 ¥, дети до 1,3 м или до 6 лет бесплатно. **Слот — за 7 дней, с 9:30**, в мини-программе WeChat 上海科技馆自然博物馆天文馆门票, по паспорту; ребёнку тоже нужен ✅ — [Weibo](https://weibo.com/2/detail/comos:nizpkcy9486486), [Пэнпай](https://www.thepaper.cn/newsDetail_forward_32574698)
 	- 5 этажей: скелет кита над головой, тираннозавр в полный рост. **Толпы к 10:00** — к открытию — [kristina_bychina](https://www.instagram.com/p/Dbav-15NdFP/)
 	- Здание-раковина наутилуса. Зал динозавров с рычащими роботами `малыш может испугаться`, табло рождаемости и смертности в реальном времени, «мемный» лев-чучело, трёхэтажная стена рогов, панно из тысяч бабочек, стая птиц под куполом — [mityabainazarov](https://www.instagram.com/p/DeoLtYvISz7/)
 	- Вокруг **парк скульптур Цзинъань**: бесплатно, ровные дорожки ⚠️ `часы`
 	- [Nomado](https://www.nomadotravel.app/en/attractions/shanghai-natural-history-museum)
-- **Храм Цзинъань** — 50 ¥, ежедневно 7:30–17:00 ✅ `проверено 16.12.2026` · [TRVLOGUE](https://www.trvlogue.com/zh-Hant/shanghai-jingan-temple-guide) · внутри людно, снаружи бесплатно — [leva_cheng](https://www.instagram.com/p/De9th_AjARp/)
+- **Храм Цзинъань** — 50 ¥, ежедневно 7:30–17:00 ✅ · [TRVLOGUE](https://www.trvlogue.com/zh-Hant/shanghai-jingan-temple-guide) · внутри людно, снаружи бесплатно — [leva_cheng](https://www.instagram.com/p/De9th_AjARp/)
 - **Starbucks Reserve Roastery** (星巴克臻选上海烘焙工坊) — видно обжарку · `南京西路789号` · ✅ · будни — [patipaco](https://www.instagram.com/p/DdOkz6-yaMt/)
 - **Louis Vuitton «The Louis»** — бесплатная выставка Visionary Journeys в здании-корабле напротив Starbucks Reserve · 10:00–22:00, до середины 2027 · Amap: `LV路易威登(兴业太古汇专卖店)`
 	- **Регистрация** в WeChat: `我的专属LV路易威登` → Visionary Journeys `非凡之旅` → `展览` → дата, данные → QR. В праздники обязательно — [adelya_711](https://www.instagram.com/p/DeFSt0ARUdp/)
@@ -810,7 +810,7 @@
 **Достопримечательности**
 
 - **Библиотека Zikawei Library** (徐家汇书院) — обязательно · бесплатно · ✅, детская читальная зона, тепло · пн закрыто
-	- Новое здание среди исторических · 158 Caoxi North Rd `徐汇区漕溪北路158号` · метро Xujiahui (1, 9, 11), выход 3 · вт–вс 9:00–21:00, вход до 20:30, без брони ✅ `проверено 16.12.2026` `9:00–17:00 — старые данные 2023` — [City News Service](https://www.citynewsservice.cn/service/gno8x4mp), [gabril_irina](https://www.instagram.com/p/DfrCujCo6Z4/), [Shine](https://www.shine.cn/news/metro/2301014632), [Meet in Shanghai](https://www.meet-in-shanghai.net/en/guide/xujiahui-origin-city-walk-424594/), [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/)
+	- Новое здание среди исторических · 158 Caoxi North Rd `徐汇区漕溪北路158号` · метро Xujiahui (1, 9, 11), выход 3 · вт–вс 9:00–21:00, вход до 20:30, без брони ✅ `9:00–17:00 — старые данные 2023` — [City News Service](https://www.citynewsservice.cn/service/gno8x4mp), [gabril_irina](https://www.instagram.com/p/DfrCujCo6Z4/), [Shine](https://www.shine.cn/news/metro/2301014632), [Meet in Shanghai](https://www.meet-in-shanghai.net/en/guide/xujiahui-origin-city-walk-424594/), [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/)
 - **Шанхайский ботанический сад** (上海植物园, Shanghai Botanical Garden) — большой городской ботсад, 82 га, 3 500+ видов растений · **вход в сад бесплатный**, оранжереи — отдельный билет ⚠️ `~40 ¥ — проверить` · 3–4 ч · последний вход обычно в 16:30
 	- **Оранжереи** (展览温室), ~6 000 м², тепло — для холодного дня. Оранжерея 1: тропический лес и «комнатный сад», бромелии, ароидные, бегонии. Оранжерея 2: 4 зала — необычные цветы, суккуленты, **хищные растения**, редкие тропические. Ещё сад пенджинга (китайские бонсай) и орхидеи — [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-CityTour/20260112/465e45e8caaa43a192ce95925ba15c92.html), [The Paper](https://m.thepaper.cn/baijiahao_19884142)
 	- 1111 Longwu Rd, Сюйхуэй `徐汇区龙吴路1111号` · метро Shilong Road (3) · рядом храм Лунхуа · не путать с **Shanghai Greenhouse Garden** на Экспо → [[#Пудун: Цзиньцяо, Century Park, Экспо]] — [Trip.com](https://www.trip.com/travel-guide/attraction/shanghai/shanghai-botanical-garden-75612?poiType=3), [LTL](https://ltl-shanghai.com/shanghai-botanical-garden/), [Cities Insider](https://citiesinsider.com/country/china/shanghai/parks-and-green-spaces/en)
@@ -851,7 +851,7 @@
 **Достопримечательности**
 
 - **Wild Animal Park (сафари-парк)** — **обязательно**, день выбрать по погоде: сухой и не холодный, 3–4 ч под открытым небом
-	- Пудун, ~1 ч на машине `метро 16 — 1,5–2 ч, не подходит`. **Декабрь–январь: 9:00–16:30**, без выходных. С 01.03.2026 взрослый **190 ¥** `было 165`, ребёнок до 6 лет или до 1,3 м — бесплатно ✅ `проверено 16.12.2026` — [официальный сайт](https://www.shwzoo.com/index.do?newsDetail=&id=4821)
+	- Пудун, ~1 ч на машине `метро 16 — 1,5–2 ч, не подходит`. **Декабрь–январь: 9:00–16:30**, без выходных. С 01.03.2026 взрослый **190 ¥** `было 165`, ребёнок до 6 лет или до 1,3 м — бесплатно ✅ — [официальный сайт](https://www.shwzoo.com/index.do?newsDetail=&id=4821)
 	- **VIP-автобус — онлайн заранее** вместе с входом: у входа только комбо «лодка + автобус» вдвое дороже, кассу внутри ищут 30–40 мин — [nastya.aleshina](https://www.instagram.com/p/DcISEoMoNvX/). Фраза для сотрудника → [[#Китайские слова]]
 	- Бесплатный автобус — раз в 30 мин, у животных ~15 с. Платный (50 или 100 ¥) — с кормлением травоядных и хищников, брать его — [polinaloginovaa](https://www.instagram.com/p/Dcnny99jdXK/?img_index=1), [YouTube](https://www.youtube.com/watch?v=nCXbShyNIts)
 	- **Сафари → большие панды → красные панды** `их можно кормить` — [lenacheprakova](https://www.instagram.com/reel/DWqFizwD_ns/). Лемуры садятся на колени, малыши панд, капибары, кенгуру, гепарды — [inga_gatiyatullina](https://www.instagram.com/p/DfE0lbqAOyt/)
@@ -859,13 +859,13 @@
 - **Shanghai Museum East** (上海博物馆东馆) — обязательно, **идём именно сюда**, в старое здание на Народной площади — нет · **бесплатно, без брони**, по паспорту · вт закрыто
 	- Новое здание, 2024, втрое больше старого: 5 этажей, 20 залов. Древнее китайское искусство: бронза, скульптура, живопись, каллиграфия, печати, керамика, нефрит, монеты; 10 главных «национальных сокровищ». Быстрый осмотр ~2,5 ч; подняться наверх — красивый вид
 	- **Детям:** 3 этаж, «Дворец исследования древних цивилизаций» (古代文明探索宫) — бесплатно, QR через Alipay на месте, подводная археология с роботом-экскурсоводом ⚠️ `для школьников`
-	- 10:00–18:00, вход до 17:00, вт закрыто, **1.01 открыт** ✅ `проверено 16.12.2026` — [Ctrip](https://you.ctrip.com/sight/shanghai2/5717748.html) · с B1, восточные ворота у Dingxiang Rd, досмотр · 1952 Century Ave `浦东新区世纪大道1952号` · метро Shanghai Science and Technology Museum (2), выход 8, или Xiangcheng Rd (4), выход 2. Рядом Музей науки — совместить
+	- 10:00–18:00, вход до 17:00, вт закрыто, **1.01 открыт** ✅ — [Ctrip](https://you.ctrip.com/sight/shanghai2/5717748.html) · с B1, восточные ворота у Dingxiang Rd, досмотр · 1952 Century Ave `浦东新区世纪大道1952号` · метро Shanghai Science and Technology Museum (2), выход 8, или Xiangcheng Rd (4), выход 2. Рядом Музей науки — совместить
 	- `S-тир у гида` [chen_inchina](https://www.instagram.com/p/DdoVEyyP5hZ/) · [правительство Шанхая](https://english.shanghai.gov.cn/en-MuseumsGalleries/20241205/756c96bd7dd940378b9ac056f11429e2.html), [Shanghai Observer](https://www.shobserver.cn/sgh/detail?id=4066231), [探索宫](https://www.shobserver.cn/sgh/detail?id=4091103) ✅
 	- **Выставки в нашу поездку:** совместная с нью-йоркским Метрополитен-музеем, бесплатно, 18.11.2026–05.05.2027; живопись и каллиграфия Бада Шаньжэня, 19.12.2026–22.03.2027 — [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-ArtExhibitions/index.html)
 - **China Art Museum** (中华艺术宫) — красный павильон Китая с Экспо-2010, рядом Greenhouse · вт–вс 10:00–18:00, вход до 17:00, пн выходной · **бесплатно, бронь в WeChat** `中华艺术宫`, паспорт оригинал — [Cities Insider](https://citiesinsider.com/country/china/shanghai/art-galleries/zh) · 205 Shangnan Rd `浦东新区上南路205号` `было 153 — исправлено по анонсам выставок` — [Shifair](https://www.shifair.com/informationDetails/385317.html) · метро China Art Museum (8), выход 3 — [my_shanghaidiary](https://www.instagram.com/p/DgwPwqsGE0I/)
 - **Shanghai Greenhouse Garden** — 98 ¥ в будни, 128 ¥ в выходные · ✅, тепло · будни
 	- Expo Culture Park: стеклянные «облака» с пустыней, тропическим лесом, водопадами. Билеты онлайн, в будни почти пусто. Рядом China Art Museum и Mercedes-Benz Arena с подсветкой — [mishel_cheshko](https://www.instagram.com/p/DdBzoL8yb5R/)
-	- 199 Jiming Rd · 9:00–21:00, вход до 20:30, пн выходной, 1.01 открыт ✅ `проверено 16.12.2026` — [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/148886229.html), [filatova_ale](https://www.instagram.com/p/Df-JsjjSE18/)
+	- 199 Jiming Rd · 9:00–21:00, вход до 20:30, пн выходной, 1.01 открыт ✅ — [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/148886229.html), [filatova_ale](https://www.instagram.com/p/Df-JsjjSE18/)
 - **Сад Shenyuan** (申园) — классический китайский сад: павильоны, галереи, мостики, пруды; как Юйюань, но без толп · в один день с Greenhouse — [alexandra.dudina](https://www.instagram.com/p/Df2MGarqQvA/), [sveta.zhadambaeva](https://www.instagram.com/p/DgcZc7hyibx/)
 	- Южные ворота, 2200 Shibo Ave `世博大道2200号 世博文化公园申园南门` · метро Shibo Avenue (13), выход 4, ~10 мин
 	- 8:00–17:00, вход до 16:30 ⚠️ `данные 2023, цена — Trip.com` — [Ctrip](https://gs.ctrip.com/html5/you/travels/2/4095741.html). Вечернее шоу 满庭芳 вт–вс 19:00–22:00, ~78 ¥, с Greenhouse 178 ¥ ⚠️ `данные 2024–2025; после отбоя` — [Dahepiao](https://www.dahepiao.com/lvyounews1/20240923489665.html)
@@ -896,7 +896,7 @@
 
 *Century Park*
 
-- **Shanghai Library East** (上海图书馆东馆) — самая большая библиотека Китая в одном здании, бесплатно · 300 Yingchun Rd / 300 Hehuan Rd `浦东新区合欢路300号` · 1–3 этажи: вт–вс 9:00–20:30, пн 13:30–20:30 ✅ `проверено 16.12.2026` — [правительство Шанхая: часы](https://english.shanghai.gov.cn/en-BookstoresLibraries/20240423/253fa08e5a9e4de69015a71d727554d4.html), [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/), [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20231221/8d396938a6ab43ac87fc29e7288aa393.html)
+- **Shanghai Library East** (上海图书馆东馆) — самая большая библиотека Китая в одном здании, бесплатно · 300 Yingchun Rd / 300 Hehuan Rd `浦东新区合欢路300号` · 1–3 этажи: вт–вс 9:00–20:30, пн 13:30–20:30 ✅ — [правительство Шанхая: часы](https://english.shanghai.gov.cn/en-BookstoresLibraries/20240423/253fa08e5a9e4de69015a71d727554d4.html), [sveta.zhadambaeva](https://www.instagram.com/p/Dge6C1ARaAi/), [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20231221/8d396938a6ab43ac87fc29e7288aa393.html)
 
 ## Север: Хункоу, Северный Бунд, Путо
 
@@ -907,12 +907,12 @@
 - **1000 Trees** — ТЦ-«гора» с деревьями на террасах, магазин экзоскелетов HyperShell; рядом арт-квартал **M50** — [YouTube](https://www.youtube.com/watch?v=nCXbShyNIts)
 - **Парк Лу Синя** (鲁迅公园, бывший Hongkou Park) — парк местных, на острове кафе **One Step**, см. «Еда» · метро Hongkou Football Stadium (3, 8) — [The Paper](https://m.thepaper.cn/newsDetail_forward_32733829)
 - **Fotografiska Shanghai** (影像艺术中心) — музей фотографии на Сучжоу, 4 этажа, кафе с террасой, джелатерия · 80 ¥ в будни, 100 ¥ в выходные, дети до 7 лет или до 1,2 м бесплатно · 10:30–23:00 · **в наши даты:** премия Prix Pictet «Storm» (11.12.2026–21.02.2027) и «Reframing Hong Kong: Fan Ho» — гонконгская салонная фотография 1950–60-х (30.10.2026–21.02.2027) — [Sina](https://finance.sina.cn/2026-12-06/detail-inkcefiw7410965.d.html?vt=4&wm=1633) · 127 Guangfu Rd `静安区光复路127号`, рядом M50 — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfxkEvFEbFb), [официальный сайт](https://shanghai.fotografiska.com/en/visit), [SmartShanghai](https://www.smartshanghai.com/event/75336) ✅
-- **Храм Нефритового Будды** (玉佛禅寺) — 20 ¥, ежедневно 8:00–16:30; 1.01 днём в 2026 пускали бесплатно ✅ `проверено 16.12.2026` · 170 Anyuan Rd `普陀区安远路170号`, метро Jiangning Road (13) — [Ctrip](https://you.ctrip.com/sight/shanghai2/743.html), [Бэньдибао](https://m.sh.bendibao.com/tour/302999.html) · утро · людей меньше, чем в Цзинъане, можно застать службу — [leva_cheng](https://www.instagram.com/p/De9th_AjARp/)
+- **Храм Нефритового Будды** (玉佛禅寺) — 20 ¥, ежедневно 8:00–16:30; 1.01 днём в 2026 пускали бесплатно ✅ · 170 Anyuan Rd `普陀区安远路170号`, метро Jiangning Road (13) — [Ctrip](https://you.ctrip.com/sight/shanghai2/743.html), [Бэньдибао](https://m.sh.bendibao.com/tour/302999.html) · утро · людей меньше, чем в Цзинъане, можно застать службу — [leva_cheng](https://www.instagram.com/p/De9th_AjARp/)
 **Для детей**
 
 - **MELAND CLUB** — большая игровая: лабиринт, сухие бассейны, водная зона, кафе · Ruihong Tiandi Sun Palace
 	- Флагман: 3 этажа, ~4 000 м², бассейн на 50 000 шариков, трёхэтажный лабиринт, песочница, водный мир, пожарная часть, супермаркет и кухня, ветклиника, библиотека, батуты; кафе с детским меню ~80 ¥. Браслет — можно выходить и возвращаться весь день. Платно: наряд принцессы, выпечка · 181 Ruihong Rd, 3 этаж, L3-9 `虹口区瑞虹路181号瑞虹天地太阳宫3楼L3-9号` — [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/5718266.html)
-	- **Для малыша:** бронь онлайн за день; комната матери и ребёнка с подгузниками и пеленальным столом; на 1 этаже сухой бассейн и песочница для мелкой моторики · 10:00–21:00 ✅ `проверено 16.12.2026` — [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/5718266.html)
+	- **Для малыша:** бронь онлайн за день; комната матери и ребёнка с подгузниками и пеленальным столом; на 1 этаже сухой бассейн и песочница для мелкой моторики · 10:00–21:00 ✅ — [Ctrip](https://gs.ctrip.com/html5/you/sight/shanghai2/5718266.html)
 	- Филиалы `дешевле, меньше`: Уцзяочан, Hopson One (合生汇), 2188 Xiangyin Rd, 3 этаж — Klook ~14 $ взрослый с ребёнком · Миньхан, MixC, 1599 Wuzhong Rd, 3 этаж · Vanke — [Klook](https://www.klook.com/activity/166723-meland-shanghai-heshenghui-store/)
 	- С 7 мес., взрослый + ребёнок ~37,5 $, ещё взрослый ~13 $ на Klook. Нескользящие носки обязательны (5 ¥ на входе), до 3 лет — в подгузнике. Пн 10:00–18:00, вт–вс 10:00–21:00 — [Klook](https://www.klook.com/activity/167692-meland-club-shanghai-ruihong-tiandi-sun-palace-store/), [alena_muteva](https://www.instagram.com/p/DY1-daXJL0W/)
 - **PoPome** — двухэтажная игровая · Yuexing Global Harbor, метро Jinshajiang Road · в дождь
@@ -1001,7 +1001,7 @@
 - **Поезд** — **Shanghai Hongqiao** (上海虹桥) → **Hangzhou East** (杭州东): самые быстрые G-поезда ~45 мин, обычно 45 мин – 1 ч 15 мин, 2-й класс ~34–87 ¥ · больше 100 поездов в день · билеты по паспорту на Trip.com — [China for Travelers](https://chinafortravelers.com/tools/rail-map/shanghai-to-hangzhou/), [Trip.com](https://www.trip.com/guide/train/shanghai-to-hangzhou-train.html) ⚠️ `тариф на младенца — при покупке`
 - **Западное озеро** (西湖) — бесплатно · от Hangzhou East метро 1 до озера ~20 мин · мандаринки на воде
 - **Чайные деревни Лунцзин** (龙井村) и **Мэйцзяу** (梅家坞) — бесплатно, без ворот: террасы, деревенские чайные, чашка Лунцзина ~10 ¥ · от озера автобус 27 или Didi 20–30 мин · сбор чая — конец марта–апрель, зимой просто зелёные склоны · рядом **Национальный музей чая** (中国茶叶博物馆) — бесплатно, вт выходной — [China for Travelers](https://chinafortravelers.com/guides/longjing-tea-villages-hangzhou/), [Trip.com](https://www.trip.com/guide/attraction/longjing-tea.html)
-- **Фэйлайфэн у храма Линъинь** (灵隐飞来峰) — с 01.12.2025 бесплатно весь район, **включая сам храм Линъинь** `раньше 45 ¥ + 30 ¥ за вход в храм` · только по предварительной брони с реальным именем ✅ `проверено 16.12.2026` — [Синьхуа](https://www.news.cn/local/20261201/5a91642de9dc4ddb9b4ef350c6675bf5/c.html), [Huanqiu](https://m.huanqiu.com/article/4POSQgNfp1I), [eHangzhou](https://www.ehangzhou.gov.cn/2025-12/08/c_296285.htm)
+- **Фэйлайфэн у храма Линъинь** (灵隐飞来峰) — с 01.12.2025 бесплатно весь район, **включая сам храм Линъинь** `раньше 45 ¥ + 30 ¥ за вход в храм` · только по предварительной брони с реальным именем ✅ — [Синьхуа](https://www.news.cn/local/20261201/5a91642de9dc4ddb9b4ef350c6675bf5/c.html), [Huanqiu](https://m.huanqiu.com/article/4POSQgNfp1I), [eHangzhou](https://www.ehangzhou.gov.cn/2025-12/08/c_296285.htm)
 - **Еда** — в видео сетевое кафе: рисовая лапша с креветками ~70 ¥ ⚠️ `название не указано`
 
 # Еда
