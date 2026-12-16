@@ -19,11 +19,11 @@
 6. [[#Еда]]
 	- [[#Как искать еду]] · [[#Сети по всему городу]] · [[#Еда без адреса — искать в Amap]]
 7. Для ребёнка
-	- [[#Детские товары и питание]] · [[#Детские магазины]]
+	- [[#Детские товары и питание]]
 8. [[#Шопинг]]
 	- [[#Tax-free]] · [[#Торговые центры]] · [[#Магазины по районам]] · [[#Искать в Amap]] · [[#Книжные магазины]]
 9. [[#На месте]]
-	- [[#Китайские слова]] · [[#Открытки домой]] · [[#Погода и воздух]] · [[#Клиники]] · [[#Безопасность и мошенники]]
+	- [[#Китайские слова]] · [[#Открытки домой]] · [[#Клиники]] · [[#Безопасность и мошенники]]
 
 ---
 
@@ -960,7 +960,7 @@
 | Meituan, Ele.me через Alipay | доставка в отель за 30–60 мин → [[#Как искать еду]] |
 | Аптеки, Watsons | салфетки, кремы |
 
-- Размер ребёнка — **в кг**; слова → [[#Китайские слова]]; нишевые магазины → [[#Детские магазины]] — [ChinaOps](https://milesxlab.github.io/ChinaOps/docs/04-Parenting-Patch/diapers-and-stores)
+- Размер ребёнка — **в кг**; слова → [[#Китайские слова]]; нишевые магазины → [[#Магазины по районам]] — [ChinaOps](https://milesxlab.github.io/ChinaOps/docs/04-Parenting-Patch/diapers-and-stores)
 
 >[!info] **Детское питание** `15–16 мес. — 3-я ступень (3阶, 13–16 мес.), к концу поездки ближе к 4-й (17–24)`
 > [ohhowtomasha](https://www.instagram.com/p/DegvbCnNKgW/) — мама малыша, живёт в Китае. Крупы, овощи, мясо есть везде — не везти
@@ -976,37 +976,7 @@
 
 [Синьцзинбао](https://www.bjnews.com.cn/detail/1783473685129037.html), [CNSOC](https://www.cnsoc.org/notice/files/@CmsXh_ca20a65c-85c7-4d29-9867-a838cc1fa69b.pdf), [JD — BabyPantry](https://item.jd.com/product/BdmD2bF7HTjYGaX2B3RMfQ.html), [SMZDM — Kidswant](https://post.smzdm.com/p/az8lxe50/)
 
-**Обувь**
-
-- **Dr. Kong** (江博士) — гонконгская детская обувь, бесплатно измеряют стопу (Check & Fit) · Amap `江博士`. Зимой сандалий, скорее всего, нет, а к лету нога вырастет — разве что измерить и записать размер. Сандалии онлайн 199–359 ¥ (~27–49 €), скидки в основном онлайн · фразы → [[#Китайские слова]] — [Wikipedia](https://www.wikipedia.org/wiki/Dr._Kong_(brand)), [CNPP](https://www.cnpp.cn/focus/235204.html), [Maigoo](https://m.maigoo.com/news/542811.html)
-
-## Детские магазины
-
 >[!note] Нишевые европейские детские бренды в духе Mon Chou Concept (Тбилиси) из видео [lovealena_](https://www.instagram.com/p/Df_14pHsCmG/): каталки Baghera, часы Mini Kyomo, косметика Minois Paris — сами бренды в Шанхае не нашлись
-
-**Сюйцзяхуэй** `оба ТЦ рядом, у метро Xujiahui — один выход`
-
-- **Grand Gateway 66, 4 этаж** — **Fine Little Home** (мебель, декор, игрушки: OYOY, Mathy by Bols, Plan Toys, Jellycat), **Moulin Roty** (французские деревянные и мягкие игрушки, куклы, пледы), Bonpoint, Petit Bateau, Reima · 1 Hongqiao Rd `虹桥路1号` ⚠️ `данные гида 12.2025` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
-- **Bloom and Root** — европейский мультибренд детской одежды 0–16 лет, первый в Китае · Neo Young 6, L4, 932 Hengshan Rd — [правительство Шанхая](https://english.shanghai.gov.cn/en-FirstStores/20260602/fedf06e0e111466196c2e21db050fc85.html), [о ТЦ](https://english.shanghai.gov.cn/en-ShoppingCenters/20260518/a206c9bd589042b79d2e8feade770dd2.html)
-
-**Цзинъань**
-
-- **Jing'an Kerry Centre, 4 этаж** — Motherswork (Le Toy Van, Jellycat, Plan Toys, Green Toys, Mustela), I-Lollipop, Mini a Ture, Petit Bateau, книжный BooCup · 1515 West Nanjing Rd ⚠️ `данные гида 12.2025` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
-- **Plaza 66, 4 этаж** — Bonpoint, Baby Dior, Burberry, Fendi, Moncler; у Bonpoint уход с ароматом Fleur d'Oranger `ближе всего к Minois Paris` · 1266 West Nanjing Rd — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/), [Jing Daily](https://jingdaily.com/intels/2025-11/24/french-kids-label-bonpoint-marks-50-years-with-shanghai-pop-up)
-- **Redzepi** — подвальный шоурум 1000 м²: мебель, винтаж, игрушки Vilac, Jeujura, Rollis, CandyLab, Playforever `деревянные ретро-машинки — как Baghera` · B1, 1590 Kangding Rd `康定路1590号B1层`: офисное здание справа от China Everbright Bank, лифт на B1 · 9:00–18:00 ⚠️ `данные 2021` — [SmartShanghai](https://www.smartshanghai.com/venue/13714/redzepi), [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
-
-**French Concession**
-
-- **Modern Littles** — куклы Oli & Carol, деревянные звери Holzteiger, Mushie · шоурум The Attic, 228 Anfu Rd, корпус 6, 3 этаж `安福路228号6幢3层`, по записи; или мини-программа WeChat ⚠️ — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/), [SmartShanghai](https://www.smartshanghai.com/venue/26326/the_attic_anfu_lu)
-- **Chloe Chen** — бутик для девочек, игрушки: калейдоскопы, деревянные, музыкальные инструменты · Ferguson Lane ⚠️ `номер дома — Amap` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
-
-**Пудун: Цяньтань**
-
-- **Crystal Plaza** (晶耀前滩): **Wynken** — лондонская детская одежда 0–12 лет, минимализм, экоткани, первый в Китае · 3085 Yaoti Rd, East Zone, 2 этаж `耀体路3085号东区2楼`. Там же Motherswork и Rolling Kids — мультибренд с французской детской косметикой Doucea — [City News Service](https://www.citynewsservice.cn/articles/cns/lifestyle/first-in-shanghai-keada-apm-cube-and-wynken-shine-in-shanghai-with-dazzling-new-concepts-3n70d66m), [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
-
-**Бунд**
-
-- **Bund Finance Center (BFC)** — Fine Little Home; Read & Social: детские книги на английском, игрушки Муми-троллей ⚠️ `данные гида 12.2025` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
 
 # Шопинг
 
@@ -1042,7 +1012,7 @@
 *Люкс*
 
 - **Shanghai IFC** (上海国金中心) — Луцзяцзуй · 8 Century Ave · метро Lujiazui (2) · выход на набережную
-- **Plaza 66** (恒隆广场) — Цзинъань · 1266 West Nanjing Rd · метро West Nanjing Rd · обновлён в 2026; детская одежда на 4 этаже → [[#Детские магазины]]
+- **Plaza 66** (恒隆广场) — Цзинъань · 1266 West Nanjing Rd · метро West Nanjing Rd · обновлён в 2026; детская одежда на 4 этаже → [[#Магазины по районам]]
 - **iAPM** (环贸iapm) — 999 Huaihai Middle Rd · метро South Shaanxi Rd (1/10/12) · Apple Store, Onitsuka Tiger, % Arabica, M Stand · до 23:00
 - **Taikoo Li Qiantan** (前滩太古里) — Пудун · 500 Dongyu Rd · метро Oriental Sports Center (6/8/11) · под открытым небом, террасы, зелень
 
@@ -1084,10 +1054,22 @@
 - **Tamburins** — парфюмерия, в HAUS NOWHERE
 - **Drunk Rabbit** ⚠️ `название из видео dokolina, не нашлось — Amap и Xiaohongshu`
 
+*Детские магазины*
+
+- **Modern Littles** — куклы Oli & Carol, деревянные звери Holzteiger, Mushie · шоурум The Attic, 228 Anfu Rd, корпус 6, 3 этаж `安福路228号6幢3层`, по записи; или мини-программа WeChat ⚠️ — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/), [SmartShanghai](https://www.smartshanghai.com/venue/26326/the_attic_anfu_lu)
+- **Chloe Chen** — бутик для девочек, игрушки: калейдоскопы, деревянные, музыкальные инструменты · Ferguson Lane ⚠️ `номер дома — Amap` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
+
 **Синьтяньди и Тяньцзыфан**
 
 - **Gentle Monster** — очки · Xintiandi и HAUS NOWHERE
 - **Blan Bunny** — чай и сухофрукты, магазин «Алиса в Стране чудес» с зайцами: чай в жестяных банках ~50–100 ¥, сервизы, дегустация, сувениры, магниты · Тяньцзыфан, 3–6 Lane 210 Taikang Rd `泰康路210弄3-6号`; ещё Panlong Tiandi и ТЦ EKA, 535 Jinqiao Rd `район Green Court` — [mishlentoday](https://www.instagram.com/p/DfzNULTP09e/), [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-SpecialtyShoppingAreas/20250806/744a5d61cd9644279abbac8f34678416.html), [SmartShanghai](https://www.smartshanghai.com/listings/tea)
+
+**Сюйцзяхуэй**
+
+*Детские магазины* `оба ТЦ рядом, у метро Xujiahui — один выход`
+
+- **Grand Gateway 66, 4 этаж** — **Fine Little Home** (мебель, декор, игрушки: OYOY, Mathy by Bols, Plan Toys, Jellycat), **Moulin Roty** (французские деревянные и мягкие игрушки, куклы, пледы), Bonpoint, Petit Bateau, Reima · 1 Hongqiao Rd `虹桥路1号` ⚠️ `данные гида 12.2025` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
+- **Bloom and Root** — европейский мультибренд детской одежды 0–16 лет, первый в Китае · Neo Young 6, L4, 932 Hengshan Rd — [правительство Шанхая](https://english.shanghai.gov.cn/en-FirstStores/20260602/fedf06e0e111466196c2e21db050fc85.html), [о ТЦ](https://english.shanghai.gov.cn/en-ShoppingCenters/20260518/a206c9bd589042b79d2e8feade770dd2.html)
 
 **Бунд и Нанкинская улица**
 
@@ -1106,6 +1088,10 @@
 - **Hirono** (小野) — первый в мире магазин персонажа Pop Mart, «аптека для настроения»: фигурки, blind box, одежда, украшения, пледы, кофе, выставка · ТЦ 中环广场 (Shanghai Central Plaza), Huaihai Middle Rd ⚠️ `этаж — Amap «Hirono小野 中环广场»` — [nanakang___](https://www.instagram.com/p/DfwcxeigFT7/), [Цземянь](https://m.jiemian.com/article/12383575.html)
 - **Huawei** — глобальный флагман в историческом здании Hardoon, East Nanjing Rd — [City News Service](https://www.citynewsservice.cn/articles/xm5gb0rk)
 - **Anta** (安踏) — крупнейший китайский спортбренд, кроссовки · флагман на пешеходной East Nanjing Rd ⚠️ `номер дома — Amap`; ANTAZERO на Wukang Rd, Anta Guanjun в IAPM — [elizavetachaika](https://www.instagram.com/p/Df7qoTnKNOa/), [Frame](https://frameweb.com/project/anta-flagship-store-shanghai), [IPE](https://wwwen.ipe.org.cn/GreenSupplyChain/BrandStoryDetail.aspx?id=104), [PRC](https://www.prc-magazine.com/gensler-partners-with-anta-official-sportwear-partner-of-the-beijing-winter-olympics/)
+
+*Детские магазины*
+
+- **Bund Finance Center (BFC)** — Fine Little Home; Read & Social: детские книги на английском, игрушки Муми-троллей ⚠️ `данные гида 12.2025` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
 
 **Народная площадь**
 
@@ -1134,6 +1120,12 @@
 - **Shushu/Tong** — китайский дизайнер: женственная одежда с рюшами и огромными бантами, носят Оливия Родриго и Сабрина Карпентер · флагман: 2 этаж, JC Plaza, 1225 West Nanjing Rd; ещё Labelhood, 796 Julu Rd — [elizavetachaika](https://www.instagram.com/p/DehRQ_iqwnX/), [FZINE](https://www.fzine.com/fashion/shanghai-clothes-shopping), [Monocle](https://monocle.com/fashion/where-to-shop-in-shanghai-15-retailers-for-fashion-furniture-and-more/)
 - **Arc'teryx Museum** — West Nanjing Rd, с января 2025 ⚠️ `номер дома — Amap` — [GDR](https://gdruk.com/inspire/gdrs-top-10-shanghai-retail-openings/)
 
+*Детские магазины*
+
+- **Jing'an Kerry Centre, 4 этаж** — Motherswork (Le Toy Van, Jellycat, Plan Toys, Green Toys, Mustela), I-Lollipop, Mini a Ture, Petit Bateau, книжный BooCup · 1515 West Nanjing Rd ⚠️ `данные гида 12.2025` — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
+- **Plaza 66, 4 этаж** — Bonpoint, Baby Dior, Burberry, Fendi, Moncler; у Bonpoint уход с ароматом Fleur d'Oranger `ближе всего к Minois Paris` · 1266 West Nanjing Rd — [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/), [Jing Daily](https://jingdaily.com/intels/2025-11/24/french-kids-label-bonpoint-marks-50-years-with-shanghai-pop-up)
+- **Redzepi** — подвальный шоурум 1000 м²: мебель, винтаж, игрушки Vilac, Jeujura, Rollis, CandyLab, Playforever `деревянные ретро-машинки — как Baghera` · B1, 1590 Kangding Rd `康定路1590号B1层`: офисное здание справа от China Everbright Bank, лифт на B1 · 9:00–18:00 ⚠️ `данные 2021` — [SmartShanghai](https://www.smartshanghai.com/venue/13714/redzepi), [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
+
 **Север: Путо**
 
 - **BENLAI** (本来) `аналог Uniqlo` — базовая одежда из технологичных тканей: дышит, быстро сохнет, не промокает, не мнётся; есть детская линия · ТЦ 1000 Trees (天安千树), уровень L, 600 Moganshan Rd ⚠️ `магазинов несколько — ближайший в Amap` — [elenaotuk_](https://www.instagram.com/p/DdEaRJZtobO/), [Winshang](https://m.winshang.com/news734056.html)
@@ -1142,6 +1134,12 @@
 
 - **Тяньшаньский чайный рынок** — тысячи сортов чая и посуда
 - **G3studio** (快乐冠军大头贴) — плёночные камеры на сувенир 148, 168 и 188 ¥, необычные сувениры, фотобудка, кофе с вашим фото · 1361 Yuyuan Rd, Чаннин `愚园路1361号` · метро Zhongshan Park, выход 8, ~330 м — [il520li](https://www.instagram.com/p/DbsvK0CSvvq/)
+
+**Пудун: Цяньтань**
+
+*Детские магазины*
+
+- **Crystal Plaza** (晶耀前滩): **Wynken** — лондонская детская одежда 0–12 лет, минимализм, экоткани, первый в Китае · 3085 Yaoti Rd, East Zone, 2 этаж `耀体路3085号东区2楼`. Там же Motherswork и Rolling Kids — мультибренд с французской детской косметикой Doucea — [City News Service](https://www.citynewsservice.cn/articles/cns/lifestyle/first-in-shanghai-keada-apm-cube-and-wynken-shine-in-shanghai-with-dazzling-new-concepts-3n70d66m), [Shanghai Mamas](https://shanghaimamas.org/shanghai-guide-to-childrens-stores/)
 
 **Пудун, далеко: Гаоцяо**
 
@@ -1206,7 +1204,7 @@
 
 - **Duoyun Books** (朵云书院) — самый высокий книжный, 52 этаж Shanghai Tower, 239 м, наша главная смотровая → [[#Луцзяцзуй, Пудун]]
 
-**Цяньтань** `рядом детские магазины Crystal Plaza → [[#Детские магазины]]`
+**Цяньтань** `рядом детские магазины Crystal Plaza → [[#Магазины по районам]]`
 
 - **Tsutaya Books** (茑屋书店) — стеклянные стены, деревянные полки, свет через крышу, кофе · Taikoo Li Qiantan, Alley 500 Dongyu Rd — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html)
 - **Kubrick** (库布里克书店) — у кинотеатра: кино и литература, большие окна, кофе · Taikoo Li Qiantan, Stone Zone, 3 этаж — [правительство Шанхая](https://english.shanghai.gov.cn/en-BookstoresLibraries/20260422/c2ff0ece50d940838a35422c9629e311.html)
@@ -1298,12 +1296,6 @@
 - В Москву и Петербург от 3 недель, в регионы 3–4 месяца
 - Красивые открытки — главпочтамт на Сучжоу, там же Музей почты → [[#Прогулочные маршруты]]
 - [dafna_ger](https://www.threads.com/@dafna_ger/post/DgDO3zfkZVO) и комментарии
-
-## Погода и воздух
-
-- Конец декабря — январь: ~0…+10 °C, сыро, ветрено
-- Воздух грязный: горло, заложенный нос `маска, промывание`
-- IQAir каждое утро. AQI > 150 — музей, океанариум или игровая
 
 ## Клиники
 
