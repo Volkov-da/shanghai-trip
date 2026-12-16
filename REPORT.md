@@ -1179,6 +1179,7 @@
 - **Urban Revivo** (UR) — китайский масс-маркет уровня Zara, «главная любовь» автора pospelife; флагман «Urban Theatre» бюро Jakob + MacFarlane · 688 Huaihai Middle Rd, 1 этаж `淮海中路688号华狮688广场1层` · 10:00–22:00 ⚠️ `SmartShanghai давно не обновлял` — [SmartShanghai](https://www.smartshanghai.com/venue/19881/urban_revivo_joffre_688), [ArchDaily](https://www.archdaily.com/974595/urban-revivo-store-jakob-plus-macfarlane-architects), [pospelife](https://www.instagram.com/p/DfUKxQXoI-Z/)
 - **ONE MOMENT** (OM) — «складской» магазин молодёжной женской одежды в духе Brandy Melville: огромные залы, вещи по цветам, новинки каждую неделю; платья и верхняя одежда ~400–800 ¥ (~55–110 €); шанхайский, с 2023: ретро, банты, кружево, оборки · флагман 1 200 м², 3 этажа, Parkson, 918 Huaihai Middle Rd `淮海中路918号 淮海百盛`; ещё Gate M, West Bund Dream Center — [Winshang](https://m.winshang.com/news738801.html), [Winshang](https://m.winshang.com/news735285.html), [pospelife](https://www.instagram.com/p/DfUKxQXoI-Z/)
 - **Basement FG** (BF) — «складской» магазин молодёжной женской одежды в духе Brandy Melville: огромные залы, вещи по цветам, новинки каждую неделю; стритвир и база ~60–300 ¥ (~8–40 €); пекинский, американский стритвир и oversize, размеры свободнее Brandy Melville; особняк 1932 года, связанный с Ду Юэшэном · 82 Xinle Rd, у Xiangyang North Rd `新乐路82号` · пн–пт 11:00–21:30, сб–вс 11:00–22:00 ⚠️ `данные 2024` — [SmartShanghai](https://www.smartshanghai.com/venue/32387/basement_fg), [The Paper](https://m.thepaper.cn/newsDetail_forward_33408414), [pospelife](https://www.instagram.com/p/DfUKxQXoI-Z/)
+- **Old Order** — модные кроссовки с 2019, много моделей, хит SKATER-001 · TX Huaihai, 523 Huaihai Middle Rd `淮海中路523号` ⚠️ `магазин в ТЦ — Amap` — [Winshang](https://m.winshang.com/news737985.html), [elizavetachaika](https://www.instagram.com/p/Df7qoTnKNOa/), [minaeva.anna](https://www.instagram.com/p/DY5ATy5tCxL/), [old-order.com](https://old-order.com/pages/about-us)
 
 **Синьтяньди и Тяньцзыфан**
 
@@ -1208,6 +1209,8 @@
 
 - **Печенье-бабочка** (蝴蝶酥) Park Hotel (国际饭店), с 1930-х: пачка из 5 штук ~32 ¥, до 6 пачек в руки, хранится ~10 дней. Очередь от часа и больше — с ребёнком лучше в First Food (Нанкинская, выше) · пекарня 帆声饼屋, 28 Huanghe Rd `黄河路28号`, угол West Nanjing Rd — [alexey_golikov](https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-), [ifeng](https://news.ifeng.com/c/8wU8oPZMuYL) ✅
 - **Магазин Шанхайского музея** — деревянные телебашни-конструкторы, латунные пластины с городом, блокноты, открытки, 20–200 ¥ · **в Museum East:** 1 этаж, восточный холл у главного входа, с кафе — [hisheji](https://www.hisheji.com/?p=195813) · ещё магазин в старом здании, 201 People's Ave `人民大道201号` — туда не идём — [alexey_golikov](https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-)
+- **Donguri Republic** (橡子共和国) — магазин студии Ghibli · Raffles City, B1, 268 Xizang Middle Rd `西藏中路268号来福士广场B1` · 10:00–22:00 ⚠️ `данные 2020`; ещё Metro City, 1 этаж (Сюйцзяхуэй) — [SmartShanghai](https://www.smartshanghai.com/venue/15562/donguri_republic_xizang_nan_lu), [правительство Шанхая](https://english.shanghai.gov.cn/en-TrendyStores/20250508/7184255d94d0477cbe756edd4516ff75.html)
+- **Twinkle Color** — мультибренд китайской косметики, мини-версии люкса дешевле бутиков · Raffles City — [Dr Rachel Ho](https://www.drrachelho.com/blog/best-shanghai-china-beauty-stores/)
 
 **Юйюань**
 
@@ -1230,6 +1233,8 @@
 - **PUMA Motorsport Concept Store** — первый в мире: Ferrari, McLaren, Aston Martin, BMW M, Porsche, симуляторы F1, экипировка Хэмилтона и Леклера, кроссовки с автографом Шумахера; открыт 28.11.2026 · 197 Maoming North Rd, квартал шикумэнь `上海市静安区茂名北路197号` — [adilgazy_](https://www.instagram.com/p/DgaXIddN8kd/), [FashionUnited](https://fashionunited.com/news/retail/puma-expands-motorsport-presence-with-permanent-shanghai-flagship/2026120176021) ✅
 - **Shushu/Tong** — китайский дизайнер: женственная одежда с рюшами и огромными бантами, носят Оливия Родриго и Сабрина Карпентер · флагман: 2 этаж, JC Plaza, 1225 West Nanjing Rd; ещё Labelhood, 796 Julu Rd — [elizavetachaika](https://www.instagram.com/p/DehRQ_iqwnX/), [FZINE](https://www.fzine.com/fashion/shanghai-clothes-shopping), [Monocle](https://monocle.com/fashion/where-to-shop-in-shanghai-15-retailers-for-fashion-furniture-and-more/)
 - **Arc'teryx Museum** — West Nanjing Rd, с января 2025 ⚠️ `номер дома — Amap` — [GDR](https://gdruk.com/inspire/gdrs-top-10-shanghai-retail-openings/)
+- **Onitsuka Tiger** — улица Юнъюань (永源路)
+- ⚠️ **Магазин на Kangding Rd 358** — описание неполное
 
 **Север: Путо**
 
@@ -1258,14 +1263,9 @@
 
 - **好特卖 HotMaxx** — дисконтер: снеки, напитки, косметика со скидкой (часто короткий срок годности), отдел **IP 盲盒** — blind box и фигурки дешевле, чем в фирменных; «зашла за одной игрушкой — вышла с пятью пакетами» · ~сотня магазинов, обычно B1 или 2 этаж ТЦ, Amap `好特卖` ⚠️ `в 2023 находили поддельную косметику — её не брать` — [alexandra.dudina](https://www.instagram.com/p/DgCJ5TcKNEd/), [Sina](https://t.cj.sina.com.cn/articles/view/2652921813/9e205fd5001018ld0), [Wenhui](https://i.ifeng.com/c/8SzgdeDO7Od), [Winshang](https://m.winshang.com/news731327.html)
 - **Old Shanghai Snowflake** (老上海雪花膏) — традиционный крем, недорогой подарок
-- **Donguri Republic** — магазин студии Ghibli
-- **Twinkle Color** — мини-версии люкса дешевле бутиков · Raffles City
 - **Gull** — одежда
-- **Onitsuka Tiger** — на улице Юнъюань
-- ⚠️ Магазин на Kangding Rd 358 — описание неполное
 - **ECOdaY** — китайские сумки: тренды со своей изюминкой, плетёные и замшевые тоуты, хобо; по блогеру до ~250 $, на JD ~99–439 ¥ `офлайн не нашёлся — Amap, Tmall, JD` — [elizavetachaika](https://www.instagram.com/p/DfYy0M3qZ4E/), [Maigoo](https://www.maigoo.com/brand/product_4231451.html)
 - **Dissona** (迪桑娜) — кожаные сумки с 1990 года, по автору с ними работает мастер Hermès; хорошая кожа, швы, фурнитура, честные цены, известны плетёными — [inspolab](https://www.instagram.com/p/DfM93z7uVOm/), [Winshang](https://m.winshang.com/news721441.html)
-- **Old Order** — модные кроссовки с 2019, много моделей, хит SKATER-001 — [elizavetachaika](https://www.instagram.com/p/Df7qoTnKNOa/), [minaeva.anna](https://www.instagram.com/p/DY5ATy5tCxL/), [old-order.com](https://old-order.com/pages/about-us)
 - **Ao Yes** (凹是) — шанхайский «новый китайский стиль», коллаборации с Zara, Disney, Nike — [elizavetachaika](https://www.instagram.com/p/DehRQ_iqwnX/), [SSENSE](https://www.ssense.com/en-qa/women/designers/ao-yes), [Jing Daily](https://jingdaily.com/posts/meet-ao-yes-the-brand-leading-neo-chinese-style)
 - **Yirantian** — китайский дизайнер, носит Хейли Бибер — [elizavetachaika](https://www.instagram.com/p/DehRQ_iqwnX/)
 
