@@ -531,7 +531,7 @@
 **Достопримечательности**
 
 - **Парк Яньчжун** (延中绿地, Yanzhong Green Land) — «центральный парк» Шанхая: цепочка зелёных скверов вдоль эстакады Yan'an Middle Rd между Народной площадью, Хуайхай-роуд и Синьтяньди, ~23 га, пруды с карпами, тихо, без аттракционов · бесплатно, открыт круглосуточно · коляска ✅, место для дневного сна
-	- С 09.2026 — главная площадка Шанхайского фестиваля света: световые инсталляции в деревьях, «цапля» из светящихся перьев на озере, фонари-карпы, «светлячки», световой туман ⚠️ `работают ли в декабре и до скольки — проверить; в старой заметке «шоу до 19:00»` · вход со стороны Xizang Middle Rd / Jinling Middle Rd или Huangpi South Rd — [Jiemian](https://m.jiemian.com/article/15103244.html), [SmartShanghai](https://www.smartshanghai.com/venue/12198/yanzhong_guangchang_park_east)
+	- ❌ Фестиваль света здесь уже закончился: 17.09–16.10.2026, 16.10 вечером инсталляции погасили — в нашу поездку светового шоу нет · вход со стороны Xizang Middle Rd / Jinling Middle Rd или Huangpi South Rd — [Шанхай Gov](https://english.shanghai.gov.cn/en-PlanANightOut/20260909/5746f18eb7bd48b599855653cb72abde.html), [China Daily](https://cn.chinadaily.com.cn/a/202610/22/WS6ad9b510e4b09a165c790e1c.html), [SmartShanghai](https://www.smartshanghai.com/venue/12198/yanzhong_guangchang_park_east)
 
 **Еда**
 
