@@ -988,7 +988,8 @@
 - **Haidilao** (海底捞) — хот-пот, отличный сервис, детские стулья. Вечером и в выходные очередь 1,5–3 ч — идти в будни днём — [alena_muteva](https://www.instagram.com/p/DarxIExpZlc/), [kargopoltsevaaaa](https://www.instagram.com/p/DfHvVtlsFcw/)
 - **山缓缓** (Shan Huanhuan) — хот-пот в «горном» стиле: дикие травы, грибы, говядина, от ~150 ¥ · по желанию — [il520li](https://www.instagram.com/p/DfRcHp2xutv/), [Jiemian](https://www.jiemian.com/article/11286800.html)
 - **Domino's** (达美乐), **Pizza Hut** (必胜客) — привычное, доставка через Meituan
-- **Sushiro**, **Sushi Express** — суши на ленте
+- **Sushiro** (寿司郎) — суши на ленте, тарелка от 10 ¥, чек до ~100 ¥ на человека. В Шанхае с 12.2025: **Global Harbor** `≈ 10–15 мин от Citadines`, **Zhongshan Park Cloud Nine** (中山公园龙之梦), **Shimao Festival City**, 829 East Nanjing Rd, L1 · очереди по несколько часов — брать номер онлайн заранее — [Huxiu](https://www.huxiu.com/article/4816689.html), [Winshang](https://m.winshang.com/news743263.html)
+- **Sushi Express** — суши на ленте
 - **肉肉大米** (Rou Rou Da Mi) — **обязательно** · **котлеты, как наши**, с рисом
 	- Metro City, B1-28, 1111 Zhaojiabang Rd, Сюйцзяхуэй `上海市徐汇区肇嘉浜路1111号美罗城B1层` · Jing'an Joy City, 166 Xizang North Rd `上海市静安区西藏北路166号静安大悦城` · TODTOWN, Миньхан — [haihai_shanghai](https://www.instagram.com/p/Dd_dDNtSukY/), [Rachel Gouk](https://rachelgouk.com/?p=19407)
 - **米村拌饭** (Micun Banfan) — китайско-корейская: рис с мясом и суп от 15 ¥, чек ~35 ¥ — [babich_china](https://www.instagram.com/p/Dd3uH-nPmMn/), [medvedveter](https://www.instagram.com/p/DdyysSnOugk/)
@@ -997,6 +998,7 @@
 
 ## Еда без адреса — искать в Amap
 
+- **Osushi** (料理郎寿司) — конвейерные суши в японском стиле в центре: заказ через терминал, на экране видно готовку и доставку; тарелки — в окошко в столе, за 5 тарелок розыгрыш; общий стол или места поодиночке · ~60 ¥ на человека за 6 блюд с купоном Douyin `ваучер 72 ¥ за 100 ¥` ⚠️ `адреса нет, на картах находят с трудом — искать 料理郎寿司 в Amap` — [sanyu_ch](https://www.instagram.com/p/DVSYmNcDmog/)
 - **Super Model** (超模厨房) — боулы, мясо, овощи, салаты — [vbkvnk](https://www.threads.com/@vbkvnk/post/DfsCltHkT8g)
 - **FINE Pancake & Canteen** — «лучшие панкейки в Шанхае», маленькое кафе — [zatoneckuchno](https://www.instagram.com/p/DgJ00TZR35r/)
 - **Bebacked** — пекарня, очередь, пекут нон-стоп
