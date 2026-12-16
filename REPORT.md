@@ -468,7 +468,7 @@
 
 | Место                                         | Выходной                  | Неделя      |
 | --------------------------------------------- | ------------------------- | ----------- |
-| Океанариум, Луцзяцзуй                         | не указан, 9:00–18:00     | любая       |
+| Океанариум, Луцзяцзуй                         | без выходных, 9:00–18:00  | Green Court |
 | Смотровая Duoyun Books, Shanghai Tower 52 эт. | без выходных, 7:00–19:00  | Green Court |
 | Shanghai Museum East, Пудун                   | вторник                   | Green Court |
 | Музей естественной истории, Цзинъань          | вторник, слот заранее     | Citadines   |
@@ -568,8 +568,12 @@
 
 **Достопримечательности**
 
-- **Shanghai Ocean Aquarium (океанариум)** — обязательно
-	- У Восточной жемчужины · ~160 ¥, до 1 м бесплатно · 9:00–18:00, ~2 ч, коляска везде — [TRVLOGUE](https://www.trvlogue.com/en/shanghai-aquarium-tickets-2026)
+- **Shanghai Ocean Aquarium (океанариум)** (上海海洋水族馆) — обязательно · коляска ✅ · к открытию в 9:00, до дневного сна
+	- **Где:** 1388 Lujiazui Ring Rd, 1 этаж `浦东新区陆家嘴环路1388号`, рядом с Восточной жемчужиной · метро Lujiazui (2) — [Trip.com](https://www.trip.com/guide/attraction/shanghai-ocean-aquarium.html)
+	- **Часы:** ежедневно 9:00–18:00, касса и вход до 17:30; летом до 21:00 — [Ctrip](https://gs.ctrip.com/html5/you/sight/2/18722.html), [KKday](https://www.kkday.com/en-id/product/36536-shanghai-ocean-aquarium-admission-tickets)
+	- **Билеты:** взрослый 160 ¥, ребёнок 1–1,4 м — 110 ¥, **малыш до 1 м — бесплатно**. Онлайн на Trip.com дешевле (~20 €), вход по QR и паспорту без очереди; на кассе при оплате Alipay — сбор ~9,6 ¥ — [TRVLOGUE](https://www.trvlogue.com/zh-Hant/shanghai-aquarium-baby-travel), [Trip.com](https://www.trip.com/travel-guide/attraction/shanghai/shanghai-ocean-aquarium-80473/)
+	- **Что внутри:** 9 тематических зон на 3 этажах и в подвале, 450+ видов, 12 000+ животных; **подводный туннель 155 м**, пингвины, крокодилы, медузы, скаты, «Китайская зона» с рыбами Янцзы; есть трогательный бассейн и кормления `расписание — на табло у входа` ⚠️ · ~2 ч
+	- **С малышом:** удобно с коляской; в выходные в туннеле толпа — идти в будни к открытию — [airial](https://airial.travel/attractions/china/shanghai-ocean-aquarium-eGCejrNU), [TRVLOGUE](https://www.trvlogue.com/en/shanghai-aquarium-baby-travel)
 - **Смотровая: книжный Duoyun Books** (朵云书院), Shanghai Tower, 52 этаж, 239 м — **главная смотровая**: вход по покупке напитка, американо 35 ¥ (≈5 €), вместо билета на 118 этаж · детская зона · 7:00–19:00, ежедневно · ясный день; вечером — огни реки
 	- **Бронь:** WeChat → мини-приложение 朵云佰朋+ → время, телефон, пол, паспорт, число сопровождающих → сохранить код. Если людей мало, пускают по паспорту без брони
 	- **Вход:** западный вход №1 Shanghai Tower → направо → эскалатор на 2 этаж → лифт до 52 этажа. В книжном купить напиток → к окнам и на площадки 好望南角 `на реку` и 好望北角 `кафе C-Café` · `上海中心大厦，浦东新区银城中路501号，52层` — [haihai_shanghai](https://www.instagram.com/p/DgpvOuHB6tM/), [Бэньдибао](https://m.sh.bendibao.com/jingdian/shanghaiduoyunshuyuanqijiandian/), [Ctrip](https://gs.ctrip.com/html5/you/travels/2/3950223.html), [YouTube](https://www.youtube.com/watch?v=rLlhQdO5AfY), [YouTube](https://www.youtube.com/watch?v=o3h_OZvSXkg), [TRVLOGUE](https://www.trvlogue.com/en/shanghai-tower-tickets-guide) ✅
