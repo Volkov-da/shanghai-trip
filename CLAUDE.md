@@ -77,6 +77,8 @@
 | `_документы/` | Билеты и брони в PDF, номера броней в `Брони.md` | Не в git. Имена: `Что_Кто.pdf` |
 | `_img/` | Картинки для REPORT.md | |
 | `_архив/` | Копия REPORT.md до реструктуризации и старые сравнения | Новое сюда не складывать |
+| `_сборка/` | `build.py` и `template.html`: REPORT.md → веб-страница и PDF | Запуск: `python3 _сборка/build.py`. Нужны `pip install --user markdown pymdown-extensions` и Google Chrome |
+| `docs/` | Собранные `index.html` и `Shanghai_2026-27.pdf` — сайт на GitHub Pages | Руками не править, только пересобирать. После правок REPORT.md — пересобрать перед пушем |
 | `.obsidian/plugins/hanzi-copy/` | Плагин: в режиме чтения нажатие на иероглифы копирует их | Иероглифы в REPORT.md писать сплошным куском, без пробелов и разметки внутри |
 | `.gitignore` | Что git не отслеживает: `.DS_Store`, настройки окна Obsidian | |
 

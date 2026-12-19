@@ -1,0 +1,2116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Шанхай, зима 2026/27 — отчёт</title>
+<style>
+:root {
+  --bg: #fbfaf7; --surface: #ffffff; --text: #1f2328; --muted: #646b73;
+  --line: #e3e0d8; --accent: #b4232a; --accent-soft: #fbeceb;
+  --info: #1f6feb; --info-soft: #eef4fe; --note: #8a5a00; --note-soft: #fdf5e3;
+  --code: #f1eee7; --nav-w: 290px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15171a; --surface: #1c1f23; --text: #e6e6e3; --muted: #9aa1a8;
+    --line: #2e3237; --accent: #ff7b72; --accent-soft: #3a1f1f;
+    --info: #79b8ff; --info-soft: #17263a; --note: #e3b341; --note-soft: #2f2714;
+    --code: #262a2f;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 64px; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+        "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+a { color: var(--info); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Верхняя панель */
+.topbar {
+  position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 12px;
+  height: 52px; padding: 0 16px; background: var(--surface); border-bottom: 1px solid var(--line);
+}
+.topbar .brand { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1; color: var(--text); }
+.topbar .pdf {
+  flex: none; padding: 6px 12px; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 600; font-size: 14px;
+}
+.topbar .pdf:hover { text-decoration: none; opacity: .9; }
+.menu-btn {
+  flex: none; display: none; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 8px;
+  background: transparent; color: var(--text); font-size: 18px; cursor: pointer;
+}
+
+/* Боковое оглавление */
+.layout { display: flex; max-width: 1240px; margin: 0 auto; }
+nav.toc {
+  position: sticky; top: 52px; align-self: flex-start; width: var(--nav-w); flex: none;
+  height: calc(100vh - 52px); overflow-y: auto; padding: 20px 12px 40px 16px;
+  border-right: 1px solid var(--line); font-size: 14px; line-height: 1.35;
+}
+nav.toc ul { list-style: none; margin: 0; padding: 0; }
+nav.toc li { margin: 0; }
+nav.toc a { display: block; padding: 4px 8px; border-radius: 6px; color: var(--muted); }
+nav.toc a:hover { background: var(--code); color: var(--text); text-decoration: none; }
+nav.toc .nav-section { margin-top: 10px; }
+nav.toc .nav-section > a { color: var(--text); font-weight: 700; text-transform: uppercase; font-size: 12.5px; letter-spacing: .04em; }
+nav.toc .nav-section ul a { padding-left: 16px; }
+nav.toc a.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+
+/* Текст */
+main { flex: 1; min-width: 0; padding: 24px 40px 80px; }
+main > h1:first-of-type { font-size: 30px; margin-top: 4px; }
+.meta { color: var(--muted); font-size: 14px; margin: -8px 0 20px; }
+h1, h2 { line-height: 1.25; scroll-margin-top: 64px; }
+h1 { font-size: 26px; margin: 56px 0 8px; padding-bottom: 8px; border-bottom: 3px solid var(--accent); }
+h2 { font-size: 21px; margin: 40px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+p { margin: 10px 0; }
+ul, ol { padding-left: 24px; margin: 8px 0; }
+li { margin: 4px 0; }
+li > ul, li > ol { margin: 4px 0; }
+code {
+  font-family: inherit; font-size: .88em; color: var(--muted); background: var(--code);
+  padding: 1px 6px; border-radius: 5px;
+}
+hr { border: none; border-top: 1px solid var(--line); margin: 32px 0; }
+img { max-width: 100%; height: auto; border-radius: 8px; vertical-align: top; margin: 6px 6px 6px 0; }
+
+table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 14.5px; background: var(--surface); }
+th, td { border: 1px solid var(--line); padding: 6px 10px; text-align: left; vertical-align: top; }
+th { background: var(--code); font-weight: 600; }
+.table-wrap { overflow-x: auto; }
+
+.callout { margin: 14px 0; padding: 10px 16px; border-left: 4px solid var(--info); background: var(--info-soft); border-radius: 0 8px 8px 0; }
+.callout-note { border-left-color: var(--note); background: var(--note-soft); }
+.callout > :first-child { margin-top: 4px; }
+.callout > :last-child { margin-bottom: 4px; }
+.callout-title { font-size: 1.02em; }
+
+.task-list-item { list-style: none; margin-left: -22px; }
+.task-list-control { margin-right: 6px; }
+.task-list-indicator {
+  display: inline-block; width: 15px; height: 15px; margin-right: 6px; vertical-align: -2px;
+  border: 1.5px solid var(--muted); border-radius: 4px;
+}
+.task-list-control input { display: none; }
+.task-list-control input:checked + .task-list-indicator { background: var(--accent); border-color: var(--accent); }
+.task-list-control input:checked + .task-list-indicator::after {
+  content: ""; display: block; width: 4px; height: 8px; margin: 1px 0 0 4px;
+  border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg);
+}
+
+.hz { cursor: copy; border-bottom: 1px dotted var(--muted); }
+.hz:hover { background: var(--accent-soft); }
+.toast {
+  position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 50;
+  padding: 8px 14px; border-radius: 8px; background: var(--text); color: var(--bg); font-size: 14px;
+  opacity: 0; transition: opacity .2s; pointer-events: none;
+}
+.toast.show { opacity: 1; }
+.to-top {
+  position: fixed; right: 16px; bottom: 16px; z-index: 30; width: 40px; height: 40px; border-radius: 50%;
+  border: 1px solid var(--line); background: var(--surface); color: var(--text); font-size: 18px; cursor: pointer;
+  opacity: 0; pointer-events: none; transition: opacity .2s;
+}
+.to-top.show { opacity: 1; pointer-events: auto; }
+.print-only { display: none; }
+
+/* Телефон */
+@media (max-width: 960px) {
+  .menu-btn { display: block; }
+  nav.toc {
+    position: fixed; top: 52px; left: 0; z-index: 25; height: calc(100vh - 52px); width: min(85vw, 340px);
+    background: var(--surface); transform: translateX(-100%); transition: transform .2s, visibility .2s; visibility: hidden;
+  }
+  body.nav-open nav.toc { transform: none; visibility: visible; box-shadow: 0 0 24px rgba(0,0,0,.15); }
+  main { padding: 16px 16px 72px; }
+  main > h1:first-of-type { font-size: 24px; }
+  h1 { font-size: 22px; margin-top: 40px; }
+  h2 { font-size: 19px; }
+  table { font-size: 14px; }
+  th, td { padding: 5px 7px; }
+}
+
+/* PDF */
+@page {
+  size: A4; margin: 16mm 14mm 18mm;
+  @bottom-center { content: counter(page) " / " counter(pages); font-size: 9pt; color: #777; }
+}
+@media print {
+  :root { --bg: #fff; --surface: #fff; --text: #111; --muted: #555; --line: #ccc; --code: #f2f0eb;
+          --info: #0b57d0; --info-soft: #f1f5fd; --note: #8a5a00; --note-soft: #fbf4e4; --accent: #b4232a; }
+  body { font-size: 10.5pt; line-height: 1.45; background: #fff; }
+  .topbar, nav.toc, .to-top, .toast, .screen-only { display: none !important; }
+  .print-only { display: block; }
+  .meta { margin: 0 0 8pt; }
+  main { padding: 0; }
+  h1 { break-before: page; margin-top: 0; font-size: 20pt; }
+  main > h1:first-of-type { break-before: avoid; }
+  h2 { font-size: 14pt; margin-top: 22pt; break-after: avoid; }
+  h1, h2, p.callout-title, p:has(> strong:only-child), p:has(> em:only-child) { break-after: avoid; }
+  table, .callout, img, tr, li { break-inside: avoid; }
+  .hz { border-bottom: none; }
+  a { color: var(--info); }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" aria-label="Оглавление" onclick="document.body.classList.toggle('nav-open')">☰</button>
+  <a class="brand" href="#">Шанхай, зима 2026/27 — отчёт</a>
+  <a class="pdf" href="Shanghai_2026-27.pdf" download>PDF</a>
+</header>
+<div class="layout">
+  <nav class="toc" aria-label="Оглавление"><ul><li class="nav-section"><a href="#главное">Главное</a><ul><li><a href="#коротко">Коротко</a></li><li><a href="#стоимость-поездки-факт-и-прогноз">Стоимость поездки: факт и прогноз</a></li><li><a href="#чек-лист-до-вылета">Чек-лист до вылета</a></li></ul></li><li class="nav-section"><a href="#подготовка">Подготовка</a><ul><li><a href="#документы">Документы</a></li><li><a href="#страховка">Страховка</a></li><li><a href="#приложения-и-оплата">Приложения и оплата</a></li><li><a href="#связь">Связь</a></li><li><a href="#вещи-для-ребёнка-и-аптечка">Вещи для ребёнка и аптечка</a></li></ul></li><li class="nav-section"><a href="#дорога-и-транспорт">Дорога и транспорт</a><ul><li><a href="#перелёт">Перелёт</a></li><li><a href="#вс-2012--день-прилёта-green-court-premier">Вс, 20.12 — день прилёта, Green Court Premier</a></li><li><a href="#аэропорт-и-трансфер">Аэропорт и трансфер</a></li><li><a href="#транспорт-по-городу">Транспорт по городу</a></li><li><a href="#китайские-слова">Китайские слова</a></li></ul></li><li class="nav-section"><a href="#жильё">Жильё</a><ul><li><a href="#наше-жильё-green-court-premier-jinqiao-202712">Наше жильё: Green Court Premier Jinqiao, 20–27.12</a></li><li><a href="#наше-жильё-citadines-changshou-road-27120301">Наше жильё: Citadines Changshou Road, 27.12–03.01</a></li><li><a href="#жильё-на-03011001--ещё-не-забронировано">Жильё на 03.01–10.01 — ещё не забронировано</a></li><li><a href="#как-выбирать-жильё">Как выбирать жильё</a></li></ul></li><li class="nav-section"><a href="#город-по-районам">Город по районам</a><ul><li><a href="#обязательно">Обязательно</a></li><li><a href="#бунд-и-нанкинская-улица">Бунд и Нанкинская улица</a></li><li><a href="#народная-площадь">Народная площадь</a></li><li><a href="#старый-город-юйюань">Старый город: Юйюань</a></li><li><a href="#луцзяцзуй-пудун">Луцзяцзуй, Пудун</a></li><li><a href="#цзинъань">Цзинъань</a></li><li><a href="#french-concession-и-хуайхай-роуд">French Concession и Хуайхай-роуд</a></li><li><a href="#синьтяньди-и-тяньцзыфан">Синьтяньди и Тяньцзыфан</a></li><li><a href="#сюйцзяхуэй-и-west-bund">Сюйцзяхуэй и West Bund</a></li><li><a href="#пудун-цзиньцяо-century-park-экспо">Пудун: Цзиньцяо, Century Park, Экспо</a></li><li><a href="#север-хункоу-северный-бунд-путо">Север: Хункоу, Северный Бунд, Путо</a></li><li><a href="#запад-и-юг-чаннин-миньхан">Запад и юг: Чаннин, Миньхан</a></li><li><a href="#прогулочные-маршруты">Прогулочные маршруты</a></li><li><a href="#дополнительно-ханчжоу">Дополнительно: Ханчжоу</a></li></ul></li><li class="nav-section"><a href="#еда">Еда</a><ul><li><a href="#как-искать-еду">Как искать еду</a></li><li><a href="#сети-по-всему-городу">Сети по всему городу</a></li><li><a href="#еда-без-адреса--искать-в-amap">Еда без адреса — искать в Amap</a></li><li><a href="#детские-товары-и-питание">Детские товары и питание</a></li></ul></li><li class="nav-section"><a href="#шопинг">Шопинг</a><ul><li><a href="#tax-free">Tax-free</a></li><li><a href="#торговые-центры">Торговые центры</a></li><li><a href="#магазины-по-районам">Магазины по районам</a></li><li><a href="#открытки-домой">Открытки домой</a></li><li><a href="#клиники">Клиники</a></li></ul></li></ul></nav>
+  <main>
+    <p class="meta print-only">Веб-версия: <a href="https://volkov-da.github.io/shanghai-trip/">https://volkov-da.github.io/shanghai-trip/</a> · собрано 19.12.2026</p>
+    <h1 id="шанхай-зима-202627--отчёт">Шанхай, зима 2026/27 — отчёт</h1>
+<div class="callout callout-info">
+<p class="callout-title"><strong>О файле</strong></p>
+<p>Все находки по поездке, обновлено 10.12.2026. Главное и выходные — <a href="#обязательно">Обязательно</a>, еда — в районах, детское — в районах, блок «Для детей»<br />
+✅ проверено · ⚠️ проверить · ❌ не подходит · дата стоит, только если данные старше 2026</p>
+</div>
+<h2 id="оглавление">Оглавление</h2>
+<ol>
+<li><a href="#главное">Главное</a><ul>
+<li><a href="#коротко">Коротко</a> · <a href="#стоимость-поездки-факт-и-прогноз">Стоимость поездки: факт и прогноз</a> · <a href="#чек-лист-до-вылета">Чек-лист до вылета</a></li>
+</ul>
+</li>
+<li><a href="#подготовка">Подготовка</a><ul>
+<li><a href="#документы">Документы</a> · <a href="#страховка">Страховка</a> · <a href="#приложения-и-оплата">Приложения и оплата</a> · <a href="#связь">Связь</a> · <a href="#вещи-для-ребёнка-и-аптечка">Вещи для ребёнка и аптечка</a></li>
+</ul>
+</li>
+<li><a href="#дорога-и-транспорт">Дорога и транспорт</a><ul>
+<li><a href="#перелёт">Перелёт</a> · <a href="#вс-2012--день-прилёта-green-court-premier">Вс, 20.12 — день прилёта, Green Court Premier</a> · <a href="#аэропорт-и-трансфер">Аэропорт и трансфер</a> · <a href="#транспорт-по-городу">Транспорт по городу</a> · <a href="#китайские-слова">Китайские слова</a></li>
+</ul>
+</li>
+<li><a href="#жильё">Жильё</a><ul>
+<li><a href="#наше-жильё-green-court-premier-jinqiao-202712">Наше жильё: Green Court Premier Jinqiao, 20–27.12</a> · <a href="#наше-жильё-citadines-changshou-road-27120301">Наше жильё: Citadines Changshou Road, 27.12–03.01</a> · <a href="#жильё-на-03011001--ещё-не-забронировано">Жильё на 03.01–10.01 — ещё не забронировано</a> · <a href="#как-выбирать-жильё">Как выбирать жильё</a></li>
+</ul>
+</li>
+<li><a href="#город-по-районам">Город по районам</a><ul>
+<li><a href="#обязательно">Обязательно</a> · <a href="#бунд-и-нанкинская-улица">Бунд и Нанкинская улица</a> · <a href="#народная-площадь">Народная площадь</a> · <a href="#старый-город-юйюань">Старый город: Юйюань</a> · <a href="#луцзяцзуй-пудун">Луцзяцзуй, Пудун</a> · <a href="#цзинъань">Цзинъань</a> · <a href="#french-concession-и-хуайхай-роуд">French Concession и Хуайхай-роуд</a> · <a href="#синьтяньди-и-тяньцзыфан">Синьтяньди и Тяньцзыфан</a> · <a href="#сюйцзяхуэй-и-west-bund">Сюйцзяхуэй и West Bund</a> · <a href="#пудун-цзиньцяо-century-park-экспо">Пудун: Цзиньцяо, Century Park, Экспо</a> · <a href="#север-хункоу-северный-бунд-путо">Север: Хункоу, Северный Бунд, Путо</a> · <a href="#запад-и-юг-чаннин-миньхан">Запад и юг: Чаннин, Миньхан</a> · <a href="#прогулочные-маршруты">Прогулочные маршруты</a> · <a href="#дополнительно-ханчжоу">Дополнительно: Ханчжоу</a></li>
+</ul>
+</li>
+<li><a href="#еда">Еда</a><ul>
+<li><a href="#как-искать-еду">Как искать еду</a> · <a href="#сети-по-всему-городу">Сети по всему городу</a> · <a href="#еда-без-адреса--искать-в-amap">Еда без адреса — искать в Amap</a></li>
+</ul>
+</li>
+<li>Для ребёнка<ul>
+<li><a href="#детские-товары-и-питание">Детские товары и питание</a></li>
+</ul>
+</li>
+<li><a href="#шопинг">Шопинг</a><ul>
+<li><a href="#tax-free">Tax-free</a> · <a href="#торговые-центры">Торговые центры</a> · <a href="#магазины-по-районам">Магазины по районам</a></li>
+</ul>
+</li>
+<li>На месте<ul>
+<li><a href="#открытки-домой">Открытки домой</a> · <a href="#клиники">Клиники</a></li>
+</ul>
+</li>
+</ol>
+<hr />
+<h1 id="главное">Главное</h1>
+<h2 id="коротко">Коротко</h2>
+<div class="callout callout-note">
+<p class="callout-title"><strong>Главное</strong></p>
+<ol>
+<li><strong>19.12.2026 – 11.01.2027</strong>, в Шанхае 20.12 – 10.01, 21 ночь. Только Шанхай</li>
+<li>Перелёт <strong>Gulf Air через Бахрейн</strong> — 2 090,84 € за троих ✅ куплено</li>
+<li>Жильё: <strong>Green Court Premier Jinqiao, 20–27.12</strong> ✅ → <strong>Citadines Changshou Road, 27.12–03.01</strong> ✅ → 03.01–10.01 не забронировано <code>7 ночей</code></li>
+<li>Бюджет ≈ 6 750–7 380 € из 9 000 € → <a href="#стоимость-поездки-факт-и-прогноз">Стоимость поездки: факт и прогноз</a></li>
+</ol>
+</div>
+<h2 id="стоимость-поездки-факт-и-прогноз">Стоимость поездки: факт и прогноз</h2>
+<div class="callout callout-info">
+<p class="callout-title"><strong>Итого ≈ 6 750–7 380 € из 9 000 €</strong> <code>обновлено 16.12.2026</code></p>
+<p>22 дня, 21 ночь. Курс по брони Booking: 6 003 ¥ = 816 €, <strong>1 € ≈ 7,36 ¥</strong>. Залог Green Court 1 000 ¥ возвратный, в сумму не входит</p>
+</div>
+<p><strong>1. Оплачено — ≈ 3 046 €</strong></p>
+<ul>
+<li>10.11.2026 · Gulf Air LCA ⇄ PVG — <strong>2 090,84 €</strong> <code>1 001,07 € × 2 + 88,70 € младенец; Trip.com, Apple Pay; _документы/Билеты_GulfAir.pdf</code></li>
+<li>14.11.2026 · Green Court, предоплата первой ночи — ≈ 841–858 ¥ ≈ <strong>115 €</strong> ⚠️ <code>сверить с выпиской Revolut; _документы/Бронь_GreenCourt_ru.pdf</code></li>
+<li>27.11.2026 · Citadines Changshou, полная предоплата — <strong>840,15 €</strong> <code>Trip.com, Visa; _документы/Бронь_CitadinesChangshou.pdf</code></li>
+</ul>
+<p><strong>2. Предстоит — ≈ 3 700–4 330 €</strong></p>
+<ul>
+<li>Green Court, остаток — ≈ 700 € <code>6 003 ¥ − предоплата</code></li>
+<li>Жильё 03.01–10.01 — 564–872 € ⚠️ <code>не забронировано, Trip.com 16.12.2026</code> → <a href="#жильё-на-03011001--ещё-не-забронировано">Жильё на 03.01–10.01 — ещё не забронировано</a></li>
+<li>Поздний выезд 10.01 — 0–70 € ⚠️ <code>вылет 17:00, выезд ~13:30</code></li>
+<li>Еда — ≈ 1 540 € <code>22 дня × ~70 €</code></li>
+<li>Билеты — 330–410 € <code>пересчёт 16.12: сафари 190 ¥ × 2 + автобус с кормлением, океанариум 160 ¥ × 2, Greenhouse, Fotografiska, музеи, храмы, тоннель, 3 игровые ≈ 2 450–2 980 ¥</code></li>
+<li>Транспорт — 450–550 € </li>
+<li>Детские товары — 100–150 €</li>
+<li>eSIM на 22 дня, 2 номера — 20–40 € </li>
+</ul>
+<h2 id="чек-лист-до-вылета">Чек-лист до вылета</h2>
+<p><strong>Сейчас</strong></p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Забронировать жильё на 03.01–10.01</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Gulf Air: норма багажа младенца, провоз коляски</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Установить и настроить приложения, привязать Revolut в Alipay → <a href="#приложения-и-оплата">Приложения и оплата</a></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Заказать трансфер 20.12 с креслом и табличкой: Trip.com, Klook</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Посмотреть билеты: сафари + VIP-автобус, Музей естественной истории, Shanghai Greenhouse. Museum East</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Страховка → <a href="#страховка">Страховка</a></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Приобрести eSIM</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Как добраться из Ларнаки в Лимассол 11.01 в 04:00</li>
+</ul>
+<p><strong>За 1–3 дня</strong></p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>18.12</strong> — карта прибытия (Arrival Card) на каждого, ребёнку отдельно. Не раньше 24 ч до прилёта. Мини-программа «12367» в Alipay. QR-коды сохранить, показать на границе. <a href="https://www.instagram.com/p/DfbTvvQoaKn/">lisellea.png</a>, <a href="https://www.instagram.com/p/Dfr7_yWTZ65/">roman_in_china</a>, <a href="https://wb.beijing.gov.cn/en/express/202511/t20251124_4301521.html">Beijing gov</a>, <a href="https://blog.wego.com/china-digital-arrival-card-how-to-fill-it-out-and-what-travellers-need-to-know-2026/">Wego</a></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Онлайн-регистрация на рейс, нужна ли?</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Бронь трансфера с аэропорта до отеля</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Активировать eSIM, проверить Alipay с картой, Amap, Didi</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Положить деньги на карту Revolut</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Распечатать брони и билеты</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Купить компрессионные чулки</li>
+</ul>
+<h1 id="подготовка">Подготовка</h1>
+<h2 id="документы">Документы</h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Загран паспорта (взять оба парспорта для Тимура, т.к. к аргентинскому привязан ВНЖ)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Бумажки с подтверждением оформления наших ВНЖ Кипра</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> ВНЖ папы</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Свидетельство о рождении ребёнка — <strong>оригинал</strong></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Распечатки броней и билетов</li>
+</ul>
+<h2 id="страховка">Страховка</h2>
+<div class="callout callout-info">
+<p class="callout-title"><strong>Не куплена</strong> ⚠️ <code>обязательной для безвиза нет, но лечение для иностранца платное: врач в клинике Шанхая 150–400 $, стационар 800–1 500 $ в сутки</code> — <a href="https://polis812.ru/blog/?p=38315">Полис 812</a></p>
+</div>
+<ol>
+<li><strong>SafetyWing Nomad Insurance Essential</strong> — покупается онлайн с любой карты, можно уже в поездке<ul>
+<li>Ребёнок до 10 лет — <strong>бесплатно</strong> в полисе взрослого, один ребёнок на одного взрослого, с 14 дней от рождения — <a href="https://intercom.help/safetywing/en/articles/9778073-nomad-insurance-essential-updated-version-how-much-does-the-plan-cost">SafetyWing</a></li>
+<li>Взрослый 10–39 лет — от 56,28 $ за 4 недели, 40–49 лет — 92,40 $; покрытие до 250 000 $ — <a href="https://www.earthsims.com/insurance/safetywing-pricing-guide/">Earthsims</a> ⚠️ <code>нашу поездку 22 дня закрывает один 4-недельный период; франшизу 0 или 250 $ — проверить в полисе</code></li>
+<li>Только медицина и экстренные случаи, отмены поездки нет</li>
+</ul>
+</li>
+<li><strong>Российские страховые через Полис 812 или Сравни.ру</strong> — China Assistance, покрытие 100 000 $, 30 дней — от 1 380 ₽ на человека, ребёнок отдельным полисом — <a href="https://polis812.ru/vzr/china">Полис 812</a> ⚠️ <code>оплата, скорее всего, только российской картой</code></li>
+</ol>
+<h2 id="приложения-и-оплата">Приложения и оплата</h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Alipay</strong> </li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Didi Travel</strong> </li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Amap</strong> </li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Trip.com</strong></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <code>Опционально</code> <strong>Meituan</strong> <code>доставка еды и детских товаров в отель за 30–60 мин</code></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <code>Опционально</code> <strong>Xiaohongshu</strong> (小红书), в App Store — <strong>RedNote</strong> <code>места от местных, как искать — ниже</code></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <code>Опционально</code> <strong>Taobao</strong> (淘宝), <strong>Poizon</strong> (得物)  <a href="https://www.threads.com/@vbkvnk/post/DfxkEvFEbFb">vbkvnk</a></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> WeChat — нужен для брони: Музей естественной истории (за 7 дней, с 9:30), Музей науки, China Art Museum, LV The Louis, MELAND</li>
+</ul>
+<div class="callout callout-info">
+<p class="callout-title"><strong>Xiaohongshu / RedNote (小红书): как искать места</strong></p>
+<p>Соцсеть, где местные делятся местами и маршрутами — <a href="https://www.instagram.com/p/Df2hAAyRCze/">yanslvv.cn</a>, <a href="https://www.threads.com/@vbkvnk/post/Dfw6XE0EQoI">vbkvnk</a></p>
+<ol>
+<li>Писать <strong>上海 + запрос</strong>, например <code>上海 小众景点</code>, иначе — места по всему Китаю</li>
+<li>Читать комментарии: там названия мест и советы</li>
+</ol>
+<p><strong>Малоизвестные места:</strong> 小众景点 малоизвестные достопримечательности · 冷门景点 непопулярные · 隐藏景点 скрытые · 宝藏 / 宝藏地 «жемчужины» · 本地人推荐 / 本地人私藏 советы местных · 小众秘境 необычные уголки · 人少景美 красиво и мало людей · 免费景点 бесплатно · 值得一去的地方 стоит посетить<br />
+<strong>Маршруты:</strong> 上海 City Walk / 城市漫步 прогулка · 一日游路线 на день · 半日游路线 на полдня<br />
+<strong>Фото:</strong> 出片的地方 · 拍照圣地 · 网红拍照地 фотоместа · 复古风 винтаж · 电影感 «как в кино»<br />
+<strong>Архитектура и улицы:</strong> 小众建筑 необычная архитектура · 老建筑 старинные здания · 历史街区 исторические кварталы · 文艺街区 творческие кварталы · 老街 старые улицы · 最美街道 красивые улицы · 创意园区 креативные пространства<br />
+<strong>Кафе и досуг:</strong> 宝藏咖啡馆 кофейни-находки · 特色书店 необычные книжные · 创意市集 / 周末市集 маркеты · 免费展览 бесплатные выставки · 城市公园 парки · 看日落的好地方 закат<br />
+<code>от себя:</code> <strong>遛娃</strong> / <strong>亲子</strong> — места с ребёнком, например <code>上海 遛娃 室内</code> — крытые</p>
+</div>
+<p><strong>Alipay: 10 шагов</strong> — <a href="https://www.instagram.com/p/DghESw0An7A/">nastasy82</a> <code>основной источник</code></p>
+<ol>
+<li>Скачать на Кипре, до вылета</li>
+<li>Вход по телефону и коду из SMS. Страна — как в паспорте (Select Country or Region on Your ID)</li>
+<li>Нужны: телефон, e-mail, загранпаспорт, домашний адрес латиницей</li>
+<li>Me → шестерёнка → <strong>Account and Security</strong></li>
+<li>Добавить <strong>e-mail</strong>, подтвердить кодом</li>
+<li><strong>Identity Information</strong> → Take a photo and fill it out: фото страницы паспорта, поля заполнятся сами</li>
+<li><strong>Basic Identity Information</strong> → Occupation и Address латиницей</li>
+<li>Upload passport &amp; Verify face — селфи. Статус: Real-name verification: Authenticated</li>
+<li>Чем платить: своя карта <code>Revolut, см. ниже</code> · чужая привязанная карта · наличные — держать немного юаней</li>
+<li>Тест до поездки: <a href="https://testchinapay.com">TestChinaPay</a> присылает QR на 1 ¥ → Alipay → Scan → оплатить. Сервис сторонний — <a href="https://docs.bswen.com/blog/2026-08-20-test-alipay-payment-before-china">bswen</a></li>
+</ol>
+<p><code>каждому — свой аккаунт на свой паспорт и телефон</code></p>
+<p><strong>Привязать карту</strong></p>
+<ol>
+<li>Me → Bank Cards → Add Card. Китайский счёт не нужен, нужен номер телефона</li>
+<li>Начать с небольшой оплаты <code>за крупное пополнение могут заблокировать</code></li>
+<li>Не делать подряд переводы людям и крупные операции <code>аккаунт могут ограничить</code></li>
+<li>⚠️ С иностранных карт ~3% с платежей свыше 200 ¥ → отели оплачивать заранее онлайн в EUR</li>
+<li>Запасной вариант: физическая карта Revolut + наличные юани</li>
+</ol>
+<div class="callout callout-note">
+<p class="callout-title"><strong>Если Alipay ограничил аккаунт</strong> — <a href="https://www.instagram.com/p/DfQBx0uBCSg/">roman_in_china</a></p>
+<ol>
+<li>Пункт снятия ограничений <code>解除限制</code></li>
+<li>Самостоятельное восстановление <code>自助解限</code></li>
+<li>Не вышло — поддержка <code>我的客服</code> → живой оператор <code>转人工客服</code></li>
+<li>Могут запросить документы по операции <code>фото паспорта под рукой</code></li>
+</ol>
+<p><strong>Лимиты</strong> ⚠️: ~1 000 ¥ — на переводы и оплату с баланса Alipay, поднять и разблокировать — через поддержку. С привязанной картой nastasy82 потратила за день больше 400 $ без блокировки — <a href="https://www.instagram.com/p/DghESw0An7A/">nastasy82</a></p>
+<p><strong>Чаще это не блокировка:</strong> подозрительное пополнение замораживается только на время проверки, аккаунт работает, деньги обычно возвращаются — <a href="https://www.instagram.com/p/DeWquLcOY55/">s_kid_an</a></p>
+</div>
+<h2 id="связь">Связь</h2>
+<p><strong>eSIM</strong> — <a href="https://www.instagram.com/p/DgbxaNYNgvd/">nastasy82</a> <code>основной источник</code>, <a href="https://www.instagram.com/p/DfpWB9JMFJ1/">life_by_irina</a></p>
+<ol>
+<li>Купить и установить <strong>до вылета</strong></li>
+<li>Поддержка eSIM: набрать <code>*#06#</code> — есть <strong>EID</strong> → поддерживает</li>
+<li>Trip.com → eSIM и SIM-карты → «Китай» → <strong>Материковый Китай</strong></li>
+<li>Срок <code>22 дня, 20.12–10.01</code>, лимит в день 0,5 / 1 / 2 / 3 / 5 ГБ или безлимит с ограничением скорости. «Только данные»</li>
+<li>В брони «Как установить» → <strong>Быстрая установка на это устройство</strong>. Или: Настройки → Сотовая связь → Добавить eSIM → вручную адрес SM-DP+ и код активации. «Где будете использовать» — <strong>За границей</strong></li>
+<li>Оператор — <strong>CMLink</strong> (China Mobile), включить для мобильного интернета. Домашний номер nastasy82 выключает до вылета ⚠️ <code>нужны SMS с кодами, например для Alipay — домашнюю SIM оставить, интернет через eSIM</code></li>
+</ol>
+<h2 id="вещи-для-ребёнка-и-аптечка">Вещи для ребёнка и аптечка</h2>
+<p><strong>В дорогу и на прогулки</strong></p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Подгузники, пюре, перекусы на 3–4 дня <code>остальное на месте → <a href="#детские-товары-и-питание">Детские товары и питание</a></code></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Новые игрушки и наклейки в полёт</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Дождевик на коляску, тёплый комбинезон <code>0…+10 °C</code></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Компрессионные чулки взрослым <code>перелёт 13–17 ч</code></li>
+</ul>
+<p><strong>Аптечка</strong></p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> От аллергии</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Регидрационные растворы, сорбенты</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> От диареи (смекта), от рвоты (адиарин)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Жаропонижающее детское — свечи + сироп</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Спрей или капли в нос, солевой раствор</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Крем под подгузник, градусник</li>
+</ul>
+<h1 id="дорога-и-транспорт">Дорога и транспорт</h1>
+<h2 id="перелёт">Перелёт</h2>
+<div class="callout callout-info">
+<p class="callout-title"><strong>Gulf Air через Бахрейн</strong> ✅ <code>куплено 10.11.2026 на Trip.com</code></p>
+<p>PNR, номера билетов, пассажиры — <code>_документы/Брони.md</code><br />
+2 взрослых + младенец на руках · эконом · багаж транзитом, в Бахрейне не получать<br />
+<code>_документы/Билеты_GulfAir.pdf</code></p>
+</div>
+<p><strong>Туда, сб 19.12 → вс 20.12</strong></p>
+<ul>
+<li>GF945, Airbus A320: Ларнака 15:55 → Бахрейн 20:10 · 3 ч 15 мин</li>
+<li>Пересадка 2 ч 20 мин</li>
+<li>GF124, Boeing 787-9: Бахрейн 22:30 → <strong>Пудун T2, 11:55</strong> · 8 ч 25 мин</li>
+</ul>
+<p><strong>Обратно, вс 10.01 → пн 11.01</strong></p>
+<ul>
+<li>GF125, Boeing 787-9: <strong>Пудун T2, 17:00</strong> → Бахрейн 23:10 · 11 ч 10 мин</li>
+<li>Ночная пересадка 2 ч 10 мин</li>
+<li>GF946, Airbus A320: Бахрейн 01:20 → <strong>Ларнака 04:00</strong> · 3 ч 40 мин</li>
+</ul>
+<p><strong>2 090,84 €</strong> за троих, Apple Pay: взрослые 1 001,07 € × 2 <code>тариф 704,98 € + сборы 296,09 €</code> · младенец 88,70 € <code>68,57 € + 20,13 €</code></p>
+<p><strong>Учесть</strong></p>
+<ul>
+<li>Trip.com предупреждает о возможных изменениях из-за ситуации на Ближнем Востоке — следить за статусом в Trip.com или Gulf Air</li>
+<li>Сегменты не пропускать: без первого рейса остальные могут аннулировать</li>
+<li>10.01 быть в Пудуне к ~14:00</li>
+</ul>
+<h2 id="вс-2012--день-прилёта-green-court-premier">Вс, 20.12 — день прилёта, Green Court Premier</h2>
+<div class="callout callout-info">
+<p class="callout-title"><strong>GF124 в 11:55, PVG T2</strong> ✅</p>
+<p>Шанхай на 6 ч впереди Кипра: 11:55 = 05:55 по Кипру. Перелёт из Бахрейна ночью<br />
+Заселение с 14:00 — без доплаты за ранний заезд. Green Court — 20–27.12, дальше Citadines → <a href="#наше-жильё-green-court-premier-jinqiao-202712">Наше жильё: Green Court Premier Jinqiao, 20–27.12</a></p>
+</div>
+<p><strong>Маршрут из аэропорта</strong> <code>Google Maps, 14.11.2026</code></p>
+<p><img alt="" loading="lazy" src="img/route_pvg_greencourt.jpg" width="700" /></p>
+<ul>
+<li><strong>Лучший</strong> — через 龙东大道 (Longdong Avenue), есть платные участки · 30,1 км · ≈ 31 мин без пробок</li>
+<li><strong>2</strong> — через 华夏高架路 (Huaxia Elevated Road) · 32,7 км · ≈ 31 мин</li>
+<li>
+<p><strong>3</strong> — через A30 / G1501 и 龙东大道 · 30,8 км · ≈ 31 мин</p>
+</li>
+<li>
+<p>Время — на момент проверки; в вс 20.12 около 13:15 закладывать 35–45 мин</p>
+</li>
+<li><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Shanghai+Pudong+International+Airport+Terminal+2&amp;destination=Green+Court+Premier+Jinqiao+Shanghai+45+Huangyang+Road&amp;travelmode=driving">Маршрут в Google Maps</a></li>
+</ul>
+<h2 id="аэропорт-и-трансфер">Аэропорт и трансфер</h2>
+<ul>
+<li><strong>Лучше всего — заранее заказанный трансфер с детским креслом</strong> через отель, Klook или Trip.com, встреча в зале прилёта. 400–600 ¥ в одну сторону ⚠️, до Green Court ≈ 35–45 мин</li>
+<li><strong>Вариант брони: China Lux</strong> (@chinaluxsh в Threads) — встреча в зоне прилёта с именной табличкой, помощь с багажом, минивэн бизнес-класса с массажными креслами, до 6 человек · <strong>280 ¥ за машину</strong>: парковка и платная дорога включены, без доплат · поддержка на русском · писать в Threads не позже чем за 2 дня; возят и на экскурсии <code>для сравнения: водитель Trip.com в отзыве — 160 ¥</code> ⚠️ <code>детского кресла в описании нет — спросить при брони</code> — <a href="https://www.threads.com/share/BAY-psaIEE">chinaluxsh</a></li>
+<li>Такси по счётчику ≈ 100–130 ¥, но без кресла. К зазывалам не садиться</li>
+<li><strong>Маглев</strong> PVG → Longyang Road (линия 2): 30 км за 8 мин, дальше метро или такси. С 2 чемоданами, коляской и без кресла неудобно — <a href="https://www.instagram.com/p/DeJCVKXPp5J/">anna_medvedevaaa</a><ul>
+<li>До ~300 км/ч, станция общая для T1 и T2, указатели Maglev. 50 ¥, с посадочным на сегодня 40 ¥, туда-обратно 80 ¥ на 7 дней. Каждые 20 мин: из PVG 07:02–21:42, из Longyang Road 06:45–21:40 <code>аттракцион для ребёнка — можно туда-обратно</code> — <a href="https://www.instagram.com/p/DfZjJqKpUE_/">shutova__yana</a></li>
+</ul>
+</li>
+</ul>
+<p><strong>Didi из аэропорта</strong> <code>без детского кресла</code> — <a href="https://www.instagram.com/p/Ddp0ynKIjDR/"><em>da.rely</em></a>, <a href="https://www.instagram.com/p/DfDxfbDsOek/">wanderlust.alena</a></p>
+<ol>
+<li>Указатели <strong>网约车 / Car-hailing service</strong>, не 出租车 Taxi — там очередь обычных такси</li>
+<li>Они ведут на парковку с номерами зон посадки. Дойти до заказа: искать долго, ожидание платное</li>
+<li>Alipay → Didi → адрес <strong>по-китайски</strong> <code>скопировать из Amap заранее</code></li>
+<li>Отметить несколько тарифов — быстрее. С 2 чемоданами и коляской — 6-местная. Request Ride</li>
+<li>Встать у столба с номером места, написать его водителю. Он спросит 4 последние цифры телефона → <a href="#китайские-слова">Китайские слова</a></li>
+</ol>
+<h2 id="транспорт-по-городу">Транспорт по городу</h2>
+<p><strong>Didi</strong> — <a href="https://www.instagram.com/p/DfJU2vXh_hC/">anna_medvedevaaa</a>, <a href="https://www.youtube.com/watch?v=IyoRgO_kPR0">YouTube</a>, <a href="https://www.instagram.com/p/Dgj-Ciqg41V/">nastasy82</a></p>
+<ol>
+<li>Встать там, где машина может остановиться, не за ограждением. У аэропорта и больших зданий приложение предлагает точки посадки, на месте — таблички с номерами</li>
+<li>Alipay → Didi, доступ к телефону и геолокации</li>
+<li>Адрес <strong>по-китайски</strong> из Amap</li>
+<li>Тариф с <strong>фиксированной ценой</strong> (Fixed fare) — дешевле счётчика. С чемоданами — 6 мест</li>
+<li>Водитель спросит <strong>4 последние цифры телефона</strong> → <a href="#китайские-слова">Китайские слова</a></li>
+<li>Платная дорога и парковка — доплата <strong>после поездки</strong>, до оплаты новую машину не заказать</li>
+<li>Следить за маршрутом: объезд — Help в приложении, деньги возвращают</li>
+</ol>
+<p><strong>Инструкции</strong></p>
+<ul>
+<li><strong>Метро по QR:</strong> Alipay → Transport, билеты не нужны — <a href="https://www.instagram.com/reel/DYuQIpQwOwo/?dlrf=MTJ6cGhiMmd6emo2Mg==">inst</a>, <a href="https://www.instagram.com/p/Dfu78b5BP0j/">roman_in_china</a></li>
+<li><strong>Транспортная карта в Apple Wallet:</strong> в Alipay купить Shanghai Public Transportation Card, добавить в Wallet — прикладывать iPhone без приложения ⚠️ <code>по Apple нужна карта UnionPay, иностранцы пишут, что через Alipay работает — проверить заранее</code> — <a href="https://www.instagram.com/p/DgcZc7hyibx/">sveta.zhadambaeva</a>, <a href="https://support.apple.com/108373">Apple</a>, <a href="https://discussions.apple.com/thread/255216650">Apple Community</a></li>
+<li>Китайский вокзал: как ориентироваться — <a href="https://www.instagram.com/reel/DXYzdq7jGRJ/?psln=bW1yY2w3ZTZ1bm15">inst</a></li>
+<li>Поезда на Trip.com: тариф <strong>«Без места»</strong> (无座) — стоя, не брать. Пауэрбанк в аренду — QR на станции через Alipay — <a href="https://www.instagram.com/p/DfpHBfdtOe-/">tinni_tinni_</a></li>
+</ul>
+<h2 id="китайские-слова">Китайские слова</h2>
+<p><strong>Базовые</strong> — <a href="https://www.instagram.com/p/Dd9M78zBmP2/">alexandra_ulanude</a>, <a href="https://www.instagram.com/p/Dda_0ySxJZV/">itsvladami</a></p>
+<table>
+<thead>
+<tr>
+<th>Иероглифы</th>
+<th>Как сказать</th>
+<th>Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>你好</td>
+<td>nǐ hǎo, «ни хао»</td>
+<td>привет</td>
+</tr>
+<tr>
+<td>谢谢</td>
+<td>xièxie, «сесе»</td>
+<td>спасибо</td>
+</tr>
+<tr>
+<td>不用，谢谢</td>
+<td>bú yòng, xièxie, «бу юн, сесе»</td>
+<td>не надо, спасибо <code>зазывалам — отстают сразу</code> <a href="https://www.instagram.com/p/DgJSIUmyJNX/">edsongo</a></td>
+</tr>
+<tr>
+<td>请问</td>
+<td>qǐngwèn, «цин вэнь»</td>
+<td>можно спросить? <code>привлечь внимание</code></td>
+</tr>
+<tr>
+<td>对不起</td>
+<td>duìbuqǐ, «дуйбучи»</td>
+<td>извините</td>
+</tr>
+<tr>
+<td>没关系</td>
+<td>méi guānxi, «мэй гуанси»</td>
+<td>ничего страшного</td>
+</tr>
+<tr>
+<td>听不懂</td>
+<td>tīng bu dǒng, «тинбудон»</td>
+<td>не понимаю</td>
+</tr>
+<tr>
+<td>我喜欢 / 我喜欢这个 / 我喜欢那个</td>
+<td>wǒ xǐhuan (zhège / nàge), «во сихуан (чжэга / нэга)»</td>
+<td>мне нравится (это / то)</td>
+</tr>
+<tr>
+<td>好 / 很好 / 很棒</td>
+<td>hǎo / hěn hǎo / hěn bàng, «хао / хэн хао / хэн бан»</td>
+<td>хорошо / очень хорошо / классно</td>
+</tr>
+<tr>
+<td>好吃</td>
+<td>hǎochī, «хао чши»</td>
+<td>вкусно</td>
+</tr>
+<tr>
+<td>放在前台</td>
+<td>fàng zài qiántái, «фан цзай цянь тхай»</td>
+<td>оставьте на ресепшн <code>курьеру</code></td>
+</tr>
+<tr>
+<td>请勿打电话</td>
+<td>qǐng wù dǎ diànhuà, «цин у да дянь хуа»</td>
+<td>не звоните <code>курьеру</code></td>
+</tr>
+<tr>
+<td>有凉鞋吗？</td>
+<td>yǒu liángxié ma, «ю лян се ма»</td>
+<td>есть сандалии?</td>
+</tr>
+<tr>
+<td>请帮我量一下脚</td>
+<td>qǐng bāng wǒ liáng yíxià jiǎo, «цин бан во лян и ся цзяо»</td>
+<td>измерьте ногу, пожалуйста</td>
+</tr>
+</tbody>
+</table>
+<p><strong>В ресторане</strong> — <a href="https://www.instagram.com/p/DfugUb0orDw/">kitailogy</a>, <a href="https://www.instagram.com/p/DfpHBfdtOe-/">tinni_tinni_</a>. Счётное слово рядом с ценой — за что платишь</p>
+<table>
+<thead>
+<tr>
+<th>Иероглифы</th>
+<th>Как сказать</th>
+<th>Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>份</td>
+<td>fèn</td>
+<td>за порцию · 一份饺子 yí fèn jiǎozi — порция пельменей</td>
+</tr>
+<tr>
+<td>个</td>
+<td>gè</td>
+<td>за штуку · 一个包子 yí ge bāozi — одна баоцзы</td>
+</tr>
+<tr>
+<td>碗</td>
+<td>wǎn</td>
+<td>за миску · 一碗米饭 yì wǎn mǐfàn — миска риса</td>
+</tr>
+<tr>
+<td>辣的？不辣的？</td>
+<td>là de? bù là de?</td>
+<td>острое? неострое? <code>спросит официант</code></td>
+</tr>
+<tr>
+<td>辣的</td>
+<td>là de</td>
+<td>острое</td>
+</tr>
+<tr>
+<td>不辣的</td>
+<td>bù là de</td>
+<td>неострое <code>ребёнку — всегда</code></td>
+</tr>
+<tr>
+<td>不要辣</td>
+<td>bú yào là</td>
+<td>без острого, пожалуйста</td>
+</tr>
+</tbody>
+</table>
+<p><strong>В такси</strong> — <a href="https://www.instagram.com/p/Df9UmrlMxRU/">fainali_chinese</a>. Водитель Didi сверяет 4 последние цифры телефона</p>
+<table>
+<thead>
+<tr>
+<th>Иероглифы</th>
+<th>Как сказать</th>
+<th>Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>尾号多少？</td>
+<td>wěihào duōshao</td>
+<td>какой хвост номера?</td>
+</tr>
+<tr>
+<td>手机号后四位？</td>
+<td>shǒujīhào hòu sì wèi</td>
+<td>последние 4 цифры телефона?</td>
+</tr>
+<tr>
+<td>幺</td>
+<td>yāo</td>
+<td>«один» в номерах вместо yī, чтобы не спутать с 7 (qī): 7181 → qī yāo bā yāo</td>
+</tr>
+</tbody>
+</table>
+<p><strong>В магазине</strong></p>
+<table>
+<thead>
+<tr>
+<th>Иероглифы</th>
+<th>Как сказать</th>
+<th>Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>纸尿裤</td>
+<td>zhǐniàokù</td>
+<td>подгузники</td>
+</tr>
+<tr>
+<td>湿巾</td>
+<td>shījīn</td>
+<td>влажные салфетки</td>
+</tr>
+<tr>
+<td>奶粉</td>
+<td>nǎifěn</td>
+<td>детская смесь</td>
+</tr>
+<tr>
+<td>VIP观光车票在哪里买？</td>
+<td>VIP guānguāng chē piào zài nǎlǐ mǎi?</td>
+<td>где билет на VIP-автобус? <code>сафари</code></td>
+</tr>
+</tbody>
+</table>
+<h1 id="жильё">Жильё</h1>
+<h2 id="наше-жильё-green-court-premier-jinqiao-202712">Наше жильё: Green Court Premier Jinqiao, 20–27.12</h2>
+<div class="callout callout-info">
+<p class="callout-title"><strong>7 ночей</strong> ✅ <code>Booking, 14.11.2026</code></p>
+<p>Дальше: 27.12–03.01 → <a href="#наше-жильё-citadines-changshou-road-27120301">Наше жильё: Citadines Changshou Road, 27.12–03.01</a>, 03.01–10.01 → <a href="#жильё-на-03011001--ещё-не-забронировано">Жильё на 03.01–10.01 — ещё не забронировано</a></p>
+</div>
+<table>
+<thead>
+<tr>
+<th>Параметр</th>
+<th>Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Номер</td>
+<td>Люкс «Премьер» с 1 спальней, 70 м², балкон, кухня, стиральная машина</td>
+</tr>
+<tr>
+<td>Даты</td>
+<td>вс 20.12, заезд с 14:00 — вс 27.12, выезд до 12:00</td>
+</tr>
+<tr>
+<td>Цена</td>
+<td>6 003 ¥ ≈ 816 € за 7 ночей</td>
+</tr>
+<tr>
+<td>Оплата</td>
+<td>предоплата первой ночи, остальное — отелю в юанях</td>
+</tr>
+<tr>
+<td>Отмена</td>
+<td>бесплатно до 18.12 23:59, с 19.12 — 841 ¥</td>
+</tr>
+<tr>
+<td>Залог</td>
+<td>1 000 ¥ при заселении, возвратный</td>
+</tr>
+<tr>
+<td>Подтверждение</td>
+<td>номер и PIN — <code>_документы/Брони.md</code> · <code>_документы/Бронь_GreenCourt_ru.pdf</code>, <code>_документы/Бронь_GreenCourt_cn.pdf</code></td>
+</tr>
+<tr>
+<td>Адрес для таксиста</td>
+<td>上海金桥碧云阁服务公寓, 浦东新区黄杨路45号 · тел. +86 21 2060 8888</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Район и важное</strong></p>
+<ul>
+<li>Цзиньцяо / Biyun — тихий квартал экспатов, супермаркет <strong>Times Grocery</strong> в комплексе. До центра 12–13 км, такси 35–50 мин; до Пудуна ≈ 30 км</li>
+<li>В комплексе: крытый бассейн с подогревом <code>спортивный, вода прохладная, до 20:00</code>, детская площадка, тренажёрный зал</li>
+<li>Метро Huangyang Road <code>линия 14, напрямую до Луцзяцзуя и Юйюаня</code> и Lantian Road — 1–1,5 км, 15–20 мин пешком через парк</li>
+<li>⚠️ Таксисты плохо находят — показывать адрес по-китайски из таблицы</li>
+<li>⚠️ Уточнить при заселении: отопление, детский стульчик <code>в отзыве не дали</code>; посудомойки и средств для посуды нет</li>
+<li>27 € «с человека за ночь» на Trip.com — доп. кровать, не залог</li>
+</ul>
+<p><strong>Рядом с жильём</strong> <code>такси — оценка по карте без пробок, ⚠️ — прикидка по расстоянию; в часы пик 8–10 и 17–19 дольше, точное время — в Didi</code></p>
+<p><em>Места</em></p>
+<table>
+<thead>
+<tr>
+<th>Место</th>
+<th>Такси</th>
+<th>Что там</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Shanghai Museum East</strong></td>
+<td>≈ 15 мин</td>
+<td>метро — одна станция → <a href="#пудун-цзиньцяо-century-park-экспо">Пудун: Цзиньцяо, Century Park, Экспо</a></td>
+</tr>
+<tr>
+<td><strong>Музей науки и технологий</strong></td>
+<td>≈ 15 мин</td>
+<td>рядом с Museum East → <a href="#пудун-цзиньцяо-century-park-экспо">Пудун: Цзиньцяо, Century Park, Экспо</a></td>
+</tr>
+<tr>
+<td><strong>Century Park</strong>, <strong>Shanghai Library East</strong></td>
+<td>≈ 15 мин</td>
+<td>парк и библиотека → <a href="#пудун-цзиньцяо-century-park-экспо">Пудун: Цзиньцяо, Century Park, Экспо</a></td>
+</tr>
+<tr>
+<td><strong>Океанариум</strong>, <strong>Duoyun Books</strong>, <strong>парк у Жемчужины</strong></td>
+<td>≈ 25–35 мин ⚠️</td>
+<td>Луцзяцзуй → <a href="#луцзяцзуй-пудун">Луцзяцзуй, Пудун</a></td>
+</tr>
+<tr>
+<td><strong>Greenhouse Garden</strong>, <strong>сад Shenyuan</strong></td>
+<td>≈ 30 мин ⚠️</td>
+<td>Экспо → <a href="#пудун-цзиньцяо-century-park-экспо">Пудун: Цзиньцяо, Century Park, Экспо</a></td>
+</tr>
+<tr>
+<td><strong>Рождественская ярмарка</strong>, Bund Source</td>
+<td>≈ 35–45 мин ⚠️</td>
+<td>до 27.12, пн–вт закрыто, к ~16:30 → <a href="#бунд-и-нанкинская-улица">Бунд и Нанкинская улица</a></td>
+</tr>
+<tr>
+<td><strong>Сафари-парк</strong></td>
+<td>≈ 1 ч</td>
+<td>обязательно, день по погоде → <a href="#пудун-цзиньцяо-century-park-экспо">Пудун: Цзиньцяо, Century Park, Экспо</a></td>
+</tr>
+</tbody>
+</table>
+<p><em>Для ребёнка</em></p>
+<table>
+<thead>
+<tr>
+<th>Место</th>
+<th>Такси</th>
+<th>Что там</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mini Mars Jinqiao</strong>, 518 Lantian Rd</td>
+<td>≈ 5 мин, пешком ~15</td>
+<td>игровая, Baby Zone до 2 лет → <a href="#пудун-цзиньцяо-century-park-экспо">Пудун: Цзиньцяо, Century Park, Экспо</a></td>
+</tr>
+<tr>
+<td><strong>SPACE ZOOM</strong>, ТЦ <strong>LaLaport Jinqiao</strong></td>
+<td>≈ 10 мин ⚠️</td>
+<td>семейный игровой центр; у входа 18-метровый Гандам · 738 Xinjinqiao Rd <code>新金桥路738号</code></td>
+</tr>
+<tr>
+<td><strong>Peppa Pig World of Play</strong>, ТЦ <strong>LCM</strong></td>
+<td>≈ 10–15 мин</td>
+<td>игровая → <a href="#пудун-цзиньцяо-century-park-экспо">Пудун: Цзиньцяо, Century Park, Экспо</a></td>
+</tr>
+</tbody>
+</table>
+<p><em>Еда и покупки</em></p>
+<table>
+<thead>
+<tr>
+<th>Место</th>
+<th>Такси</th>
+<th>Что там</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Times Grocery</strong></td>
+<td>в комплексе</td>
+<td>европейские продукты, подгузники</td>
+</tr>
+<tr>
+<td><strong>Hongfeng Rd у Biyun Rd</strong></td>
+<td>пешком ~10–15 мин ⚠️</td>
+<td>улица кафе для экспатов: <strong>Bamboo River House</strong> <code>381 Hongfeng Rd, западная еда, family friendly</code>, <strong>Yasmine's</strong> <code>碧云路, западная кухня</code>, <strong>Costa</strong></td>
+</tr>
+<tr>
+<td><strong>Jinqiao International Commercial Plaza</strong> (金桥国际商业广场)</td>
+<td>≈ 5–10 мин</td>
+<td>ТЦ, 1,9 км: кафе, чай, хот-пот</td>
+</tr>
+<tr>
+<td><strong>LaLaport Jinqiao</strong></td>
+<td>≈ 10 мин ⚠️</td>
+<td>ТЦ ~170 магазинов: японские рамен и удон, дим-самы Taotaoju, Uniqlo</td>
+</tr>
+<tr>
+<td><strong>Blan Bunny</strong>, ТЦ <strong>EKA</strong>, 535 Jinqiao Rd</td>
+<td>≈ 5–10 мин ⚠️</td>
+<td>чай, сувениры → <a href="#магазины-по-районам">Магазины по районам</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="наше-жильё-citadines-changshou-road-27120301">Наше жильё: Citadines Changshou Road, 27.12–03.01</h2>
+<div class="callout callout-info">
+<p class="callout-title"><strong>Оплачено, 7 ночей, вс 27.12 – вс 03.01</strong> ✅ <code>Trip.com, 27.11.2026</code></p>
+<p>03.01–10.01 → <a href="#жильё-на-03011001--ещё-не-забронировано">Жильё на 03.01–10.01 — ещё не забронировано</a></p>
+</div>
+<table>
+<thead>
+<tr>
+<th>Параметр</th>
+<th>Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Номер</td>
+<td>Экзекьютив-сьют с 1 спальней, 70–75 м², вид на реку, queen 1,8 м, этажи 12–28 · до 3 гостей, не больше 2 взрослых</td>
+</tr>
+<tr>
+<td>Даты</td>
+<td>вс 27.12, заезд с 14:00 — вс 03.01, выезд до 12:00</td>
+</tr>
+<tr>
+<td>Цена</td>
+<td>840,15 € за 7 ночей, НДС 47,46 € включён</td>
+</tr>
+<tr>
+<td>Оплата</td>
+<td>✅ полностью 27.11.2026, Visa</td>
+</tr>
+<tr>
+<td>Отмена</td>
+<td>бесплатно до 24.12 23:00 по Шанхаю, позже и при незаезде — 838,23 €</td>
+</tr>
+<tr>
+<td>В тарифе</td>
+<td>одна eSIM на 5 дней, 3 ГБ · QR в Trip.com, ставить за 6–12 ч до вылета</td>
+</tr>
+<tr>
+<td>Залог</td>
+<td>не нужен <code>по Trip.com</code></td>
+</tr>
+<tr>
+<td>В номере</td>
+<td>кухня: плита, духовка, микроволновка, рисоварка, тостер, холодильник, посуда; кофемашина, ванна, утюг. Стиральная машина на фото есть <code>в описании нет — подтвердить</code></td>
+</tr>
+<tr>
+<td>Подтверждение</td>
+<td>Trip.com, номера и гости — <code>_документы/Брони.md</code> · <code>_документы/Бронь_CitadinesChangshou.pdf</code></td>
+</tr>
+<tr>
+<td>Адрес для таксиста</td>
+<td>上海馨乐庭长寿路公寓酒店, 普陀区长寿路1188号 · тел. +86 21 6226 9278</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Район и важное</strong></p>
+<ul>
+<li>Путо, 1188 Changshou Rd: храм Цзинъань 2 км, West Nanjing Road 2,4 км, Wukang Road 2,7 км, Народная площадь 4,9 км. Метро <strong>Wuning Road</strong> (13) 540 м, <strong>Longde Road</strong> (11, 13, 15) 660 м</li>
+<li>Тихий двор со шлагбаумом, рядом супермаркет и кафе; фитнес, ресторан, детские тапочки и щётка</li>
+<li>⚠️ <strong>Отопление:</strong> по отзыву 11.2026 кондиционер не грел, дали обогреватель — уточнить</li>
+<li>⚠️ <strong>Ремонт</strong> в части отеля с 06.01.2026 по 31.12.2027: пыль, шум <code>письмо Trip.com, 27.11.2026</code> — просить номер подальше</li>
+<li>⚠️ Стиральная машина есть на фото, в описании нет — подтвердить</li>
+<li><strong>Заселение:</strong> паспорта всех троих, на ребёнка тоже</li>
+<li><strong>Пожелания в брони:</strong> тихий номер для некурящих подальше от лифта, хороший вид, большое одеяло — без гарантии</li>
+</ul>
+<p><strong>Рядом с жильём</strong> <code>такси — оценка по карте без пробок, ⚠️ — прикидка по расстоянию; в часы пик 8–10 и 17–19 дольше, точное время — в Didi</code></p>
+<div class="callout callout-info">
+<p class="callout-title"><strong>Метро у дома: Wuning Road, линия 13</strong> — 540 м, ~7 мин пешком</p>
+<p>В сторону центра без пересадок, остановок от Wuning Road:</p>
+<ul>
+<li><strong>4 — Natural History Museum:</strong> Музей естественной истории</li>
+<li><strong>5 — West Nanjing Road:</strong> HKRI Taikoo Hui, Starbucks Reserve</li>
+<li><strong>6 — Huaihai Middle Road:</strong> TX Huaihai, French Concession</li>
+<li><strong>7 — Xintiandi:</strong> Синьтяньди</li>
+<li><strong>10 — Shibo Avenue:</strong> Greenhouse Garden, сад Shenyuan</li>
+</ul>
+</div>
+<p><em>Места</em></p>
+<table>
+<thead>
+<tr>
+<th>Место</th>
+<th>Такси</th>
+<th>Что там</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Набережная Сучжоу</strong>, мост <strong>Wuning Rd</strong></td>
+<td>пешком ~10 мин ⚠️</td>
+<td>прогулка у реки; вечером на мосту подсветка и водяной экран</td>
+</tr>
+<tr>
+<td><strong>M50</strong>, ТЦ <strong>1000 Trees</strong></td>
+<td>≈ 5–10 мин</td>
+<td>арт-квартал; ТЦ-«гора» с 1 км набережной и парком → <a href="#север-хункоу-северный-бунд-путо">Север: Хункоу, Северный Бунд, Путо</a></td>
+</tr>
+<tr>
+<td><strong>Храм Нефритового Будды</strong></td>
+<td>≈ 5–10 мин ⚠️</td>
+<td>20 ¥, тише Цзинъаня → <a href="#север-хункоу-северный-бунд-путо">Север: Хункоу, Северный Бунд, Путо</a></td>
+</tr>
+<tr>
+<td><strong>Храм Цзинъань</strong></td>
+<td>≈ 10 мин</td>
+<td>→ <a href="#цзинъань">Цзинъань</a></td>
+</tr>
+<tr>
+<td><strong>Музей естественной истории</strong></td>
+<td>≈ 10 мин</td>
+<td>или метро 13 → <a href="#цзинъань">Цзинъань</a></td>
+</tr>
+<tr>
+<td><strong>Fotografiska</strong>, Guangfu Rd</td>
+<td>≈ 10 мин</td>
+<td>фотомузей у Сучжоу → <a href="#север-хункоу-северный-бунд-путо">Север: Хункоу, Северный Бунд, Путо</a></td>
+</tr>
+<tr>
+<td><strong>Wukang Road</strong>, <strong>Anfu Road</strong></td>
+<td>≈ 10–15 мин</td>
+<td>→ <a href="#french-concession-и-хуайхай-роуд">French Concession и Хуайхай-роуд</a></td>
+</tr>
+</tbody>
+</table>
+<p><em>Для ребёнка</em></p>
+<table>
+<thead>
+<tr>
+<th>Место</th>
+<th>Такси</th>
+<th>Что там</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mini Mars</strong>, 428 Jiangning Rd</td>
+<td>≈ 5–10 мин</td>
+<td>игровая → <a href="#цзинъань">Цзинъань</a></td>
+</tr>
+<tr>
+<td><strong>Парк скульптур Цзинъань</strong></td>
+<td>≈ 10 мин</td>
+<td>у Музея естественной истории, ровные дорожки → <a href="#цзинъань">Цзинъань</a></td>
+</tr>
+<tr>
+<td><strong>PoPome</strong>, ТЦ <strong>Global Harbor</strong></td>
+<td>≈ 10–15 мин ⚠️</td>
+<td>двухэтажная игровая, в дождь → <a href="#север-хункоу-северный-бунд-путо">Север: Хункоу, Северный Бунд, Путо</a></td>
+</tr>
+<tr>
+<td><strong>Capyland</strong>, Wuyi Rd</td>
+<td>≈ 15 мин ⚠️</td>
+<td>кафе с живыми капибарами → <a href="#запад-и-юг-чаннин-миньхан">Запад и юг: Чаннин, Миньхан</a></td>
+</tr>
+</tbody>
+</table>
+<p><em>Еда и покупки</em></p>
+<table>
+<thead>
+<tr>
+<th>Место</th>
+<th>Такси</th>
+<th>Что там</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>RAW</strong>, <strong>Mamatata</strong>, <strong>Fat Cow</strong>, <strong>Sloopy Gin</strong></td>
+<td>≈ 5 мин</td>
+<td>Yanping Rd: стейки, грузинская, бургеры, пекарня → <a href="#цзинъань">Цзинъань</a></td>
+</tr>
+<tr>
+<td><strong>SOYFISH</strong>, 189 Changshou Rd</td>
+<td>≈ 5–10 мин</td>
+<td>суши, та же улица → <a href="#север-хункоу-северный-бунд-путо">Север: Хункоу, Северный Бунд, Путо</a></td>
+</tr>
+<tr>
+<td><strong>KOSMOS</strong>, 819 Shaanxi North Rd</td>
+<td>≈ 10 мин ⚠️</td>
+<td>русская и славянская кухня → <a href="#цзинъань">Цзинъань</a></td>
+</tr>
+<tr>
+<td><strong>Classique</strong>, 1124 Beijing West Rd</td>
+<td>≈ 10–15 мин ⚠️</td>
+<td>французский безлимитный буфет → <a href="#цзинъань">Цзинъань</a></td>
+</tr>
+<tr>
+<td><strong>Global Harbor</strong></td>
+<td>≈ 10–15 мин ⚠️</td>
+<td>ТЦ 400+ магазинов → <a href="#торговые-центры">Торговые центры</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="жильё-на-03011001--ещё-не-забронировано">Жильё на 03.01–10.01 — ещё не забронировано</h2>
+<div class="callout callout-info">
+<p class="callout-title"><strong>7 ночей, вс 03.01 – вс 10.01</strong> ⚠️</p>
+<p>1–3 января праздники — бронировать заранее, с бесплатной отменой<br />
+10.01 вылет 17:00 из Пудуна: выезд до 12:00, поздний выезд почти не нужен. До аэропорта из Цзиньцяо ≈ 30–35 мин, из FC ≈ 50–70 мин</p>
+</div>
+<p><strong>Топ-3 на 16.12.2026</strong> <code>Trip.com, 7 ночей 03.01–10.01, 2 взрослых + ребёнок 1 год, ребёнок бесплатно; цены без завтрака, в скобках — с 2 завтраками</code></p>
+<table>
+<thead>
+<tr>
+<th>Вариант</th>
+<th>7 ночей</th>
+<th>Отмена</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sincere Changfeng, люкс 65–70 м²</td>
+<td>564 € (673 €)</td>
+<td>до 16:00 03.01</td>
+</tr>
+<tr>
+<td>Citadines Yan'an West, студия 55 м²</td>
+<td>587 € (685 €)</td>
+<td>до 18:00 03.01</td>
+</tr>
+<tr>
+<td>Citadines Yan'an West, люкс 75–85 м²</td>
+<td>671 € (769 €)</td>
+<td>до 18:00 03.01</td>
+</tr>
+<tr>
+<td>Citadines Changshou, наш сьют 70–75 м²</td>
+<td>872 € с 1 завтраком (915 €)</td>
+<td>до 18:00 03.01</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>У всех — бесплатная отмена до дня заезда; у части тарифов оплата не раньше 31.12. Бюджет на это жильё был 637–899 € → <a href="#стоимость-поездки-факт-и-прогноз">Стоимость поездки: факт и прогноз</a></li>
+</ul>
+<ol>
+<li><strong>Sincere Residence Changfeng</strong> <code>上海协信莎玛长风服务式公寓</code> — самый дешёвый · <a href="https://ru.trip.com/hotels/detail/?hotelId=22767851">Trip.com</a><ul>
+<li><strong>Люкс Делюкс, 1 спальня, queen 1,8 м, 65–70 м²</strong> · No.2, Lane 388, Daduhe Rd, Путо, Чанфэн, ≈ 9 км до центра. Метро Changfeng Park <code>линия 15</code> 220 м</li>
+<li>Рядом парк Чанфэн, океанариум Changfeng Ocean World <code>440 м</code>, LEGOLAND Discovery Centre, ТЦ; в отеле детская игровая площадка</li>
+<li>9,3 <code>4 259</code>, русские отзывы почти все 10: «двухкомнатная квартира», кухня, стиральная машина с сушкой, ежедневная уборка, «с маленьким ребёнком упростило жизнь»</li>
+<li>⚠️ Район нетуристический, «очень далеко от центра» <code>03.2026</code>, такси до центра 20–30 мин; до Пудуна 10.01 — ≈ 1 ч</li>
+</ul>
+</li>
+<li><strong>Citadines Yan'an West Road</strong> <code>上海馨乐庭延安西路公寓酒店</code> — ближе всех к FC · <a href="https://ru.trip.com/hotels/detail/?hotelId=387009">Trip.com</a><ul>
+<li><strong>Студия «Премьер» 55 м²</strong> — на нижней границе площади; <strong>люкс 1 спальня 75–85 м²</strong> — на 84 € дороже · 1066 Yan'an West Rd, Чаннин: Columbia Circle 430 м, Wukang Road 1,7 км, храм Цзинъань 2 км. Метро Jiangsu Road (2, 11) — 1 км</li>
+<li>✅ Стиральная машина с сушкой; в люксе кухня с плитой, в студии мини-кухня; ванна, фитнес, ресторан. ❌ Бассейна и детской комнаты нет</li>
+<li>9,3 <code>4 592</code>. ⚠️ Эстакада под окнами — «шумно днём и ночью»; «отель уставший» — 11 из 100 отзывов. Просить высокий этаж во двор</li>
+</ul>
+</li>
+</ol>
+<p><strong>Остаться в Green Court или Citadines Changshou</strong> <code>Trip.com, 16.12.2026; такси — оценка по карте ⚠️</code></p>
+<table>
+<thead>
+<tr>
+<th>Вариант</th>
+<th>7 ночей</th>
+<th>Переезд 03.01 · аэропорт 10.01</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Остаться в Citadines Changshou</td>
+<td>872 € с 1 завтраком</td>
+<td>нет · ≈ 50–70 мин</td>
+</tr>
+<tr>
+<td>Вернуться в Green Court</td>
+<td>885 €</td>
+<td>≈ 40–50 мин · ≈ 30–35 мин</td>
+</tr>
+<tr>
+<td>Для сравнения: Sincere Changfeng</td>
+<td>564 €</td>
+<td>≈ 15 мин · ≈ 60–80 мин</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Бюджет жилья</strong> (лимит 3 000 €): с Citadines — 2 528 €, с Green Court — 2 541 €, с Sincere — 2 220 €. Все варианты в лимите</li>
+</ul>
+<ol>
+<li><strong>Остаться в Citadines Changshou</strong> → <a href="#наше-жильё-citadines-changshou-road-27120301">Наше жильё: Citadines Changshou Road, 27.12–03.01</a> · <a href="https://ru.trip.com/hotels/detail/?hotelId=114774256">Trip.com</a><ul>
+<li>Номер: тот же сьют 70–75 м² с видом на реку — 872 € с 1 завтраком, тарифа без завтрака нет; Представительский люкс 70 м², queen — 775 € без завтрака, но это переселение в другой номер; номер 55–60 м² — с 2 односпальными кроватями по 1,2 м ❌. Бронь — отдельная на Trip.com, у стойки попросить оставить тот же номер</li>
+<li>✅ Без переезда: не терять полдня с чемоданами 03.01. Две недели в Пуси: Цзинъань, French Concession, Сучжоу, Музей естественной истории рядом; метро 13 напрямую до Синьтяньди и Экспо</li>
+<li>❌ Ремонт в части отеля до 31.12.2027; отопление ⚠️ — сначала проверить в первую неделю. 10.01 до Пудуна ≈ 50–70 мин: на рейс 17:00 выезжать ≈ 13:00</li>
+<li>❌ Дороже Sincere на 308 € за сопоставимую площадь</li>
+</ul>
+</li>
+<li><strong>Вернуться в Green Court</strong> → <a href="#наше-жильё-green-court-premier-jinqiao-202712">Наше жильё: Green Court Premier Jinqiao, 20–27.12</a> · <a href="https://ru.trip.com/hotels/detail/?hotelId=878914">Trip.com</a><ul>
+<li>Номер: Люкс с одной спальней 70–80 м², queen — <strong>885 €</strong>, бесплатная отмена до 18:00 03.01; Семейный люкс с диваном-кроватью 70–80 м² — от 1 119 €. На Booking на 03–10.01 мест нет, на соседние даты ≈ 125 € за ночь</li>
+<li>✅ Знакомое место: бассейн, детская площадка, Times Grocery, кухня и стиральная машина, Mini Mars в 5 мин. <strong>10.01 до аэропорта ≈ 30–35 мин</strong> — спокойный последний день</li>
+<li>❌ Второй переезд через весь город 03.01 ≈ 40–50 мин. Пудун — Museum East, Музей науки, океанариум — уже будет в первую неделю; до Пуси каждый раз 35–50 мин такси из 6 часов в день. Снова залог 1 000 ¥</li>
+<li>Имеет смысл, если сафари или Пудун не успеем в первую неделю или захочется тихо отдохнуть перед вылетом</li>
+</ul>
+</li>
+</ol>
+<p><strong>Не в топе</strong></p>
+<ul>
+<li><strong>Riverdale Residence Pudong</strong> — Луцзяцзуй, 600 Laoshan Rd, метро Century Avenue 630 м, 92 м² — 756 € <code>18.11.2026</code>; стиральная машина, кухня; 9,2 — <a href="https://ru.trip.com/hotels/detail/?hotelId=134392942">Trip.com</a></li>
+<li><strong>Green Court Diamond</strong> — 400 м от нашего Green Court, 95 м², ≈ 633 €, залог 500 ¥; ❌ нет бассейна, «запах несвежий», стройка, долго возвращали депозит <code>2024</code> — <a href="https://www.trip.com/hotels/detail/?hotelId=5256218">Trip.com</a></li>
+<li><strong>base PUSAN</strong> — Экспо, 71–77 м², ≈ 511–538 €; ❌ слабый напор воды, плохая звукоизоляция; Duplex 82 м² — с лестницей</li>
+<li><strong>Citadines Xujiahui</strong> — ❌ студия 33 м², ≈ 514 € <code>05.11.2026</code></li>
+<li><strong>Primus Residence Hongqiao</strong> <code>上海虹桥绿地铂瑞公寓</code> — ❌ Цинпу, ≈ 18 км от центра, 80 м², ≈ 937 €; путали депозит 800 ¥ <code>10.2026</code></li>
+<li><strong>Не проверены:</strong> Somerset Pudong Riverside <code>Ascott, набережная Пудуна, студия с кухней, 9,2</code> · Lanson Place Jin Qiao <code>Цзиньцяо</code></li>
+<li>❌ <strong>Riverdale Residence Xintiandi</strong> — до 68 м², здание 2007 года, «запах сырости», стройка под окнами</li>
+<li>❌ <strong>CitiGO HOUSE Senlan</strong> — северо-восток Пудуна, кровати 1,5 м, плесень в ванной, ремонт за стеной</li>
+<li>❌ <strong>Suju Zhoupu Wanda</strong> — до 68 м², ≈ 22 км от центра</li>
+<li>❌ <strong>iNestin Xinjinqiao Road</strong> — лофт с лестницей</li>
+<li>❌ <strong>Ascott</strong> Huaihai Road и Hengshan, <strong>IFC Residence</strong> — ≈ 1 400–2 633 €, дороже лимита</li>
+</ul>
+<h2 id="как-выбирать-жильё">Как выбирать жильё</h2>
+<div class="callout callout-info">
+<p class="callout-title"><strong>Правила бронирования</strong></p>
+</div>
+<ol>
+<li>Лицензия на приём иностранцев <code>правила объекта</code></li>
+<li><strong>Предоплата онлайн</strong> — в отеле ничего не доплачивать; <strong>оплата в отеле</strong> — платформа замораживает сумму как залог, в отеле платите полностью, залог вернут после выезда по курсу дня возврата</li>
+<li>Платить в EUR</li>
+<li>На Trip.com пометка <strong>«Без окон»</strong> (无窗) — номер без окна; название категории окно не гарантирует <code>может выходить в коридор</code> — <a href="https://www.instagram.com/p/DfpHBfdtOe-/">tinni_tinni_</a></li>
+<li>Опираться на отзывы иностранцев</li>
+<li>Смотреть размер депозита</li>
+<li>Queen/king, от 55 м² <code>решение 18.11.2026</code></li>
+<li>FC или тихий район рядом, метро в 5–10 мин, с лифтами</li>
+<li>Бесплатная отмена, особенно на Новый год</li>
+</ol>
+<p><strong>Какое жильё подходит</strong></p>
+<ul>
+<li>✅ <strong>Сервисные апартаменты</strong> (Citadines, Ascott, Somerset, Fraser) — гостиничная лицензия, <strong>регистрируют иностранцев сами</strong>; кухня и стиральная машина</li>
+<li>⚠️ <strong>Квартиры в ЖК</strong> (Yopark и похожие) — дешевле, но регистрация самим или через хозяина за 24 ч. Письменно уточнять до брони</li>
+<li>⚠️ Экспат-комплексы (Racquet Club и подобные) — в основном от месяца</li>
+</ul>
+<h1 id="город-по-районам">Город по районам</h1>
+<h2 id="обязательно">Обязательно</h2>
+<div class="callout callout-info">
+<p class="callout-title"><strong>Главные места и выходные</strong></p>
+<p>Подробности — в районах. «Неделя» — из какого жилья ближе: Green Court 20–27.12, Citadines 27.12–03.01</p>
+</div>
+<table>
+<thead>
+<tr>
+<th>Место</th>
+<th>Выходной</th>
+<th>Неделя</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Океанариум, Луцзяцзуй</td>
+<td>без выходных, 9:00–18:00</td>
+<td>Green Court</td>
+</tr>
+<tr>
+<td>Смотровая Duoyun Books, Shanghai Tower 52 эт.</td>
+<td>без выходных, 7:00–19:00</td>
+<td>Green Court</td>
+</tr>
+<tr>
+<td>Shanghai Museum East, Пудун</td>
+<td>вторник</td>
+<td>Green Court</td>
+</tr>
+<tr>
+<td>Музей естественной истории, Цзинъань</td>
+<td>вторник, слот заранее</td>
+<td>Citadines</td>
+</tr>
+<tr>
+<td>Сафари-парк, Пудун</td>
+<td>без выходных, 9:00–16:30, день по погоде</td>
+<td>Green Court</td>
+</tr>
+<tr>
+<td>Магнитики с фото, Wukang Rd</td>
+<td>без выходных</td>
+<td>Citadines</td>
+</tr>
+<tr>
+<td>Библиотека Zikawei, Сюйцзяхуэй</td>
+<td>понедельник</td>
+<td>Citadines</td>
+</tr>
+<tr>
+<td>Adidas Originals, Anfu Rd</td>
+<td>без выходных</td>
+<td>Citadines</td>
+</tr>
+<tr>
+<td>肉肉大米, котлеты</td>
+<td>сеть</td>
+<td>любая</td>
+</tr>
+<tr>
+<td>Моти 芳芳手作麻糍, Сюйхуэй или Хункоу</td>
+<td>не указан</td>
+<td>любая</td>
+</tr>
+<tr>
+<td>I'm snack, Синьтяньди / Сюйцзяхуэй / Wujiang Rd</td>
+<td>не указан</td>
+<td>любая</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Пн закрыты:</strong> сад Юйюань, Музей науки и технологий, Shanghai Greenhouse Garden, China Art Museum, MAM, Power Station of Art, West Bund Museum, библиотека Zikawei, Shanghai Library East <code>1–3 этажи — с 13:30</code>, NEOBIO Family Park ⚠️, Рождественская ярмарка Bund Source <code>пн и вт, до 27.12</code></li>
+<li><strong>Вт закрыты:</strong> Музей естественной истории, Shanghai Museum East</li>
+<li><strong>Бронь через WeChat:</strong> Музей естественной истории, Музей науки <code>и для бесплатного ребёнка</code>, China Art Museum, LV The Louis, MELAND <code>за день</code>, Duoyun <code>если людно</code> — без WeChat не попасть ⚠️ → <a href="#чек-лист-до-вылета">Чек-лист до вылета</a></li>
+<li><strong>1.01 (пт) — праздник:</strong> музеи открыты, Музей естественной истории до 20:00; 1–3.01 толпы</li>
+<li><strong>Ср закрыт:</strong> Urban Planning Exhibition Center · <strong>без выходных:</strong> MAP <code>с 16.12</code></li>
+<li>
+<p>Выходные и 1–3 января — толпы</p>
+</li>
+<li>
+<p><strong>Парки для прогулок:</strong> Xujiahui Park, Fuxing Park, Xiangyang Park, парк скульптур Цзинъань, Zhongshan Park, Century Park</p>
+</li>
+</ul>
+<h2 id="бунд-и-нанкинская-улица">Бунд и Нанкинская улица</h2>
+<p><strong>Достопримечательности</strong></p>
+<ul>
+<li><strong>Набережная Bund</strong></li>
+<li><strong>Nanjing Road</strong></li>
+<li><strong>Рождественская ярмарка, Bund Source</strong> — 30 ¥ онлайн, 40 ¥ на входе · ✅ · до 27.12<ul>
+<li>25.11–27.12, угол Beijing East Rd и Yuanmingyuan Rd <code>北京东路与圆明园路交叉口·外滩源</code>. Билеты — мини-программа SmartShanghai в WeChat — <a href="https://www.instagram.com/p/DfrLGPkMTzI/">dianaasiana</a></li>
+<li><strong>Часы ярмарки:</strong> ср–пт 15:00–22:00, сб–вс 12:00–22:00, <strong>пн–вт закрыто</strong> — <a href="https://hao.cnyes.com/post/218717">cnyes</a></li>
+<li><strong>Снег</strong> <code>искусственный, каждые 30 мин</code> — с первого часа после открытия: ср–пт с 16:00, сб–вс с 13:00</li>
+<li><strong>Санта:</strong> сб–вс 13:00–18:00; 25.12 (пт) и 26.12 (сб) — 16:00–20:00</li>
+<li>45+ домиков, карусель, огни, глинтвейн, горячий шоколад, колбаски, подарки ручной работы; в 2026 добавили часть с катком — <a href="https://www.smartshanghai.com/articles/activities/shanghai-christmas-markets-2026">SmartShanghai</a></li>
+</ul>
+</li>
+<li><strong>Паром Bund ↔ Луцзяцзуй</strong> (东金线) — 2 ¥, ребёнок до 1,3 м или до 6 лет бесплатно · ✅ · только днём, до ~18:15–18:30 · ~10 мин, каждые 15 мин, только пешеходы<ul>
+<li><strong>С Бунда:</strong> причал <strong>金陵东路渡口</strong> (East Jinling Road), 141 Zhongshan East No.2 Rd <code>中山东二路141号</code> — середина Бунда, у пересечения с Jinling East Rd; от метро East Nanjing Road (2/10) ~10 мин пешком на юг по набережной — <a href="https://www.trip.com/guide/attraction/huangpu-river-cruise.html">Trip.com</a>, <a href="https://cmp.whlyj.sh.gov.cn/CMPEN/trf_init.ac?type=2">правительство Шанхая</a></li>
+<li><strong>С Луцзяцзуя:</strong> причал <strong>东昌路渡口</strong> (Dongchang Road), 3510 Binjiang Ave <code>滨江大道3510号</code>, на набережной южнее Восточной жемчужины ⚠️ <code>путь от метро Lujiazui — Amap</code></li>
+<li><strong>Часы:</strong> с Бунда 7:15–18:30, с Пудуна 7:15–18:15. <strong>Вечером</strong> — линия 东复线 Dongchang Rd ↔ <strong>复兴东路渡口</strong> (1 East Fuxing Rd, у Юйюаня), до 21:00 — <a href="https://english.shanghai.gov.cn/en-Transportation/20250910/65267b72530645bdacc119d56380d363.html">правительство Шанхая</a>, <a href="https://citiesinsider.com/country/china/shanghai/public-ferries/zh">Cities Insider</a></li>
+<li><strong>Оплата:</strong> Alipay, наличные, транспортная карта; с 10.2026 на обоих причалах автомат TICKETS+ — билет иностранной картой за минуту — <a href="https://www.shobserver.cn/sgh/detail?id=4084040">Shanghai Observer</a> · в праздники линию могут закрывать</li>
+</ul>
+</li>
+<li><strong>Bund Sightseeing Tunnel</strong> (外滩观光隧道) — 50 ¥ в одну сторону, 70 ¥ туда-обратно · малыш до 1 м или до 3 лет — бесплатно с взрослым · хватит одной поездки<ul>
+<li>Вагончик под рекой со световым шоу, 2,5–5 мин. Билет в одну сторону — только на стороне Пуси: ехать с Бунда в Луцзяцзуй, обратно — паром <code>только до ~18:15</code></li>
+<li><strong>Часы:</strong> ежедневно 9:00–22:30, в ноябре–декабре и январе тоже ✅ <code>график 2025, в отдельные дни закрывают раньше</code> — <a href="https://www.dahepiao.com/lvyounews1/20250626518341.html">Dahepiao</a> — <a href="https://www.trip.com/t/urlH4GbpRP2">Trip.com</a>, <a href="https://www.waug.com/en/activities/170125">Waug</a>, <a href="https://www.dahepiao.com/lvyounews1/20250626518341.html">大河票务</a></li>
+<li><strong>Цены:</strong> взрослый 50 ¥ в одну сторону, 70 ¥ туда-обратно; льготный (дети, пожилые) 25 / 35 ¥; онлайн на Trip.com ~6,5 € · очередь — от нескольких минут до 10+, fast pass нет — <a href="https://touch.piao.qunar.com/touch/detail_555017412.html">Qunar</a>, <a href="https://www.pelago.com/zh/activity/po0acr2s5-china-shanghai-bund-sightseeing-tunnel-ticket-shanghai/">Pelago</a>, <a href="https://www.eastchinatrip.com/?p=124519">East China Trip</a></li>
+<li><strong>Комбо:</strong> туда-обратно + «Космический музей» (太空秘境体验馆) — 105 ¥ взрослый, 70 ¥ льготный; в одну сторону + Восточная жемчужина (2-й шар) + круиз — 238 ¥ · на кассе Пуси есть и комбо с Oriental Pearl — <a href="https://www.instagram.com/p/DgKXHxKzHeX/">dubovickaya</a></li>
+<li><strong>Пуси:</strong> вход у площади Чэнь И, касса B1, 349 Zhongshan East 1st Rd, у East Nanjing Rd · метро East Nanjing Road, линия 2</li>
+<li><strong>Пудун:</strong> выход к западу от Oriental Pearl, у океанариума; касса B1, 2789 Binjiang Ave · метро Lujiazui</li>
+<li></li>
+</ul>
+</li>
+</ul>
+<p><strong>Для детей</strong></p>
+<p><em>Детские магазины</em></p>
+<ul>
+<li><strong>Bund Finance Center (BFC)</strong> — Fine Little Home; Read &amp; Social: детские книги на английском, игрушки Муми-троллей ⚠️ <code>данные гида 12.2025</code> — <a href="https://shanghaimamas.org/shanghai-guide-to-childrens-stores/">Shanghai Mamas</a></li>
+</ul>
+<p><strong>Книжные магазины</strong> <code>часы — Amap</code></p>
+<p><em>Улица Фучжоу</em> (福州路) <code>«книжная улица», три магазина рядом, 5–10 мин от Бунда · метро East Nanjing Rd (2, 10)</code></p>
+<ul>
+<li><strong>Foreign Language Bookstore</strong> (上海外文书店) — с 1950 года, красный кирпич, 4 этажа, 50–60 тыс. книг на 35 языках; 4 этаж — манга, аниме-сувениры · 390 Fuzhou Rd <code>福州路390号</code> — <a href="https://www.instagram.com/p/DgCuSiTq4LN/">jennaisblonde</a>, <a href="https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html">правительство Шанхая</a></li>
+<li><strong>Shanghai Book City</strong> (上海书城) — 7 этажей, обновлён в 2023, фасад-стопка книг светится вечером · 465 Fuzhou Rd <code>福州路465号</code> — <a href="https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html">правительство Шанхая</a></li>
+<li><strong>Baixin Books</strong> (百新书店) — с 1912, после реконструкции 2024: книги, канцелярия, выставки, кафе, пластинки · 620 Fuzhou Rd <code>福州路620号</code> — <a href="https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html">правительство Шанхая</a></li>
+</ul>
+<p><strong>Еда</strong></p>
+<p><em>Завтраки, выпечка, сладости</em></p>
+<ul>
+<li><strong>Papito Pancakes</strong> (可丽饼) — крепы сладкие и несладкие · 340 East Nanjing Rd <code>南京东路340号</code> · 9:00–22:00 — <a href="https://www.instagram.com/p/DegL-ngtocz/">pelkhan</a></li>
+</ul>
+<p><em>Обеды и ужины</em></p>
+<ul>
+<li><strong>四季民福</strong> (Peking Chamber) — утка по-пекински  · <code>虹口区吴淞路130号</code>, 3 этаж, до 22:30 — <a href="https://www.instagram.com/p/DfF7UicKLQD/">arina.fits</a></li>
+<li><strong>高老九重庆火锅</strong> (Gao Lao Jiu) — чунцинский хот-пот: необычные закуски, огромные напитки, фрукты, безлимитное мороженое, хвалят лягушек ⚠️ <code>бульон острый — ребёнку 清汤 или томатный</code> · 399 Jiujiang Rd, Huasheng Building, 2 этаж <code>上海市黄浦区九江路399号华盛大厦2楼</code> · сеть — <a href="https://www.instagram.com/p/Df7d1z3xD6x/">yanslvv.cn</a></li>
+<li><strong>Wagas</strong> и пекарня <strong>Baker &amp; Spice</strong> — западная еда ~100–130 ¥, ребёнку понравилась паста с курицей · Jiujiang Rd 288 — <a href="https://www.instagram.com/p/DeWcfESzYGT/">nataly_shanghai</a>, <a href="https://www.instagram.com/p/Dfv427sxjES/">korotych.ksenia</a></li>
+<li><strong>東盛炭烤自助料理</strong> (Dongsheng, <code>东盛自助料理</code>) — <strong>безлимит</strong>: шведский стол, мясо жарят сами на углях. Ангус, лосось, тигровые креветки, пельмени, шоколадный фонтан, мороженое · обед 129 ¥, ужин 139 ¥ · напитки входят <code>так у alena_muteva и в отзыве 11.12; в старых отзывах — отдельно</code> · хорошая вытяжка, одежда едой не пахнет · не больше 2 ч · искать по иероглифам <code>с малышом — к открытию в 16:30, гриль горячий</code><ul>
+<li>Нанкинская: ТЦ Mosaic (悦荟广场), 353 East Nanjing Rd, <strong>5 этаж</strong>, L5-501B/501C/502 <code>上海市黄浦区南京东路353号悦荟广场5楼 L5-501B、501C、502号</code> · метро East Nanjing Road, выход 2 · пн–чт 11:00–14:30, 17:00–22:00 · пт 10:30–14:30, 16:30–22:00 · сб–вс 10:30–22:30 · 7/10 у блогера, в отзыве 11.12 «объелись до отвала» — <a href="https://www.instagram.com/p/DgKUUvCNVjL/">alena_muteva</a>, <a href="https://surl.amap.com/swcQ5I1aIs">Amap</a></li>
+<li>Чжанцзян, Пудун: Changtai Plaza, A10, 2 этаж, 2901 Jinke Rd <code>金科路2901号长泰广场A10座2层</code> · метро Jinke Rd (2), выход 4, ~330 м · 11:00–14:30, 16:30–22:00 · очередь до 2 ч</li>
+<li>Хуайхай: 755 Huaihai Middle Rd, 5 этаж ⚠️ <code>данные 2022</code> <a href="https://www.instagram.com/p/DgKUUvCNVjL/">alena_muteva</a></li>
+</ul>
+</li>
+<li><strong>WEI AI Buffet</strong> (味爱自助百汇, 宏伊国际广场店) — <strong>безлимит</strong> 2 ч: лосось, суши, мясо для личного хот-пота, закуски, десерты, напитки. 149 ¥ (~20 €), дети 1,2–1,4 м — 80 ¥, <strong>до 1,2 м бесплатно</strong>. Депозит 100 ¥ — могут удержать, если много недоесть · Hongyi International Plaza, 299 East Nanjing Rd, после эскалатора · осенью был закрыт, <strong>снова открыт с 29.11.2026</strong> ⚠️ <code>цены 07.2026</code> — <a href="https://www.instagram.com/p/Da8O48bMUlM/">haihai_shanghai</a></li>
+<li><strong>Sushiro</strong> (寿司郎) — суши на ленте, тарелка от 10 ¥, чек до ~100 ¥ на человека · <strong>Shimao Festival City</strong>, 829 East Nanjing Rd, L1 · очереди по несколько часов — брать номер онлайн заранее — <a href="https://www.huxiu.com/article/4816689.html">Huxiu</a>, <a href="https://m.winshang.com/news743263.html">Winshang</a></li>
+</ul>
+<h2 id="народная-площадь">Народная площадь</h2>
+<p><strong>Достопримечательности</strong></p>
+<ul>
+<li><strong>Парк Яньчжун</strong> (延中绿地, Yanzhong Green Land) — «центральный парк» Шанхая: цепочка зелёных скверов вдоль эстакады Yan'an Middle Rd между Народной площадью, Хуайхай-роуд и Синьтяньди, ~23 га, пруды с карпами, тихо, без аттракционов · бесплатно, открыт круглосуточно</li>
+</ul>
+<p><strong>Еда</strong></p>
+<p><em>Обеды и ужины</em></p>
+<ul>
+<li><strong>No. 3 Warehouse</strong> (3号仓库) — креативная китайская кухня, необычный интерьер, десерты-«ёжики», утка с дыней, фуа-гра и икрой, ~50 € на двоих · ТЦ New World City, 4 этаж, 2-68 West Nanjing Rd — <a href="https://www.instagram.com/p/DfKjzWthWkf/">vasya.talks</a>, <a href="https://www.instagram.com/p/DdUEreAqUU2/">baglaeva_adisa</a></li>
+<li><strong>京云华</strong> — утка по-пекински, 9F-12 — <a href="https://www.instagram.com/p/DdVn1bPRajA/">janettv__</a></li>
+<li><strong>Jia Jia Tang Bao</strong> (佳家汤包) — сяолунбао с тонким тестом с 1986 года, хвалят с крабом; очередь быстрая · 127 Huanghe Rd <code>黄河路127号</code> <code>переехали на 50 м со старого адреса 90 Huanghe Rd</code> — <a href="https://www.threads.com/@vbkvnk/post/DfsCltHkT8g">vbkvnk</a>, <a href="https://www.smartshanghai.com/venue/22056/jia_jia_tang_bao_Huanghe_lu">SmartShanghai</a>, <a href="https://nz.trip.com/restaurant/china/shanghai/detail/Jia%20Jia%20Tang%20Bao%20(Huang%20He%20Road)-11144394">Trip.com</a> ✅</li>
+<li><strong>Yang's Dumplings</strong> (小杨生煎) — сеть, жареные булочки 生煎 с бульоном и хрустящим дном · напротив Jia Jia, 97 Huanghe Rd <code>黄河路97号</code>; ещё 54–60 Wujiang Rd, Цзинъань, и другие — <a href="https://www.threads.com/@vbkvnk/post/DfsCltHkT8g">vbkvnk</a>, <a href="https://www.smartshanghai.com/listings/dumplings">SmartShanghai</a></li>
+<li><strong>Lailai Xiaolong</strong> (乔艾莱莱小笼) — сяолунбао, Bib Gourmand, огромные порции. Заказать: 蟹粉鲜肉小笼 <code>с крабом</code>, 纯鲜肉小笼 <code>со свининой</code>, 蟹粉虾仁大馄饨 <code>вонтоны с креветкой</code> · 40–70 ¥ (5–9 €) · 506 Tianjin Rd <code>天津路506号</code> · только наличные, днём перерыв на час, в пик — общий стол ✅ — <a href="https://www.instagram.com/p/DeV6ZOcmJPE/">tati_nechvolod</a></li>
+<li><strong>Gaga</strong> — напитки, боулы, салаты, западная еда  · ТЦ Raffles City, L1 — <a href="https://www.instagram.com/p/Dfv427sxjES/">korotych.ksenia</a></li>
+<li><strong>SOYFISH</strong> (海瞬) — суши-бар, сет 6 роллов на двоих 178 ¥ · NX258, 258 West Nanjing Rd · пн–пт 11:00–14:30, 17:00–22:00, сб–вс 11:00–22:00 — <a href="https://www.instagram.com/p/Ddi65gPOUKj/">mikachova_anya</a>, <a href="https://www.instagram.com/p/DfrjgToREov/">elviravalkova</a></li>
+</ul>
+<h2 id="старый-город-юйюань">Старый город: Юйюань</h2>
+<p><strong>Достопримечательности</strong></p>
+<ul>
+<li><strong>Power Station of Art</strong> (上海当代艺术博物馆) — музей современного искусства в бывшей электростанции на набережной, южнее Старого города; внутри книжный Dododo · 11:00–19:00, вход до 18:00, пн выходной, в праздники открыт · сейчас: первая большая выставка архитектора Лю Цзякуня (Притцкер 2025) «明月构想» и живопись Цзян Дахая «隐蔽的结构» ⚠️ <code>цены и даты окончания — мини-программа PSA</code> — <a href="https://www.sina.cn/media/2949488427">PSA в Weibo</a> · 678 Miaojiang Rd <code>黄浦区苗江路678号</code> · метро South Xizang Road (4/8), выход 2 — <a href="https://www.instagram.com/p/DgwPwqsGE0I/">my_shanghaidiary</a>, <a href="https://www.yicai.com/news/103049817.html">Yicai</a></li>
+<li><strong>Сад Юйюань + Храм городского бога</strong> — 30 ¥, ребёнок до 1,3 м или до 6 лет бесплатно ✅ · вт–вс 9:00–16:30, к 9:00, пн закрыт · фестиваль фонарей в 2026 начался только 26.01 — в нашу поездку его не будет ⚠️ — <a href="https://www.dahepiao.com/lvyounews1/20250208503561.html">Dahepiao</a>, <a href="https://m.sh.bendibao.com/news/303338.html">Бэньдибао</a> <code>вечером — только базар; спокойнее — сад Shenyuan, <a href="#пудун-цзиньцяо-century-park-экспо">Пудун: Цзиньцяо, Century Park, Экспо</a></code><ul>
+<li><strong>Храм городского бога</strong> (上海城隍庙, Chenghuang Miao) — действующий даосский храм XV века, «покровитель города», стоит вплотную к саду Юйюань; красные стены, залы с божествами, курят благовония · <strong>платный: ~10 ¥</strong>, отдельно от сада, на кассе у входа; улицы вокруг и базар — бесплатно · 8:30–16:30 · 249 Middle Fangbang Rd <code>方浜中路249号</code> — <a href="https://m.thepaper.cn/newsDetail_forward_32604073">The Paper</a>, <a href="https://m.sh.bendibao.com/news/293964.html">Бэньдибао</a>, <a href="https://www.travelofchina.com/city-god-temple-of-shanghai/">Travel of China</a></li>
+<li>Вход до 16:00, ~1 час. Чайный дом Huxinting (~300 ¥ на человека) — переплата. Внутри толпа, архитектура вокруг — бесплатно <code>метро 豫园</code> — <a href="https://www.instagram.com/p/De9th_AjARp/">leva_cheng</a>. Сувениры чуть в стороне в разы дешевле. Вечером с подсветкой красивее — <a href="https://www.youtube.com/watch?v=o3h_OZvSXkg">YouTube</a>, <a href="https://www.trvlogue.com/en/yu-garden-shanghai-tickets">TRVLOGUE</a></li>
+</ul>
+</li>
+</ul>
+<p><strong>Книжные магазины</strong> <code>часы — Amap</code></p>
+<ul>
+<li><strong>Dododo book</strong> (对对对书店) — круглые полки Matali Crasset, искусство, архитектура, дизайн · 678 Miaojiang Rd, 1 этаж — <a href="https://english.shanghai.gov.cn/en-BookstoresLibraries/20260422/c2ff0ece50d940838a35422c9629e311.html">правительство Шанхая</a></li>
+</ul>
+<p><strong>Еда</strong></p>
+<p><em>Завтраки, выпечка, сладости</em></p>
+<ul>
+<li><strong>Огромные моти</strong> — готовые или на заказ. Без названия, <strong>синяя вывеска</strong> · метро Yuyuan Garden, выход 3 → в арку и прямо по главной улице мимо лавок: слева пагоды, справа ларьки → в самом конце, на углу базара справа ⚠️ <code>адреса нет</code> — <a href="https://www.instagram.com/p/DeCjWKwNFsz/">tumanova_photo</a></li>
+</ul>
+<p><em>Обеды и ужины</em></p>
+<ul>
+<li><strong>Tan</strong> (坛) — сычуаньская кухня в историческом здании, Bib Gourmand. Заказать: 川坛尖椒鸡 <code>курица с перцем</code>, 沸腾鱼片 <code>острая рыба</code>, 红糖冰粉 <code>холодный десерт</code> <code>ребёнку — отдельное неострое</code> · 120–250 ¥ (16–34 €) · Songyunlou 106, 1–2 этаж, площадь у моста Цзюцюй <code>豫园商城</code> · +86 180 0170 9223 ✅ — <a href="https://www.instagram.com/p/DeV6ZOcmJPE/">tati_nechvolod</a></li>
+<li><strong>Camelccino by Sandyq</strong> — <strong>казахское кафе</strong> · 168 Dongmen Rd, 1 этаж <code>中国上海市黄浦区东门路168号1楼</code>, между Бундом и Старым городом — <a href="https://www.instagram.com/p/DfZb3CzOha5/">alena_muteva</a></li>
+</ul>
+<h2 id="луцзяцзуй-пудун">Луцзяцзуй, Пудун</h2>
+<p><strong>Достопримечательности</strong></p>
+<ul>
+<li><strong>Shanghai Ocean Aquarium (океанариум)</strong> (上海海洋水族馆) — обязательно · к открытию в 9:00<ul>
+<li><strong>Где:</strong> 1388 Lujiazui Ring Rd, 1 этаж <code>浦东新区陆家嘴环路1388号</code>, рядом с Восточной жемчужиной · метро Lujiazui (2) — <a href="https://www.trip.com/guide/attraction/shanghai-ocean-aquarium.html">Trip.com</a></li>
+<li><strong>Часы:</strong> ежедневно 9:00–18:00, касса и вход до 17:30; летом до 21:00 — <a href="https://gs.ctrip.com/html5/you/sight/2/18722.html">Ctrip</a>, <a href="https://www.kkday.com/en-id/product/36536-shanghai-ocean-aquarium-admission-tickets">KKday</a></li>
+<li><strong>Билеты:</strong> взрослый 160 ¥, ребёнок 1–1,4 м — 110 ¥, <strong>малыш до 1 м — бесплатно</strong>. Онлайн на Trip.com дешевле (~20 €), вход по QR и паспорту без очереди; на кассе при оплате Alipay — сбор ~9,6 ¥ — <a href="https://www.trvlogue.com/zh-Hant/shanghai-aquarium-baby-travel">TRVLOGUE</a>, <a href="https://www.trip.com/travel-guide/attraction/shanghai/shanghai-ocean-aquarium-80473/">Trip.com</a></li>
+<li><strong>Что внутри:</strong> 9 тематических зон на 3 этажах и в подвале, 450+ видов, 12 000+ животных; <strong>подводный туннель 155 м</strong>, пингвины, крокодилы, медузы, скаты, «Китайская зона» с рыбами Янцзы; есть трогательный бассейн и кормления <code>расписание — на табло у входа</code> ⚠️ · ~2 ч</li>
+<li><strong>Совет:</strong> в выходные в туннеле толпа — идти в будни к открытию — <a href="https://airial.travel/attractions/china/shanghai-ocean-aquarium-eGCejrNU">airial</a>, <a href="https://www.trvlogue.com/en/shanghai-aquarium-baby-travel">TRVLOGUE</a></li>
+</ul>
+</li>
+<li><strong>Смотровая: книжный Duoyun Books</strong> (朵云书院), Shanghai Tower, 52 этаж, 239 м — <strong>главная смотровая</strong>: вход по покупке напитка, американо 35 ¥ (≈5 €), вместо билета на 118 этаж · детская зона · 7:00–19:00, ежедневно · ясный день; вечером — огни реки<ul>
+<li><strong>Бронь:</strong> WeChat → мини-приложение 朵云佰朋+ → время, телефон, пол, паспорт, число сопровождающих → сохранить код. Если людей мало, пускают по паспорту без брони</li>
+<li><strong>Вход:</strong> западный вход №1 Shanghai Tower → направо → эскалатор на 2 этаж → лифт до 52 этажа. В книжном купить напиток → к окнам и на площадки 好望南角 <code>на реку</code> и 好望北角 <code>кафе C-Café</code> · <code>上海中心大厦，浦东新区银城中路501号，52层</code> — <a href="https://www.instagram.com/p/DgpvOuHB6tM/">haihai_shanghai</a></li>
+</ul>
+</li>
+<li><strong>Набережная Пудуна</strong> — бесплатно · вместе с океанариумом<ul>
+<li>Велодорожка Pudong Binjiang East Bund Cycling Route вдоль всей набережной, старт — метро Xiepu Road (14), выход 4. Прокатные велосипеды по QR без детского кресла <code>с малышом — пешком</code> — <a href="https://www.instagram.com/p/DgcZc7hyibx/">sveta.zhadambaeva</a></li>
+</ul>
+</li>
+<li><strong>Круглый пешеходный мост</strong> — вид на Восточную жемчужину</li>
+<li><strong>Парк у Восточной жемчужины</strong> (东方明珠公园) — тихий сад: пруд, деревянные мостки, камелии, поют птицы; <strong>фото с Жемчужиной сквозь деревья</strong>, людей почти нет · бесплатно ⚠️ · обойти башню справа в сторону набережной, напротив океанариума — совместить <code>в Amap: 东方明珠公园</code> — <a href="https://www.instagram.com/p/DXYhXmUCDdE/">tinaa_cos</a></li>
+<li><strong>Парк Lujiazui Central Green</strong> (陆家嘴中心绿地) — газоны и пруд среди небоскрёбов, тихо — <a href="https://www.instagram.com/p/DgJ00TZR35r/">zatoneckuchno</a></li>
+</ul>
+<p><strong>Для детей</strong></p>
+<ul>
+<li>Игровая зона в ТЦ Super Brand Mall</li>
+</ul>
+<h2 id="цзинъань">Цзинъань</h2>
+<p><strong>Достопримечательности</strong></p>
+<ul>
+<li><strong>Музей естественной истории</strong> — обязательно<ul>
+<li><code>北京西路510号 · Beijing West Rd 510</code> <code>в некоторых гидах ошибочно 500</code> · метро 13, Natural History Museum (自然博物馆), выход 1</li>
+<li>9:00–17:00, вход до 16:00, <strong>вторник выходной</strong> <code>с 03.2026, раньше был пн — <a href="https://www.thepaper.cn/newsDetail_forward_32574698">Пэнпай</a></code>, сб и праздники (1.01) до 20:00. 30 ¥, дети до 1,3 м или до 6 лет бесплатно. <strong>Слот — за 7 дней, с 9:30</strong>, в мини-программе WeChat 上海科技馆自然博物馆天文馆门票, по паспорту; ребёнку тоже нужен ✅ — <a href="https://weibo.com/2/detail/comos:nizpkcy9486486">Weibo</a>, <a href="https://www.thepaper.cn/newsDetail_forward_32574698">Пэнпай</a></li>
+<li>5 этажей: скелет кита над головой, тираннозавр в полный рост. <strong>Толпы к 10:00</strong> — к открытию — <a href="https://www.instagram.com/p/Dbav-15NdFP/">kristina_bychina</a></li>
+<li>Здание-раковина наутилуса. Зал динозавров с рычащими роботами <code>малыш может испугаться</code>, табло рождаемости и смертности в реальном времени, «мемный» лев-чучело, трёхэтажная стена рогов, панно из тысяч бабочек, стая птиц под куполом — <a href="https://www.instagram.com/p/DeoLtYvISz7/">mityabainazarov</a></li>
+<li>Вокруг <strong>парк скульптур Цзинъань</strong>: бесплатно, ровные дорожки ⚠️ <code>часы</code></li>
+<li><a href="https://www.nomadotravel.app/en/attractions/shanghai-natural-history-museum">Nomado</a></li>
+</ul>
+</li>
+<li><strong>Храм Цзинъань</strong> — 50 ¥, ежедневно 7:30–17:00 ✅ · <a href="https://www.trvlogue.com/zh-Hant/shanghai-jingan-temple-guide">TRVLOGUE</a> · внутри людно, снаружи бесплатно — <a href="https://www.instagram.com/p/De9th_AjARp/">leva_cheng</a></li>
+<li><strong>Starbucks Reserve Roastery</strong> (星巴克臻选上海烘焙工坊) — видно обжарку · <code>南京西路789号</code> · ✅ · будни — <a href="https://www.instagram.com/p/DdOkz6-yaMt/">patipaco</a></li>
+<li><strong>Louis Vuitton «The Louis»</strong> — бесплатная выставка Visionary Journeys в здании-корабле напротив Starbucks Reserve · 10:00–22:00, до середины 2027 · Amap: <code>LV路易威登(兴业太古汇专卖店)</code><ul>
+<li><strong>Регистрация</strong> в WeChat: <code>我的专属LV路易威登</code> → Visionary Journeys <code>非凡之旅</code> → <code>展览</code> → дата, данные → QR. В праздники обязательно — <a href="https://www.instagram.com/p/DeFSt0ARUdp/">adelya_711</a></li>
+<li>⚠️ WeChat у нас нет <code>пускают ли без регистрации в будни, или через знакомых</code></li>
+</ul>
+</li>
+</ul>
+<p><strong>Для детей</strong></p>
+<ul>
+<li><strong>Mini Mars</strong> (MINI MARS亲子会所) — сеть игровых «космос», 1–6 лет: сухие бассейны, горки, лазалки, сюжетные комнаты (супермаркет, аптека, клиника, салон красоты), <strong>Baby Zone до 2 лет</strong>, кафе для родителей · ~1,5–3 ч · по желанию<ul>
+<li>428 Jiangning Rd <code>江宁路428号</code> — 1 этаж Jing'an Sports Center (静安体育中心), у Wuding Rd ✅ — <a href="https://www.thatsmags.com/shanghai/post/26788/there-is-a-new-mini-mars-below-cages-and-it-is-huge">That's Shanghai</a> · <strong>~1,5 км от Citadines Changshou</strong></li>
+<li>Ещё: Цзиньцяо — ниже · Чаннин, 1900 Tianshan Rd · Цинпу, Panlong Tiandi</li>
+<li>~368 ¥ за дорогой пакет на Trip.com <code>на месте не дешевле — брать на кассе</code>; отзывы смешанные, жалоба на грязные шарики — <a href="https://www.smartshanghai.com/listings/kids-and-family/play_center/">SmartShanghai</a>, <a href="https://gs.ctrip.com/html5/you/sight/shanghai2/109566434.html">Ctrip</a>, <a href="https://www.instagram.com/p/DSxAOhWEWB5/">danielrhr</a></li>
+</ul>
+</li>
+<li>Игровая зона в Jing'an Kerry Centre</li>
+</ul>
+<p><em>Детские магазины</em></p>
+<ul>
+<li><strong>Jing'an Kerry Centre, 4 этаж</strong> — Motherswork (Le Toy Van, Jellycat, Plan Toys, Green Toys, Mustela), I-Lollipop, Mini a Ture, Petit Bateau, книжный BooCup · 1515 West Nanjing Rd ⚠️ <code>данные гида 12.2025</code> — <a href="https://shanghaimamas.org/shanghai-guide-to-childrens-stores/">Shanghai Mamas</a></li>
+<li><strong>Plaza 66, 4 этаж</strong> — Bonpoint, Baby Dior, Burberry, Fendi, Moncler; у Bonpoint уход с ароматом Fleur d'Oranger <code>ближе всего к Minois Paris</code> · 1266 West Nanjing Rd — <a href="https://shanghaimamas.org/shanghai-guide-to-childrens-stores/">Shanghai Mamas</a>, <a href="https://jingdaily.com/intels/2025-11/24/french-kids-label-bonpoint-marks-50-years-with-shanghai-pop-up">Jing Daily</a></li>
+<li><strong>Redzepi</strong> — подвальный шоурум 1000 м²: мебель, винтаж, игрушки Vilac, Jeujura, Rollis, CandyLab, Playforever <code>деревянные ретро-машинки — как Baghera</code> · B1, 1590 Kangding Rd <code>康定路1590号B1层</code>: офисное здание справа от China Everbright Bank, лифт на B1 · 9:00–18:00 ⚠️ <code>данные 2021</code> — <a href="https://www.smartshanghai.com/venue/13714/redzepi">SmartShanghai</a>, <a href="https://shanghaimamas.org/shanghai-guide-to-childrens-stores/">Shanghai Mamas</a></li>
+</ul>
+<p><strong>Еда</strong></p>
+<p><em>Завтраки, выпечка, сладости</em></p>
+<ul>
+<li><strong>Sloopy Gin</strong> — кафе-пекарня, пончики с джемом, бывает очередь · 425 Yanping Rd, 1 этаж, 104 <code>延平路425号1楼104号底商</code> — <a href="https://www.instagram.com/p/DfeoK5hx0Al/">svoi.shanghai</a></li>
+<li><strong>AMAM LonBakery Town</strong> — кондитерская «старый Лондон»: торты, пирожные, выпечка, мерч (кружки, плюшевая собака), красивая упаковка. Десерт ~20–30 ¥, в комментариях спорят, вкусно ли · Wujiang Rd 269, ТЦ Huangpuhui, 1 этаж, 105, у Taixing Rd <code>吴江路269号湟普汇商场1层105号</code>; ещё Синьтяньди, у UGG — <a href="https://www.threads.com/@yana.bernackaya/post/Df8EiC6DiG-">yana.bernackaya</a>, <a href="https://www.smartshanghai.com/venue/34349/amam_lonbakery_town_wujiang_lu">SmartShanghai</a></li>
+<li><strong>Butterful &amp; Creamorous</strong> (黄油与面包) — пекарня, флагман · 289–291 Wujiang Rd <code>吴江路289-291号</code> · метро West Nanjing Road · 12:00–22:00 — <a href="https://www.instagram.com/p/DdTBJWxu8bo/">dm.istomin_</a>, <a href="https://www.smartshanghai.com/venue/34350/butterful_creamorous_wujiang_lu">SmartShanghai</a></li>
+<li><strong>Bebacked</strong> — пекарня, очередь, пекут нон-стоп ⚠️ <code>вероятно, Bebaked — итальянская пекарня-кафе, точка на Yuyuan Rd 愚园路; адрес — Amap</code> — <a href="https://hedonisthk.blogspot.com/2026/04/bebaked-yuyuan-road-hottest-bakery-cafe-shanghai-china-amazing-dessert-unique-moutai-basque-cheesecake.html">hedonisthk</a></li>
+</ul>
+<p><em>Обеды и ужины</em></p>
+<ul>
+<li><strong>Classique</strong> (柯莱榭) — <strong>безлимит</strong>, французский шведский стол: 50+ блюд, морепродукты, мясо, утиное конфи, французские закуски и десерты. Обед от 93 ¥ (≈13 €), обед с 13 видами алкоголя ~138 ¥, ужин ~198–200 ¥, выбор богаче <code>цена для детей неизвестна</code> · обед 11:30–14:00, ужин 17:30–21:30 · 1124-2 Beijing West Rd, у Shaanxi North Rd <code>上海市静安区北京西路1124-2号</code> <code>≈1,5 км от Музея естественной истории</code> ⚠️ — <a href="https://www.instagram.com/p/Dgca97ntNAh/">alena_muteva</a></li>
+<li><strong>喜家德</strong> — пельмени Зубарева, сеть пельменных, с креветкой · Wujiang Rd 269 — <a href="https://www.instagram.com/p/DR6obWnDLJk/">leva_cheng</a>, <a href="https://www.threads.com/@vbkvnk/post/DfsCltHkT8g">vbkvnk</a></li>
+<li><strong>Blossom</strong> (瑰禧) — чаошаньская кухня, Bib Gourmand, группа звёздного Amazing Chinese Cuisine. Заказать: 卤猪脚 <code>свиная ножка</code>, 豆酱鲳鱼 <code>рыба в соевой пасте</code>, 潮汕卤鹅 <code>маринованный гусь</code> · 100–180 ¥ (14–24 €) · Plaza 66, 5 этаж, 1266 West Nanjing Rd <code>南京西路1266号5楼</code> · 11:00–14:00, 17:00–21:30 ✅ — <a href="https://www.instagram.com/p/DeV6ZOcmJPE/">tati_nechvolod</a></li>
+<li><strong>KOSMOS</strong> (东欧斯拉夫酒馆) — русская и славянская кухня: селёдка с чёрным хлебом, оливье, драники со сметаной · 819 North Shaanxi Rd <code>陕西北路819号</code> · 12:00–00:00 — <a href="https://www.instagram.com/p/DfeR7zwRWPF/">baglaeva_adisa</a>, <a href="https://www.instagram.com/kosmos_in_shanghai/">kosmos_in_shanghai</a></li>
+<li><strong>Mamatata</strong> — грузинский, хинкали, соусы · 98 Creative Park, корпус A, 101, 98 Yanping Rd <code>静安区延平路98号98创意园A幢101单元</code> ⚠️ <code>часы и цены — Instagram @mamatata.shanghai</code> — <a href="https://www.instagram.com/p/DgoygQeOP2X/">yanslvv.cn</a></li>
+<li><strong>RAW Eatery &amp; Wood Grill</strong> — стейки из южноамериканской говядины и морепродукты на угольной печи Josper, тартар из вагю, севиче; с 2016. ~200–400 ¥ на человека, ~40 мест — бронь, например DiningCity. С 17:30, идти к открытию · 2 этаж, 98 Yanping Rd <code>延平路98号2楼</code> · метро Jing'an Temple — <a href="https://www.threads.com/@aybekova_aida/post/Dfm1XfTiEkH">aybekova_aida</a>, <a href="https://rachelgouk.com/listings/raw-eatery-wood-grill/">Nomfluence</a>, <a href="https://www.timeoutshanghai.com/venue/Restaurants__Cafes-Western-Contemporary/Fusion/35478/Raw-Eatery-And-Wood-Grill.html">Time Out</a></li>
+<li><strong>Fat Cow</strong> — бургерная-дайнер, большие порции, хвалят молочные коктейли · 135 Yanping Rd <code>延平路135号</code> <code>единственный оставшийся из трёх</code> — <a href="https://www.threads.com/@vbkvnk/post/DfsCltHkT8g">vbkvnk</a>, <a href="https://www.smartshanghai.com/listings/all-you-can-eat/burger/">SmartShanghai</a></li>
+<li><strong>金犟</strong> — корейская уличная еда · Yuyuan Rd 280 — <a href="https://www.instagram.com/p/DZ0JLoqsQII/">alena_muteva</a></li>
+<li><strong>Simian Tai</strong> — хотпот, тайская кухня · Jing'an Kerry Centre, 3 этаж — <a href="https://www.instagram.com/p/DafOdjipUc6/">alena_muteva</a></li>
+<li><strong>呆板日式料理</strong> (Dai Ban) — суши, сашими, рисовые боулы · ТЦ CP Jing'an, 6 этаж, 8 Yuyuan Rd <code>静安寺街道愚园路8号(上海CP静安购物中心)</code> · 11:00–14:00, 17:00–21:00 — <a href="https://www.instagram.com/p/Dexwh0wI980/">lisavshanghae</a></li>
+<li><strong>Barbe à Papa</strong> — для детей: ролевая игровая, костюмы · ~155 ¥ · Joy City Jing'an — <a href="https://www.instagram.com/p/DV8OlKsCeRm/?img_index=1">chinatour.id</a></li>
+<li><strong>SOYFISH</strong> (海瞬) — суши-бар: роллы, мисо, боулы с лососем; сет 6 роллов на двоих 178 ¥ (торо, тигровая креветка, лосось с кунжутом, вагю с сыром, фуа-гра, ролл дня) · 439-6 Yuyuan Rd · пн–пт 11:00–14:30, 17:00–22:00, сб–вс 11:00–22:00 — <a href="https://www.instagram.com/p/Ddi65gPOUKj/">mikachova_anya</a>, <a href="https://www.instagram.com/p/DfrjgToREov/">elviravalkova</a><ul>
+<li>Ещё: NX258 — <a href="#народная-площадь">Народная площадь</a> · 189 Changshou Rd — <a href="#север-хункоу-северный-бунд-путо">Север: Хункоу, Северный Бунд, Путо</a></li>
+</ul>
+</li>
+<li><strong>肉肉大米</strong> (Rou Rou Da Mi) — <strong>обязательно</strong> · котлеты, как наши, с рисом · Jing'an Joy City, 166 Xizang North Rd <code>上海市静安区西藏北路166号静安大悦城</code> — <a href="https://www.instagram.com/p/Dd_dDNtSukY/">haihai_shanghai</a>, <a href="https://rachelgouk.com/?p=19407">Rachel Gouk</a></li>
+</ul>
+<h2 id="french-concession-и-хуайхай-роуд">French Concession и Хуайхай-роуд</h2>
+<p><strong>Достопримечательности</strong></p>
+<ul>
+<li><strong>Wukang Road, Anfu Road</strong> - туристические улицы, вторая улица служит зарождением китайской культуры стритстайла</li>
+<li><strong>Wukang Mansion</strong> (武康大楼) — дом-«утюг», главная фотолокация · <code>淮海中路1850号</code> · бесплатно, снаружи — <a href="https://www.instagram.com/p/DdOkz6-yaMt/">patipaco</a><ul>
+<li>В декабре — рождественский декор в кафе и у вилл, платаны — <a href="https://www.instagram.com/p/DeuE3DeJjmn/">skyewalkhangzhou</a></li>
+</ul>
+</li>
+<li><strong>Магнитики с фото</strong> — обязательно. Wukang Road Tourist Information Centre фотографирует и печатает магнит · 393 Wukang Rd <code>напротив Subdued</code>, прямо по Wukang Rd от дома Укан · 9:00–17:00, выходные и праздники до 20:30 · ~500 руб (~45 ¥) — <a href="https://www.instagram.com/p/Dcu9IRcBXji/">suhadawang</a>, dokolina <code>скриншот</code><br />
+<img alt="" loading="lazy" src="img/wukang_magnet_1.jpg" width="250" /> <img alt="" loading="lazy" src="img/wukang_magnet_2.jpg" width="250" /></li>
+<li><strong>HAUS NOWHERE</strong> — пространство Gentle Monster: роботизированная «такса», кафе Nudake, Tamburins, галерея на 2 этаже · 798–812 Huaihai Middle Rd — <a href="https://www.instagram.com/p/Dd69iUnPM2n/">arischenka.m</a></li>
+<li><strong>TX Huaihai</strong> (TX淮海) — ТЦ-арт-пространство: 7-метровый Лего-человечек, LEGO, где собирают свою игрушку ⚠️ <code>инсталляция временная, ноябрь 2026</code> · 523 Huaihai Middle Rd <code>黄浦区淮海中路523号</code> · ~11:00–22:00, лучше вечером · там же Pane, BLACKHEAD, MUVA — <a href="https://www.instagram.com/p/Df1zZWYtZhK/">medvedveter</a>, <a href="https://www.instagram.com/p/Dgj9JN4IKng/">annimo.one</a>, <a href="https://www.travelofchina.com/tx-huaihai-shanghai-guide/">Travel of China</a></li>
+</ul>
+<p><strong>Для детей</strong></p>
+<ul>
+<li>Игровая зона в ТЦ IAPM</li>
+</ul>
+<p><em>Детские магазины</em></p>
+<ul>
+<li><strong>Modern Littles</strong> — куклы Oli &amp; Carol, деревянные звери Holzteiger, Mushie · шоурум The Attic, 228 Anfu Rd, корпус 6, 3 этаж <code>安福路228号6幢3层</code>, по записи; или мини-программа WeChat ⚠️ — <a href="https://shanghaimamas.org/shanghai-guide-to-childrens-stores/">Shanghai Mamas</a>, <a href="https://www.smartshanghai.com/venue/26326/the_attic_anfu_lu">SmartShanghai</a></li>
+<li><strong>Chloe Chen</strong> — бутик для девочек, игрушки: калейдоскопы, деревянные, музыкальные инструменты · Ferguson Lane ⚠️ <code>номер дома — Amap</code> — <a href="https://shanghaimamas.org/shanghai-guide-to-childrens-stores/">Shanghai Mamas</a></li>
+</ul>
+<p><strong>Книжные магазины</strong> <code>часы — Amap</code></p>
+<ul>
+<li><strong>Film Books</strong> (FILM电影时光书店) — испанская вилла с тройной аркой, фототочка, 600+ книг о кино · 322 Anfu Rd, 1 этаж <code>здание Adidas Originals</code> — <a href="https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html">правительство Шанхая</a></li>
+<li><strong>Dayin Bookmall</strong> (大隐书局) — в здании Wukang, тёплый свет, дерево · 1834-1 Huaihai Middle Rd, напротив дома-музея Сун Цинлин — <a href="https://english.shanghai.gov.cn/en-BookstoresLibraries/20260420/da9ac2dc36624c5ba3de7a93d17c1498.html">правительство Шанхая</a></li>
+<li><strong>Sinan Books</strong> (思南书局) — 517 Fuxing Middle Rd, у Sinan Mansions · 10:00–21:30 ⚠️ <code>данные 2020</code>; поэтический книжный сети — в бывшей русской церкви на Gaolan Rd ⚠️ — <a href="https://www.smartshanghai.com/venue/15360/sinan_books_fuxing_zhong_lu">SmartShanghai</a></li>
+</ul>
+<p><strong>Еда</strong></p>
+<p><em>Завтраки, выпечка, сладости</em></p>
+<ul>
+<li><strong>Money Shops</strong> — сеть, европейский завтрак до 17:00, бенедикт с лососем · Yongkang Rd 75 — <a href="https://www.instagram.com/p/DUZkfzgCLd6/?img_index=1">hannaabond</a></li>
+<li><strong>Apoli Itabakery</strong> — пекарня в стиле «Гарри Поттера», у «нью-йоркского» дома — <a href="https://www.instagram.com/reel/DbphxfkNIFj/?srtk=MTYyaTZ4MmxkbGM5eQ==">inst</a></li>
+<li><strong>Papito Pancakes</strong> (可丽饼) — крепы сладкие и несладкие, хорошо на поздний завтрак · 1035 Changle Rd <code>长乐路1035号</code> · 8:00–22:00 — <a href="https://www.instagram.com/p/DegL-ngtocz/">pelkhan</a><ul>
+<li>Ещё: 340 East Nanjing Rd — <a href="#бунд-и-нанкинская-улица">Бунд и Нанкинская улица</a> · Xingfuli — <a href="#запад-и-юг-чаннин-миньхан">Запад и юг: Чаннин, Миньхан</a> · ТЦ Huanyuhui, L128 <code>中海环宇荟L128</code> · 11:00–23:50 ⚠️ <code>какой ТЦ — Amap</code> · аутлет Bicester Village <code>上海比斯特购物村</code> · 10:00–21:30</li>
+</ul>
+</li>
+<li><strong>FINE Pancake &amp; Canteen</strong> — «лучшие панкейки в Шанхае», маленькое кафе · 192 Wulumuqi Middle Rd, у Wuyuan Rd <code>乌鲁木齐中路192号</code> · 8:00–21:00 ⚠️ <code>адрес Fine Cafe &amp; Canteen по Time Out — проверить в Amap</code> — <a href="https://www.instagram.com/p/DgJ00TZR35r/">zatoneckuchno</a>, <a href="https://www.timeoutshanghai.com/venue/Restaurants-Cafes/47049/Fine-Cafe--Canteen-.html">Time Out</a></li>
+</ul>
+<p><em>Кофе и чай</em></p>
+<ul>
+<li><strong>ALOHA COFFEE</strong> — кофе-лапша · Xiangyang South Rd</li>
+<li><strong>CUBIC 3 × Mahlkönig</strong> (三立方丨Mahlkönig Dirty专门店) — кофейня «грязного» кофе (dirty: эспрессо на холодное молоко), стакан охлаждают до −86 °C; к печенью дарят жестяную банку · 58 Yongkang Rd, Сюйхуэй <code>上海市徐汇区永康路58号</code> · на картах ищется плохо — в Amap вбивать <strong>三立方咖啡</strong> — <a href="https://www.instagram.com/p/DYzJkNOKFns/">agarsh</a></li>
+<li><strong>13 de Marzo</strong> — кофе с мишкой на стаканчике · Anfu Rd 322 <code>кофе так себе — ради фото</code>; рядом пространство с огромными мишками — <a href="https://www.instagram.com/p/DdOkz6-yaMt/">patipaco</a></li>
+<li><strong>LA COUR Brunch &amp; Bistro</strong> (La Cour Bar &amp; Cafe) — живая альпака Сяоци в зале до 20:00, покормить — 10 ¥; официанты глухонемые, говорят жестами · Changle Rd ⚠️ <code>номер дома — Amap по LA COUR 长乐路</code> — <a href="https://www.instagram.com/p/DfuXeSlIXqA/">vasya.talks</a>, <a href="https://lepetitjournal.com/shanghai/actualites/shanghai-des-alpagas-dans-les-cafes-453996">Le Petit Journal</a></li>
+<li><strong>兔月屋</strong> — кафе с кроликами · Changle Village</li>
+<li><strong>Matcha Wang</strong> — матча с барашками и пандами · ТЦ HAI550, Huaihai Middle Rd 550</li>
+</ul>
+<p><em>Обеды и ужины</em></p>
+<ul>
+<li><strong>味香斋</strong> (Wei Xiang Zhai) — Человек паук и Зендея лапша 麻酱面 с кунжутно-арахисовым соусом, Bib Gourmand; очередь почти всегда — приходить утром ⚠️ <code>雁荡路14号, Yandang Rd 14, у Fuxing Park</code> — <a href="https://www.threads.com/@vbkvnk/post/DfsCltHkT8g">vbkvnk</a></li>
+<li><strong>老白本帮面</strong> — по соседству, без очередей: лапша с кунжутным соусом, суп с лапшой, огромная свиная отбивная; лапша от 5 ¥ · 42 Yandang Rd <code>黄浦区雁荡路42号</code> — <a href="https://www.threads.com/@vbkvnk/post/DfsCltHkT8g">vbkvnk</a></li>
+<li><strong>Lan Xin</strong> (兰心餐厅) — шанхайская домашняя кухня, Bib Gourmand, маленький зал, очередь. Заказать: 红烧肉 <code>тушёная свинина</code>, 酱鸭 <code>утка в соусе</code>, 糖醋黄鱼 <code>кисло-сладкая рыба</code> · 60–110 ¥ (8–15 €) · 130 Jinxian Rd <code>进贤路130号</code> · карты не берут ✅ — <a href="https://www.instagram.com/p/DeV6ZOcmJPE/">tati_nechvolod</a></li>
+<li><strong>Chun</strong> (春) — шанхайская домашняя кухня, Bib Gourmand, через дом от Lan Xin. Заказать: 油爆河虾 <code>речные креветки</code>, 田螺塞肉 <code>улитки с мясом</code>, 响油鳝糊 <code>угорь</code> · 60–120 ¥ (8–16 €) · 124 Jinxian Rd <code>进贤路124号</code> · 9:30–14:30, 16:00–21:00 · только наличные ✅ — <a href="https://www.instagram.com/p/DeV6ZOcmJPE/">tati_nechvolod</a></li>
+<li><strong>Alimentari</strong> — сеть итальянских кафе-гастрономов: паста, пицца, бранчи · Alimentari Grande, 20 Donghu Rd <code>东湖路20号</code>, 8:30–00:00; Mulino <code>пекарня</code> — 241 Maoming North Rd; Grill — 358 Kangding Rd, Цзинъань — <a href="https://www.instagram.com/p/DdWSgHNuiqg/">iamalena.ch</a>, <a href="https://www.citynewsservice.cn/service/png5p8kv">City News Service</a>, <a href="https://www.smartshanghai.com/listings/all/?chain=alimentari">SmartShanghai</a></li>
+<li><strong>Bella Napoli</strong> — итальянская · Changle Rd 946</li>
+<li><strong>TABANI</strong> — русская кухня: борщ, драники, блины, гречка; владельцы говорят по-русски · 191 Hengshan Rd, Yongping Lane <code>衡山路191号</code> · метро Hengshan Road (1) — <a href="https://www.threads.com/@vbkvnk/post/DfsCltHkT8g">vbkvnk</a>, <a href="https://www.smartshanghai.com/venue/34151/tabani">SmartShanghai</a></li>
+</ul>
+<h2 id="синьтяньди-и-тяньцзыфан">Синьтяньди и Тяньцзыфан</h2>
+<p><strong>Достопримечательности</strong></p>
+<div class="callout callout-note">
+<p class="callout-title">Все три — кварталы <strong>шикумэней</strong> (石库门): старые шанхайские дома из серого кирпича с каменными воротами вдоль переулков. 10–15 мин на такси друг от друга — одной прогулкой</p>
+</div>
+<ul>
+<li><strong>Синьтяньди</strong> (新天地) — бесплатно · ✅ · днём<ul>
+<li>Отреставрированный квартал шикумэней — пешеходная зона: рестораны, кафе, бутики, галереи. Днём не толпа. Рядом ТЦ Xintiandi Style и Shanghai Xintiandi Plaza, озеро Тайпинцяо</li>
+</ul>
+</li>
+<li><strong>Улица Тайцан</strong> (太仓路, Taicang Rd) — тихая, фонари, террасы, рестораны · бесплатно · вечер <code>с малышом — ранний вечер, до 19:00</code> — <a href="https://www.instagram.com/p/Dc06ASzsWYH/">olgazuii</a><ul>
+<li>Тихая улица у Синьтяньди</li>
+</ul>
+</li>
+<li><strong>Тяньцзыфан</strong> (田子坊) — бесплатно · узко · до 10:00<ul>
+<li>Живой квартал шикумэней: узкие переулки, сувенирные лавки, крошечные кафе, мастерские. Настоящий, но очень туристический; переулки тесные и людные. Лучше в будни с утра. Здесь чайный Blan Bunny → <a href="#магазины-по-районам">Магазины по районам</a></li>
+</ul>
+</li>
+</ul>
+<p><strong>Еда</strong></p>
+<p><em>Завтраки, выпечка, сладости</em></p>
+<ul>
+<li><strong>Holy Bagel</strong> — сеть нью-йоркских бейглов с 2022 года, 8+ кафе: бейгл 14–22 ¥, сэндвичи, совет — с прошутто и сыром · Xintiandi Galleria, Xingfuli — <a href="https://www.threads.com/@vbkvnk/post/DfsCltHkT8g">vbkvnk</a>, <a href="https://rachelgouk.com/?p=22296">Nomfluence</a></li>
+<li><strong>Verie</strong> — кондитерская · Xintiandi Fashion Phase 2</li>
+</ul>
+<p><em>Кофе и чай</em></p>
+<ul>
+<li><strong>Tea Stone</strong> — традиционный чай</li>
+</ul>
+<p><em>Обеды и ужины</em></p>
+<ul>
+<li><strong>Haidilao Da Pai Dang</strong> (海底捞大排档) — хот-пот-«рынок»: 11 прилавков, 200+ продуктов, живые морепродукты, мясо режут при тебе; берёшь сам на 4-ярусную тележку, тарелки по цвету — своя цена, морепродукты в основном ~15 ¥ за тарелку, ~100 ¥ на человека, на ~20% дешевле обычного Haidilao; десерты и снеки бесплатно, на выходе мороженое · 2000 м², 450 мест, очереди · 4 этаж ТЦ Jin Yulan Plaza, 1 Dapu Rd <code>黄浦区打浦路1号金玉兰广场4楼</code> ⚠️ <code>вероятно, это место из видео lizademm: она дала адрес 830 East Nanjing Rd, но там обычный Haidilao, дорого</code> — <a href="https://www.instagram.com/p/DfO-cn7uIdQ/">lizademm</a>, <a href="https://tidenews.com.cn/video.html?id=3332983">潮新闻</a>, <a href="https://finance.sina.cn/2026-06-24/detail-inientua3053466.d.html">新浪</a>, <a href="https://global.hk01.com/旅游/60352355/首家海底捞大排档登陆罗湖-海鲜牛肉新鲜现切-220-款食材任选">HK01</a></li>
+<li><strong>Rong Cuisine</strong> (荣小馆) — кухня Тайчжоу, морепродукты, Bib Gourmand, младший бренд Xin Rong Ji, «для семей». Заказать: 沙蒜豆面 <code>лапша с морепродуктами</code>, 脆炸乳鸽 <code>голубь</code>, 原味仔排 <code>рёбрышки</code> · 150–220 ¥ (20–30 €) · 128 Taicang Rd, 1–2 этаж <code>太仓路128号</code> · бронь только кабинетов ✅ — <a href="https://www.instagram.com/p/DeV6ZOcmJPE/">tati_nechvolod</a></li>
+<li><strong>Polux</strong> — французское бистро Поля Пере, Bib Gourmand: луковый суп, тартар, яйца бенедикт · 120–200 ¥ (16–27 €) · Xintiandi Beili, дом 5, 181 Taicang Rd · 10:00–22:00, можно на завтрак · бронь желательна ✅ — <a href="https://www.instagram.com/p/DeV6ZOcmJPE/">tati_nechvolod</a></li>
+<li><strong>DOPASTTA</strong> (帕萨朵手工意面) — паста ручной работы, сеть, добавка бесплатно, ~70–100 ¥ · Xintiandi Plaza B1, 32 <code>淮海中路333号新天地广场B1层32室</code>; Сюйцзяхуэй <code>天钥桥路333号腾飞大厦1层</code>; Цзинъань <code>胶州路669-1号</code> — <a href="https://www.instagram.com/p/Dd69iUnPM2n/">arischenka.m</a>, <a href="https://www.instagram.com/p/DfM4FeKOm_u/">alexrostov.pro</a></li>
+</ul>
+<h2 id="сюйцзяхуэй-и-west-bund">Сюйцзяхуэй и West Bund</h2>
+<p><strong>Достопримечательности</strong></p>
+<ul>
+<li><strong>Библиотека Zikawei Library</strong> (徐家汇书院) — обязательно · бесплатно · ✅, детская читальная зона, тепло · пн закрыто<ul>
+<li>Новое здание среди исторических · 158 Caoxi North Rd <code>徐汇区漕溪北路158号</code> · метро Xujiahui (1, 9, 11), выход 3 · вт–вс 9:00–21:00, вход до 20:30, без брони ✅ <code>9:00–17:00 — старые данные 2023</code> — <a href="https://www.citynewsservice.cn/service/gno8x4mp">City News Service</a>, <a href="https://www.instagram.com/p/DfrCujCo6Z4/">gabril_irina</a>, <a href="https://www.shine.cn/news/metro/2301014632">Shine</a>, <a href="https://www.meet-in-shanghai.net/en/guide/xujiahui-origin-city-walk-424594/">Meet in Shanghai</a>, <a href="https://www.instagram.com/p/Dge6C1ARaAi/">sveta.zhadambaeva</a></li>
+</ul>
+</li>
+<li><strong>Шанхайский ботанический сад</strong> (上海植物园, Shanghai Botanical Garden) — большой городской ботсад, 82 га, 3 500+ видов растений · <strong>вход в сад бесплатный</strong>, оранжереи — отдельный билет ⚠️ <code>~40 ¥ — проверить</code> · 3–4 ч · последний вход обычно в 16:30<ul>
+<li><strong>Оранжереи</strong> (展览温室), ~6 000 м², тепло — для холодного дня. Оранжерея 1: тропический лес и «комнатный сад», бромелии, ароидные, бегонии. Оранжерея 2: 4 зала — необычные цветы, суккуленты, <strong>хищные растения</strong>, редкие тропические. Ещё сад пенджинга (китайские бонсай) и орхидеи — <a href="https://english.shanghai.gov.cn/en-CityTour/20260112/465e45e8caaa43a192ce95925ba15c92.html">english.shanghai.gov.cn</a>, <a href="https://m.thepaper.cn/baijiahao_19884142">The Paper</a></li>
+<li>1111 Longwu Rd, Сюйхуэй <code>徐汇区龙吴路1111号</code> · метро Shilong Road (3) · рядом храм Лунхуа · не путать с <strong>Shanghai Greenhouse Garden</strong> на Экспо → <a href="#пудун-цзиньцяо-century-park-экспо">Пудун: Цзиньцяо, Century Park, Экспо</a> — <a href="https://www.trip.com/travel-guide/attraction/shanghai/shanghai-botanical-garden-75612?poiType=3">Trip.com</a>, <a href="https://ltl-shanghai.com/shanghai-botanical-garden/">LTL</a>, <a href="https://citiesinsider.com/country/china/shanghai/parks-and-green-spaces/en">Cities Insider</a></li>
+</ul>
+</li>
+<li><strong>West Bund</strong> </li>
+<li><strong>Храм Лунхуа</strong> (龙华寺, Longhua Temple) — самый старый и большой храмовый комплекс Шанхая, пагода (только снаружи), медный колокол 3+ т · 10 ¥ ⚠️ <code>где-то пишут — бесплатно</code> · 7:10–16:30, лучше утром · 2853 Longhua Rd <code>徐汇区龙华路2853号</code> · метро Longcao Rd (3) или Longhua (11, 12). 31.12 21:00–02:00 — новогодний удар в колокол, 120 ¥ <code>поздно и толпы</code> — <a href="https://www.instagram.com/p/Dc06ASzsWYH/">olgazuii</a>, <a href="https://govt.chinadaily.com.cn/s/201712/05/WS5b78449c498e855160e8ce36/longhua-temple.html">China Daily</a>, <a href="https://www.travelchinaguide.com/attraction/shanghai/longhua.htm">Travel China Guide</a></li>
+</ul>
+<p><strong>Для детей</strong></p>
+<ul>
+<li><strong>Time Park</strong> (超时空TimePark运动潮玩乐园) <code>для детей постарше, зоны для малышей нет</code> — батуты с поролоновой ямой, скалодром, лазертаг, автоматы · 200 ¥ со взрослого без ограничения времени · Xuhui Vanke Mall, напротив Peet's Coffee, 9191 Humin Rd · метро Shanghai South Railway Station, выход 8, 420 м · далеко — <a href="https://www.instagram.com/p/DgovezyvAE4/"><em>unfiltered_china</em></a></li>
+</ul>
+<p><em>Детские магазины</em></p>
+<ul>
+<li><strong>Grand Gateway 66, 4 этаж</strong> — <strong>Fine Little Home</strong> (мебель, декор, игрушки: OYOY, Mathy by Bols, Plan Toys, Jellycat), <strong>Moulin Roty</strong> (французские деревянные и мягкие игрушки, куклы, пледы), Bonpoint, Petit Bateau, Reima · 1 Hongqiao Rd <code>虹桥路1号</code> ⚠️ <code>данные гида 12.2025</code> — <a href="https://shanghaimamas.org/shanghai-guide-to-childrens-stores/">Shanghai Mamas</a></li>
+<li><strong>Bloom and Root</strong> — европейский мультибренд детской одежды 0–16 лет, первый в Китае · Neo Young 6, L4, 932 Hengshan Rd — <a href="https://english.shanghai.gov.cn/en-FirstStores/20260602/fedf06e0e111466196c2e21db050fc85.html">правительство Шанхая</a>, <a href="https://english.shanghai.gov.cn/en-ShoppingCenters/20260518/a206c9bd589042b79d2e8feade770dd2.html">о ТЦ</a></li>
+<li><strong>Balabala × Hello Kitty</strong> (巴拉巴拉) — крупнейший детский бренд одежды в Китае; тематический магазин Hello Kitty: одежда-коллаборации, IP-товары, интерактивные зоны, тема меняется раз в 3–6 мес. ⚠️ <code>к декабрю тема может смениться</code> · 2121 Longteng Ave <code>龙腾大道2121号</code>, рядом West Bund Dream Center · с 23.09.2026 — <a href="https://m.winshang.com/news742416.html">Winshang</a>, <a href="https://news.sina.cn/minsheng/2026-09-30/detail-initqvcf5760566.d.html?vt=4">Sina</a></li>
+</ul>
+<p><strong>Еда</strong></p>
+<p><em>Завтраки, выпечка, сладости</em></p>
+<ul>
+<li><strong>芳芳手作麻糍</strong> (Fangfang) — <strong>обязательно попробовать</strong> · моти ручной работы, например дуриан-манго (榴莲芒果麻糍) — <a href="https://www.instagram.com/p/DZ4lO2XOgHG/">alena_muteva</a>, <a href="https://www.instagram.com/p/DcEEno1Ns1E/">amimakhsut</a><ul>
+<li><strong>1. Сюйхуэй</strong> <code>ближе к центру</code>: ТЦ Chuangyi MIX, 2 этаж, 219-1, 897 Luoxiu Rd <code>上海市徐汇区罗秀路897号 2楼</code> — <a href="https://surl.amap.com/71zbzkWEgna">Amap</a></li>
+<li><strong>2. Хункоу:</strong> ТЦ Bailian Quyang (百联曲阳购物中心), 2 этаж <code>上海市虹口区百联曲阳购物中心2楼</code></li>
+</ul>
+</li>
+<li><strong>YIPAI</strong> (依派) — десерты в виде фруктов и каштанов, шоколад, мороженое-ягоды, джелато, есть зал · ONE ITC, восточный вход, у 花厨 <code>徐汇区 ONE ITC东门 天平路花厨隔壁</code> — <a href="https://www.instagram.com/p/DgXUNMEOl1y/">sasha.in.asia</a></li>
+<li><strong>I'm snack</strong> (I'M SNACK?, логотип — знак вопроса) — <strong>обязательно</strong> · снеки, сухофрукты, орехи, китайские сладости, съедобные подарки · Xintiandi Style II, Huaihai Middle Rd 245 · Grand Gateway 66, North Tower, 1 этаж, №175 <code>徐汇区港汇恒隆广场北座一层175号店铺</code> — <a href="https://www.instagram.com/p/DgsGZvZP9Li/">sasha.in.asia</a>, <a href="https://c.m.163.com/news/a/L65CIAP80514B5UQ.html">163.com</a> ✅<ul>
+<li>Ещё магазин с 07.2026: пешеходная улица <strong>Wujiang Rd</strong> (吴江路步行街), Цзинъань, у метро West Nanjing Road ⚠️ <code>номер дома — Amap: I'M SNACK 吴江路</code> — <a href="https://i.ifeng.com/c/8xF1oRUqskk">ifeng</a></li>
+</ul>
+</li>
+</ul>
+<p><em>Обеды и ужины</em></p>
+<ul>
+<li><strong>Ren He Guan</strong> (人和馆) — шанхайская кухня, интерьер 1930-х, живая музыка, 1 звезда Michelin, «для семей». Заказать: 红烧肉 <code>тушёная свинина, порция 27 ¥</code>, 蟹粉捞饭 <code>рис с крабом</code>, 熏鱼 <code>копчёная рыба</code>, 酒酿圆子 <code>десерт</code>. Часто полно — к открытию · 407 Zhaojiabang Rd <code>徐汇区肇嘉浜路407号</code> · 11:00–14:00, 17:00–21:30, в выходные вечером с 16:30 — <a href="https://www.threads.com/@vbkvnk/post/DfsCltHkT8g">vbkvnk</a>, <a href="https://guide.michelin.com/sg/zh_CN/shanghai-municipality/shanghai/restaurant/ren-he-guan-zhaojiabang-road">Michelin</a>, <a href="https://www.smartshanghai.com/venue/19171/ren_he_guan_zhaojiabang_lu">SmartShanghai</a> ✅</li>
+<li><strong>肉肉大米</strong> (Rou Rou Da Mi) — <strong>обязательно</strong> · <strong>котлеты, как наши</strong>, с рисом · Metro City, B1-28, 1111 Zhaojiabang Rd <code>上海市徐汇区肇嘉浜路1111号美罗城B1层</code> — <a href="https://www.instagram.com/p/Dd_dDNtSukY/">haihai_shanghai</a>, <a href="https://rachelgouk.com/?p=19407">Rachel Gouk</a><ul>
+<li>Ещё: Jing'an Joy City — <a href="#цзинъань">Цзинъань</a> · TODTOWN — <a href="#запад-и-юг-чаннин-миньхан">Запад и юг: Чаннин, Миньхан</a></li>
+</ul>
+</li>
+</ul>
+<h2 id="пудун-цзиньцяо-century-park-экспо">Пудун: Цзиньцяо, Century Park, Экспо</h2>
+<p><code>20–27.12 живём здесь — Green Court в Цзиньцяо</code></p>
+<p><strong>Достопримечательности</strong></p>
+<ul>
+<li><strong>Wild Animal Park (сафари-парк)</strong> — <strong>обязательно</strong>, день выбрать по погоде: сухой и не холодный, 3–4 ч под открытым небом<ul>
+<li>Пудун, ~1 ч на машине <code>метро 16 — 1,5–2 ч, не подходит</code>. <strong>Декабрь–январь: 9:00–16:30</strong>, без выходных. С 01.03.2026 взрослый <strong>190 ¥</strong> <code>было 165</code>, ребёнок до 6 лет или до 1,3 м — бесплатно ✅ — <a href="https://www.shwzoo.com/index.do?newsDetail=&amp;id=4821">официальный сайт</a></li>
+<li><strong>VIP-автобус — онлайн заранее</strong> вместе с входом: у входа только комбо «лодка + автобус» вдвое дороже, кассу внутри ищут 30–40 мин — <a href="https://www.instagram.com/p/DcISEoMoNvX/">nastya.aleshina</a>. Фраза для сотрудника → <a href="#китайские-слова">Китайские слова</a></li>
+<li>Бесплатный автобус — раз в 30 мин, у животных ~15 с. Платный (50 или 100 ¥) — с кормлением травоядных и хищников, брать его — <a href="https://www.instagram.com/p/Dcnny99jdXK/?img_index=1">polinaloginovaa</a>, <a href="https://www.youtube.com/watch?v=nCXbShyNIts">YouTube</a></li>
+<li><strong>Сафари → большие панды → красные панды</strong> <code>их можно кормить</code> — <a href="https://www.instagram.com/reel/DWqFizwD_ns/">lenacheprakova</a>. Лемуры садятся на колени, малыши панд, капибары, кенгуру, гепарды — <a href="https://www.instagram.com/p/DfE0lbqAOyt/">inga_gatiyatullina</a></li>
+<li>С утра. Еды внутри много, есть McDonald's — <a href="https://www.nomadotravel.app/en/attractions/shanghai-wild-animal-park">Nomado</a></li>
+</ul>
+</li>
+<li><strong>Shanghai Museum East</strong> (上海博物馆东馆) — обязательно, <strong>идём именно сюда</strong>, в старое здание на Народной площади — нет · <strong>бесплатно, без брони</strong>, по паспорту · вт закрыто<ul>
+<li>Новое здание, 2024, втрое больше старого: 5 этажей, 20 залов. Древнее китайское искусство: бронза, скульптура, живопись, каллиграфия, печати, керамика, нефрит, монеты; 10 главных «национальных сокровищ». Быстрый осмотр ~2,5 ч; подняться наверх — красивый вид</li>
+<li><strong>Детям:</strong> 3 этаж, «Дворец исследования древних цивилизаций» (古代文明探索宫) — бесплатно, QR через Alipay на месте, подводная археология с роботом-экскурсоводом ⚠️ <code>для школьников</code></li>
+<li>10:00–18:00, вход до 17:00, вт закрыто, <strong>1.01 открыт</strong> ✅ — <a href="https://you.ctrip.com/sight/shanghai2/5717748.html">Ctrip</a> · с B1, восточные ворота у Dingxiang Rd, досмотр · 1952 Century Ave <code>浦东新区世纪大道1952号</code> · метро Shanghai Science and Technology Museum (2), выход 8, или Xiangcheng Rd (4), выход 2. Рядом Музей науки — совместить</li>
+<li><code>S-тир у гида</code> <a href="https://www.instagram.com/p/DdoVEyyP5hZ/">chen_inchina</a> · <a href="https://english.shanghai.gov.cn/en-MuseumsGalleries/20241205/756c96bd7dd940378b9ac056f11429e2.html">правительство Шанхая</a>, <a href="https://www.shobserver.cn/sgh/detail?id=4066231">Shanghai Observer</a>, <a href="https://www.shobserver.cn/sgh/detail?id=4091103">探索宫</a> ✅</li>
+<li><strong>Выставки в нашу поездку:</strong> совместная с нью-йоркским Метрополитен-музеем, бесплатно, 18.11.2026–05.05.2027; живопись и каллиграфия Бада Шаньжэня, 19.12.2026–22.03.2027 — <a href="https://english.shanghai.gov.cn/en-ArtExhibitions/index.html">english.shanghai.gov.cn</a></li>
+</ul>
+</li>
+<li><strong>China Art Museum</strong> (中华艺术宫) — красный павильон Китая с Экспо-2010, рядом Greenhouse · вт–вс 10:00–18:00, вход до 17:00, пн выходной · <strong>бесплатно, бронь в WeChat</strong> <code>中华艺术宫</code>, паспорт оригинал — <a href="https://citiesinsider.com/country/china/shanghai/art-galleries/zh">Cities Insider</a> · 205 Shangnan Rd <code>浦东新区上南路205号</code> <code>было 153 — исправлено по анонсам выставок</code> — <a href="https://www.shifair.com/informationDetails/385317.html">Shifair</a> · метро China Art Museum (8), выход 3 — <a href="https://www.instagram.com/p/DgwPwqsGE0I/">my_shanghaidiary</a></li>
+<li><strong>Shanghai Greenhouse Garden</strong> — 98 ¥ в будни, 128 ¥ в выходные · ✅, тепло · будни<ul>
+<li>Expo Culture Park: стеклянные «облака» с пустыней, тропическим лесом, водопадами. Билеты онлайн, в будни почти пусто. Рядом China Art Museum и Mercedes-Benz Arena с подсветкой — <a href="https://www.instagram.com/p/DdBzoL8yb5R/">mishel_cheshko</a></li>
+<li>199 Jiming Rd · 9:00–21:00, вход до 20:30, пн выходной, 1.01 открыт ✅ — <a href="https://gs.ctrip.com/html5/you/sight/shanghai2/148886229.html">Ctrip</a>, <a href="https://www.instagram.com/p/Df-JsjjSE18/">filatova_ale</a></li>
+</ul>
+</li>
+<li><strong>Сад Shenyuan</strong> (申园) — классический китайский сад: павильоны, галереи, мостики, пруды; как Юйюань, но без толп · в один день с Greenhouse — <a href="https://www.instagram.com/p/Df2MGarqQvA/">alexandra.dudina</a>, <a href="https://www.instagram.com/p/DgcZc7hyibx/">sveta.zhadambaeva</a><ul>
+<li>Южные ворота, 2200 Shibo Ave <code>世博大道2200号 世博文化公园申园南门</code> · метро Shibo Avenue (13), выход 4, ~10 мин</li>
+<li>8:00–17:00, вход до 16:30 ⚠️ <code>данные 2023, цена — Trip.com</code> — <a href="https://gs.ctrip.com/html5/you/travels/2/4095741.html">Ctrip</a>. Вечернее шоу 满庭芳 вт–вс 19:00–22:00, ~78 ¥, с Greenhouse 178 ¥ ⚠️ <code>данные 2024–2025; после отбоя</code> — <a href="https://www.dahepiao.com/lvyounews1/20240923489665.html">Dahepiao</a></li>
+</ul>
+</li>
+</ul>
+<p><strong>Для детей</strong></p>
+<ul>
+<li><strong>Музей науки и технологий</strong> — интерактив, роботы, космос, водная зона · метро 上海科技馆 (2) · в непогоду<ul>
+<li><strong>Открылся в 2026 после почти 3 лет ремонта:</strong> 10 зон от дикой природы и строения Земли до космоса, 80% экспонатов можно трогать, опыты, роботы; крупнейший в Китае купольный кинотеатр и LED-кинотеатр. На всё — несколько часов. Выходы метро 7 и 8 — прямо к площади — <a href="https://www.instagram.com/p/DgH8bo5OzzH/">china_guide</a>, <a href="https://www.news.cn/tech/20260128/90307bedb84b4652acbeaaec5b3cade3/c.html">Синьхуа</a>, <a href="https://www.thepaper.cn/newsDetail_forward_32351786">Пэнпай</a></li>
+<li><strong>Пн выходной</strong> — <a href="https://www.instagram.com/p/DgwPwqsGE0I/">my_shanghaidiary</a> <code>сеть больше не закрывается вся по пн, у научного музея — пн; цену — Trip.com</code>. Рядом Shanghai Museum East</li>
+<li>Вт–вс 9:00–17:00, билеты до 16:00, <code>浦东新区世纪大道2000号</code> · взрослый ~45 ¥ ⚠️, дети до 6 лет бесплатно, но тоже по брони: мини-программа WeChat 上海科技馆自然博物馆天文馆门票, за 7 дней · зона «Один метр мира» (一米世界) для 3–8 лет — запись после входа — <a href="https://img1.xinmin.cn/xmwb/2026-02-11/60211.pdf">Синьминь</a>, <a href="https://www.eastchinatrip.com/zh-hant/shanghai-science-and-technology-museum-guide/">East China Trip</a>, <a href="https://www.shobserver.cn/sgh/detail?id=1702612">Shanghai Observer</a>. Бесплатная игровая на 1 этаже — от 3 лет — <a href="https://www.instagram.com/p/DYWOaBMoWHq/">shanghaimomcation</a>, <a href="https://www.instagram.com/p/DZ7fXKYDLNo/?img_index=1">mariakadyrova_shanghai</a></li>
+</ul>
+</li>
+<li><strong>Peppa Pig World of Play</strong> (小猪佩奇的玩趣世界) — игровая до 7 лет, 10 зон из мультфильма: дом Пеппы, школьный автобус, лужи, сенсорный сад, мини-кинотеатр · 3F LCM Plaza, 2389 Zhangyang Rd <code>张杨路2389弄LCM置汇旭辉广场3楼</code> · ~10:00–20:00 ⚠️ <code>в источниках до 20:00–22:00</code> · 195–305 ¥; отзывы смешанные — дорого за то, что внутри · по желанию — <a href="https://www.smartshanghai.com/venue/17751/peppa_pig_world_of_play">SmartShanghai</a>, <a href="https://www.smartshanghai.com/wire/kids-and-family/for-the-tiny-ones-the-peppa-pig-exhibition">SmartShanghai: отзыв</a></li>
+<li><strong>Mini Mars, Цзиньцяо</strong> — <strong>рядом с Green Court</strong>: 518 Lantian Rd, 1F-07 <code>浦东新区蓝天路518号1F-07</code> · 9:30–20:00 · Baby Zone до 2 лет, «песочные часы» с шариками, супермаркет, аптека, клиника, кафе · один отзыв ругает чистоту — посмотреть до оплаты — <a href="https://gs.ctrip.com/html5/you/sight/shanghai2/109566434.html">Ctrip</a></li>
+<li><strong>NEOBIO / 奈尔宝</strong> — самая известная сеть игровых, 1–8 лет, 50 точек. GPS-браслет — родители видят ребёнка в мини-программе. Везде: библиотека, «модельный город» (супермаркет, кухня, стройка, автомастерская, клиника), сухие бассейны, лазалки, кафе · платно: наряд принцессы, выпечка · ~3–5 ч · в непогоду<ul>
+<li><strong>Family Park / Family Center</strong> (奈尔宝家庭中心): взрослый + ребёнок ~298 ¥ в будни, ~398 ¥ в выходные, ещё взрослый ~99 ¥ · обычно 10:00–21:00, пн закрыто ⚠️ <code>по филиалу</code>; Синхэвань: 10:00–21:00, обычный билет 398 ¥ взрослый + ребёнок — <a href="https://gs.ctrip.com/html5/you/sight/shanghai330/4731364.html">Ctrip</a>. Цяньтань <code>ближе к Green Court, адрес — Amap 奈尔宝 前滩</code> · Синхэвань, 5 корпус, 3788 Duhui Rd, Миньхан <code>первый, 5 000 м²</code> · Юйюань · Sky Vanke</li>
+<li><strong>Детский научный музей</strong> (奈尔宝儿童科技馆, NEOBIO Museum) — для детей постарше, 3 этажа · West Bund, у 西岸凤巢</li>
+<li><a href="https://www.instagram.com/p/DdgprAzp5iD/">theeagertraveller</a>, <a href="https://gs.ctrip.com/html5/you/sight/shanghai330/4731364.html">Ctrip: Синхэвань</a>, <a href="https://m.winshang.com/news743340.html">Winshang</a>, <a href="https://www.thatsmags.com/shanghai/post/35507/neobio-interactive-science-technology-museum-is-here">That's Shanghai</a></li>
+</ul>
+</li>
+</ul>
+<p><em>Детские магазины</em></p>
+<ul>
+<li><strong>Цяньтань, Crystal Plaza</strong> (晶耀前滩): <strong>Wynken</strong> — лондонская детская одежда 0–12 лет, минимализм, экоткани, первый в Китае · 3085 Yaoti Rd, East Zone, 2 этаж <code>耀体路3085号东区2楼</code>. Там же Motherswork и Rolling Kids — мультибренд с французской детской косметикой Doucea — <a href="https://www.citynewsservice.cn/articles/cns/lifestyle/first-in-shanghai-keada-apm-cube-and-wynken-shine-in-shanghai-with-dazzling-new-concepts-3n70d66m">City News Service</a>, <a href="https://shanghaimamas.org/shanghai-guide-to-childrens-stores/">Shanghai Mamas</a></li>
+</ul>
+<p><strong>Книжные магазины</strong> <code>часы — Amap</code></p>
+<p><em>Цяньтань, Taikoo Li</em></p>
+<ul>
+<li><strong>Tsutaya Books</strong> (茑屋书店) — стеклянные стены, деревянные полки, свет через крышу, кофе · Taikoo Li Qiantan, Alley 500 Dongyu Rd — <a href="https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html">правительство Шанхая</a></li>
+<li><strong>Kubrick</strong> (库布里克书店) — у кинотеатра: кино и литература, большие окна, кофе · Taikoo Li Qiantan, Stone Zone, 3 этаж — <a href="https://english.shanghai.gov.cn/en-BookstoresLibraries/20260422/c2ff0ece50d940838a35422c9629e311.html">правительство Шанхая</a></li>
+</ul>
+<p><em>Century Park</em></p>
+<ul>
+<li><strong>Shanghai Library East</strong> (上海图书馆东馆) — самая большая библиотека Китая в одном здании, бесплатно · 300 Yingchun Rd / 300 Hehuan Rd <code>浦东新区合欢路300号</code> · 1–3 этажи: вт–вс 9:00–20:30, пн 13:30–20:30 ✅ — <a href="https://english.shanghai.gov.cn/en-BookstoresLibraries/20240423/253fa08e5a9e4de69015a71d727554d4.html">правительство Шанхая: часы</a>, <a href="https://www.instagram.com/p/Dge6C1ARaAi/">sveta.zhadambaeva</a>, <a href="https://english.shanghai.gov.cn/en-BookstoresLibraries/20231221/8d396938a6ab43ac87fc29e7288aa393.html">правительство Шанхая</a></li>
+</ul>
+<h2 id="север-хункоу-северный-бунд-путо">Север: Хункоу, Северный Бунд, Путо</h2>
+<p><strong>Достопримечательности</strong></p>
+<ul>
+<li><strong>North Bund Green Land</strong> (北外滩滨江绿地) — набережная Северного Бунда, Хункоу: 2,5 км вдоль Хуанпу от устья Сучжоу, панорама Пудуна почти без туристов, кофейни с видом · бесплатно<ul>
+<li>Фототочка <strong>«世纪同框»</strong> — в одном кадре мост Вайбайду, Broadway Mansions и небоскрёбы Луцзяцзуя; <strong>«Мировая гостиная»</strong> (世界会客厅) — бывшие склады у причала, 8 North Bund Rd; рядом смотровая 320 м в Shanghai White Magnolia Plaza (白玉兰广场) ⚠️ <code>цена</code> · метро International Cruise Terminal (12) или North Sichuan Rd (10) ⚠️ — <a href="https://dzb.whb.cn/imgPath/2024-05-27/T300527.pdf">Вэньхуэй</a>, <a href="https://c.m.163.com/news/a/LB9LEEQ10514R9P4.html">The Paper</a></li>
+</ul>
+</li>
+<li><strong>1000 Trees</strong> — ТЦ-«гора» с деревьями на террасах, магазин экзоскелетов HyperShell; рядом арт-квартал <strong>M50</strong> — <a href="https://www.youtube.com/watch?v=nCXbShyNIts">YouTube</a></li>
+<li><strong>Парк Лу Синя</strong> (鲁迅公园, бывший Hongkou Park) — парк местных, на острове кафе <strong>One Step</strong>, см. «Еда» · метро Hongkou Football Stadium (3, 8) — <a href="https://m.thepaper.cn/newsDetail_forward_32733829">The Paper</a></li>
+<li><strong>Fotografiska Shanghai</strong> (影像艺术中心) — музей фотографии на Сучжоу, 4 этажа, кафе с террасой, джелатерия · 80 ¥ в будни, 100 ¥ в выходные, дети до 7 лет или до 1,2 м бесплатно · 10:30–23:00 · <strong>в наши даты:</strong> премия Prix Pictet «Storm» (11.12.2026–21.02.2027) и «Reframing Hong Kong: Fan Ho» — гонконгская салонная фотография 1950–60-х (30.10.2026–21.02.2027) — <a href="https://finance.sina.cn/2026-12-06/detail-inkcefiw7410965.d.html?vt=4&amp;wm=1633">Sina</a> · 127 Guangfu Rd <code>静安区光复路127号</code>, рядом M50 — <a href="https://www.threads.com/@vbkvnk/post/DfxkEvFEbFb">vbkvnk</a>, <a href="https://shanghai.fotografiska.com/en/visit">официальный сайт</a>, <a href="https://www.smartshanghai.com/event/75336">SmartShanghai</a> ✅</li>
+<li>
+<p><strong>Храм Нефритового Будды</strong> (玉佛禅寺) — 20 ¥, ежедневно 8:00–16:30; 1.01 днём в 2026 пускали бесплатно ✅ · 170 Anyuan Rd <code>普陀区安远路170号</code>, метро Jiangning Road (13) — <a href="https://you.ctrip.com/sight/shanghai2/743.html">Ctrip</a>, <a href="https://m.sh.bendibao.com/tour/302999.html">Бэньдибао</a> · утро · людей меньше, чем в Цзинъане, можно застать службу — <a href="https://www.instagram.com/p/De9th_AjARp/">leva_cheng</a><br />
+<strong>Для детей</strong></p>
+</li>
+<li>
+<p><strong>MELAND CLUB</strong> — большая игровая: лабиринт, сухие бассейны, водная зона, кафе · Ruihong Tiandi Sun Palace</p>
+<ul>
+<li>Флагман: 3 этажа, ~4 000 м², бассейн на 50 000 шариков, трёхэтажный лабиринт, песочница, водный мир, пожарная часть, супермаркет и кухня, ветклиника, библиотека, батуты; кафе с детским меню ~80 ¥. Браслет — можно выходить и возвращаться весь день. Платно: наряд принцессы, выпечка · 181 Ruihong Rd, 3 этаж, L3-9 <code>虹口区瑞虹路181号瑞虹天地太阳宫3楼L3-9号</code> — <a href="https://gs.ctrip.com/html5/you/sight/shanghai2/5718266.html">Ctrip</a></li>
+<li><strong>Для малыша:</strong> бронь онлайн за день; комната матери и ребёнка с подгузниками и пеленальным столом; на 1 этаже сухой бассейн и песочница для мелкой моторики · 10:00–21:00 ✅ — <a href="https://gs.ctrip.com/html5/you/sight/shanghai2/5718266.html">Ctrip</a></li>
+<li>Филиалы <code>дешевле, меньше</code>: Уцзяочан, Hopson One (合生汇), 2188 Xiangyin Rd, 3 этаж — Klook ~14 $ взрослый с ребёнком · Миньхан, MixC, 1599 Wuzhong Rd, 3 этаж · Vanke — <a href="https://www.klook.com/activity/166723-meland-shanghai-heshenghui-store/">Klook</a></li>
+<li>С 7 мес., взрослый + ребёнок ~37,5 $, ещё взрослый ~13 $ на Klook. Нескользящие носки обязательны (5 ¥ на входе), до 3 лет — в подгузнике. Пн 10:00–18:00, вт–вс 10:00–21:00 — <a href="https://www.klook.com/activity/167692-meland-club-shanghai-ruihong-tiandi-sun-palace-store/">Klook</a>, <a href="https://www.instagram.com/p/DY1-daXJL0W/">alena_muteva</a></li>
+</ul>
+</li>
+<li><strong>PoPome</strong> — двухэтажная игровая · Yuexing Global Harbor, метро Jinshajiang Road · в дождь</li>
+<li><strong>LEGOLAND Discovery Centre</strong> (上海乐高探索中心) — 11 зон из LEGO, для малышей — «ферма DUPLO» <code>крупные кубики, их моют — можно тянуть в рот</code>, мини-Шанхай из 3,9 млн деталей, 4D-кино · рассчитан на 3–10 лет, взрослых без ребёнка не пускают · 160–299 ¥, до 3 лет бесплатно ⚠️ · пн–пт 10:30–18:30, сб–вс 10:00–20:00 ⚠️ · Чанфэн, 2 этаж ТЦ у парка Чанфэн <code>адрес в источниках разный: 196 Daduhe Rd, Changfeng Joy City, или 168 Daduhe Rd — Amap 乐高探索中心</code> · ≈ 15 мин от Citadines ⚠️ — <a href="https://www.smartshanghai.com/venue/13254/lego_center">SmartShanghai</a>, <a href="https://www.dahepiao.com/lvyounews1/20220826293140.html">Dahepiao</a>, <a href="https://www.sohu.com/a/1059479874_122879631">Sohu</a></li>
+</ul>
+<p><strong>Книжные магазины</strong> <code>часы — Amap</code></p>
+<ul>
+<li><strong>Hoshu Superyacht</strong> (虹书舫) — книжный-яхта на Сучжоу, с 2026: мировая классика, нобелевские лауреаты, кафе · у моста Вайбайду, рядом утка 四季民福 ⚠️ <code>адрес — Amap</code> — <a href="https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html">правительство Шанхая</a></li>
+<li><strong>JIC Books</strong> (建投书局) — вид на Хуанпу, старинный читальный зал, биографии · 18 Gongping Rd, корпус 8 <code>公平路18号8号楼</code> — <a href="https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html">правительство Шанхая</a></li>
+</ul>
+<p><strong>Еда</strong></p>
+<p><em>Кофе и чай</em></p>
+<ul>
+<li><strong>One Step</strong> (一尺花园, One Foot Garden) — сеть кафе в парках и особняках, 40+ в Шанхае. В парке Лу Синя с 2026: зал на острове в старом здании со стеклянным павильоном, терраса, полки с книгами, хвалят горячий шоколад — <a href="https://www.threads.com/@0vasilina/post/Df4wteWAEtO">0vasilina</a>, <a href="https://m.thepaper.cn/newsDetail_forward_32733829">The Paper</a>, <a href="https://www.jiemian.com/article/13889052.html">Цземянь</a> ✅</li>
+<li><strong>Manner Coffee</strong> — вид на Пудун · North Bund, Guoke Center</li>
+<li><strong>W Hotel</strong> — послеобеденный чай (下午茶)</li>
+</ul>
+<p><em>Обеды и ужины</em></p>
+<ul>
+<li><strong>疆味儿烤肉</strong> — синьцзянский шашлык · Tianmu Middle Rd 395 — <a href="https://www.instagram.com/p/DY2FJVNJyIb/">alena_muteva</a></li>
+<li><strong>Flying Elephant</strong> — русская кухня: борщ, селёдка под шубой · 2750 Gonghexin Rd <code>共和新路2750号</code> <code>далеко от центра</code> — <a href="https://www.threads.com/@vbkvnk/post/DfsCltHkT8g">vbkvnk</a>, <a href="https://www.smartshanghai.com/listings/dining/russian/">SmartShanghai</a></li>
+<li><strong>Sushiro</strong> (寿司郎) — суши на ленте, тарелка от 10 ¥, чек до ~100 ¥ на человека · <strong>Global Harbor</strong> <code>≈ 10–15 мин от Citadines</code> · очереди по несколько часов — брать номер онлайн заранее — <a href="https://www.huxiu.com/article/4816689.html">Huxiu</a>, <a href="https://m.winshang.com/news743263.html">Winshang</a></li>
+<li><strong>SOYFISH</strong> (海瞬) — суши-бар, сет 6 роллов на двоих 178 ¥ · 189 Changshou Rd · пн–пт 11:00–14:30, 17:00–22:00, сб–вс 11:00–22:00 — <a href="https://www.instagram.com/p/Ddi65gPOUKj/">mikachova_anya</a>, <a href="https://www.instagram.com/p/DfrjgToREov/">elviravalkova</a></li>
+</ul>
+<h2 id="запад-и-юг-чаннин-миньхан">Запад и юг: Чаннин, Миньхан</h2>
+<p><strong>Достопримечательности</strong></p>
+<ul>
+<li><strong>Старый городок Цибао</strong> (七宝老街, Qibao) — бесплатно · ✅ · будни<ul>
+<li>Тысячелетний водный городок, ближайший к центру: каналы, три моста, старые улочки. <strong>Южная улица — еда:</strong> рулька 七宝蹄, луковые лепёшки 葱油饼 <code>за ними очередь</code>, большие тангъюани, танхулу; часть лавок упаковывает вакуумом с собой. <strong>Северная улица</strong> — серебро, антиквариат, ремёсла. Дома во многом перестроены, по выходным толпы. Рядом храм Цибао и ТЦ Vanke · улица открыта всегда, маленькие музеи ~9:00–18:00 · Миньхан, метро Qibao (9), выход 2, 10–15 мин пешком; такси от Народной площади ~18 км, ~25 мин — <a href="https://gs.ctrip.com/html5/you/sight/shanghai2/1832934.html">Ctrip</a>, <a href="https://touch.travel.qunar.com/comment/6090333">Qunar</a>, <a href="https://m.tuniu.com/g166/guide-0-0/">Tuniu</a></li>
+</ul>
+</li>
+<li><strong>Columbia Circle</strong> (上生新所) — бесплатно · ✅ · днём · бывший Columbia Country Club 1920-х, особняк Сунь Кэ работы Ладислава Гудеца, бассейн-фототочка, кафе, книжный Tsutaya · 1262 Yan'an West Rd <code>延安西路1262号</code> — <a href="https://www.threads.com/@vbkvnk/post/DfxkEvFEbFb">vbkvnk</a>, <a href="https://www.smartshanghai.com/venue/15414/columbia_circle">SmartShanghai</a> ✅<ul>
+<li>Квартал ~4,8 га с тремя историческими зданиями: <strong>Columbia Country Club</strong> — американский клуб 1920-х в испано-колониальном стиле; <strong>Navy Club с бассейном</strong> — главная фототочка; <strong>вилла Сунь Кэ</strong> (сына Сунь Ятсена) работы Гудеца — только снаружи. Между ними — заводские корпуса 1950-х бывшего института биопрепаратов; теперь кафе, магазины, выставки, маркеты · второй вход: 222 Lane Panyu Rd <code>番禺路222弄</code> · ~10:00–1:30, у магазинов свои часы — <a href="https://www.smartshanghai.com/venue/15414/columbia_circle">SmartShanghai</a>, <a href="https://english.shanghai.gov.cn/en-SpecialtyShoppingAreas/20231217/5e5702d0882c44249166a0471a4541c8.html">english.shanghai.gov.cn</a>, <a href="https://i.ifeng.com/c/8wo6jCdFTI4">ifeng</a></li>
+</ul>
+</li>
+<li><strong>«Китайско-европейская улица»</strong> (上海中欧街) — квартал в европейском стиле, импортные товары · Building 6, Lane 567, Puxing Highway · метро 8, Luheng Road <code>~40–50 мин от центра</code> — <a href="https://www.instagram.com/p/DZA_s4SuQof/">alena_muteva</a></li>
+</ul>
+<p><strong>Для детей</strong></p>
+<p><em>Детские магазины</em></p>
+<ul>
+<li><strong>allblu</strong> (幼岚) — китайский бренд базовой детской одежды: мягкие ткани, простой крой, есть линия для взрослых; первый офлайн-магазин с 08.2024 — <strong>Columbia Circle</strong> (上生·新所), 2-я очередь ⚠️ <code>корпус — Amap</code> — <a href="https://www.digitaling.com/articles/1438520.html">Digitaling</a></li>
+</ul>
+<p><strong>Книжные магазины</strong> <code>часы — Amap</code></p>
+<ul>
+<li><strong>Tsutaya Books</strong> (茑屋书店, 上生新所店) — первый Tsutaya в Шанхае, испанский особняк 1924 года: камин, коринфские колонны, полки-арки, 2 этажа · Building 7, 1262 Yan'an West Rd <code>长宁区延安西路1262号上生新所7栋</code> · 10:00–22:00 ⚠️ <code>или до 23:00</code> — <a href="https://www.instagram.com/p/Dge6C1ARaAi/">sveta.zhadambaeva</a>, <a href="https://www.smartshanghai.com/venue/21959/tsutaya-books-yanan-xi-lu">SmartShanghai</a>, <a href="https://govt.chinadaily.com.cn/s/202306/13/WS64883142498ea274927bf59d/tsutaya-books-shanghai.html">China Daily</a></li>
+<li><strong>Light Space Xinhua</strong> (新华文创·光的空间), Миньхан — Тадао Андо: зал-«яйцо», звёздный купол, спиральная лестница · Aegean Place, 7 этаж, 1588 Wuzhong Rd <code>吴中路1588号爱琴海购物公园7层</code> · 10:00–22:00 · метро Longbai Xincun ⚠️ <code>данные 2023</code> — <a href="https://govt.chinadaily.com.cn/s/202306/13/WS64882ed4498ea274927bf599/light-space-xinhua-bookstore-shanghai.html">China Daily</a>, <a href="https://www.timeoutshanghai.com/venue/Books-Bookshops/62405/Lightspace-Xinhua-Bookstore.html">Time Out</a></li>
+<li><strong>Zhongshuge</strong> (钟书阁), Сунцзян — стеклянный фасад с текстами на 20+ языках, стеклянный пол, готические арки, «звёздный» потолок · Thames Town, Alley 900 North Sanxin Rd; есть в Сюйхуэе ⚠️ <code>адрес — Amap</code>, в Цзинъане закрыт — <a href="https://english.shanghai.gov.cn/en-BookstoresLibraries/20260421/70726a1efbf84435846bdd94eb25e7a0.html">правительство Шанхая</a>, <a href="https://sh.bendibao.com/news/2025623/298409.shtm">Бэньдибао</a></li>
+</ul>
+<p><strong>Еда</strong></p>
+<p><em>Завтраки, выпечка, сладости</em></p>
+<ul>
+<li><strong>Papito Pancakes</strong> (可丽饼) — крепы сладкие и несладкие · Xingfuli, 67 <code>幸福里67号</code> · 9:00–22:00 ⚠️ <code>полный адрес — Amap</code> — <a href="https://www.instagram.com/p/DegL-ngtocz/">pelkhan</a></li>
+</ul>
+<p><em>Кофе и чай</em></p>
+<ul>
+<li><strong>Capyland</strong> — кафе с <strong>живыми капибарами</strong>  · Wuyi Rd 196, 381 · Haohao Coffee, корпус 3, Чаннин ⚠️ <code>адрес со скриншота, найти «Capyland» в Amap</code></li>
+</ul>
+<p><em>Обеды и ужины</em></p>
+<ul>
+<li><strong>Ning Hai Shi Fu</strong> (宁海食府) ⚠️ — нинбоская кухня, морепродукты, Bib Gourmand. Заказать: 秘制十八斩 <code>маринованный сырой краб</code>, 家烧鲳鱼 <code>рыба по-домашнему</code>, 宁波汤圆 <code>рисовые шарики</code> · 80–160 ¥ (11–22 €) · далеко: Vanke Center, T5, LG2, 988 Shenchang Rd <code>申长路988号</code> · +86 21 5793 2777 — <a href="https://www.instagram.com/p/DeV6ZOcmJPE/">tati_nechvolod</a></li>
+<li><strong>麦MUGI</strong> — суши-омакасе, лучше в обед · отель Yangtze Radisson, 1 этаж, 2111 Yan'an West Rd <code>长宁区延安西路2111号</code> — <a href="https://www.instagram.com/p/DZA2agNOmxj/">alena_muteva</a></li>
+<li><strong>Lilliput Kids Restaurant</strong> — для детей: игровые зоны, тематические комнаты · ~145 ¥ · Gubei Commercial Plaza — <a href="https://www.instagram.com/p/DV8OlKsCeRm/?img_index=1">chinatour.id</a></li>
+<li><strong>Sushiro</strong> (寿司郎) — суши на ленте, тарелка от 10 ¥, чек до ~100 ¥ на человека · <strong>Zhongshan Park Cloud Nine</strong> (中山公园龙之梦) · очереди по несколько часов — брать номер онлайн заранее — <a href="https://www.huxiu.com/article/4816689.html">Huxiu</a>, <a href="https://m.winshang.com/news743263.html">Winshang</a></li>
+<li><strong>肉肉大米</strong> (Rou Rou Da Mi) — <strong>обязательно</strong> · котлеты, как наши, с рисом · TODTOWN, Миньхан — <a href="https://www.instagram.com/p/Dd_dDNtSukY/">haihai_shanghai</a>, <a href="https://rachelgouk.com/?p=19407">Rachel Gouk</a></li>
+</ul>
+<h2 id="прогулочные-маршруты">Прогулочные маршруты</h2>
+<div class="callout callout-info">
+<p class="callout-title"><strong>Маршруты 1–3</strong> — <a href="https://www.instagram.com/p/DfBr4MRDUZ7/?img_index=1">tati_nechvolod</a>, маршрут 2 советует и <a href="https://www.instagram.com/p/DeOIk6Gt1xJ/">ivan.shanghai</a></p>
+</div>
+<ol>
+<li><strong>Набережная, паром и небоскрёбы:</strong> Нанкинская → 10 мин → Музей почты <code>бывший главпочтамт на Сучжоу</code> → мост Чжапулу → 12 мин → мост Вайбайду → 10 мин → Peace Hotel → 8 мин → Bund → 15 мин → причал Цзиньлин-дунлу, паром → 10 мин → причал Дунчанлу <code>вид на Bund</code> → 15 мин → небоскрёбы Луцзяцзуя → Восточная жемчужина</li>
+<li><strong>Под платанами:</strong> улица Юйюань → 15 мин → Аньфу <code>кофейни, бутики</code> → 8 мин → Урумчи-чжунлу <code>дизайнерские магазины</code> → 10 мин → Уюань <code>тихо, для фото</code> → Укан <code>столетние платаны</code> → 8 мин → Wukang Mansion <code>на перекрёстке пяти дорог</code>. Ещё: Yongkang Road <code>кофейни с террасами</code> и «золотой треугольник» Julu → Fumin → Changle Rd <code>дизайнерские магазины, семейные ресторанчики</code></li>
+<li><strong>Храм, кварталы и Юйюань:</strong> храм Цзинъань → 15 мин → Хуайхай-чжунлу → 12 мин → Sinan Mansions → 15 мин → Синьтяньди <code>шикумэнь</code> → 12 мин на такси → Шанхайский музей <code>старое здание — не идём</code> → 2 станции метро → сад Юйюань</li>
+<li><strong>Один день: Хуайхай → Нанкинская → Бунд → Юйюань</strong> — <a href="https://www.instagram.com/p/DeT6ZdajPAK/">leva_cheng</a><ul>
+<li>12:00 — метро 13, Middle Huaihai Road (淮海中路站): HAUS NOWHERE, Matcha Wang, STAPLE, Pane → <a href="#магазины-по-районам">Магазины по районам</a></li>
+<li>15:00 — обед в 喜家德 <code>пельмени</code> → <a href="#цзинъань">Цзинъань</a></li>
+<li>16:00 — метро 13 до West Nanjing Road (南京西路站), выход 11: «The Louis», Starbucks Reserve → <a href="#цзинъань">Цзинъань</a></li>
+<li>17:00 — пешком на Нанкинскую: M&amp;M's World, LEGO, клубника в карамели → <a href="#бунд-и-нанкинская-улица">Бунд и Нанкинская улица</a></li>
+<li>18:00 — Бунд, огни · 20:00 — по набережной до Юйюаня</li>
+<li><code>для нас: огни в декабре ~17:00; Юйюань в 20:00 — отбой, лучше отдельным утром → <a href="#старый-город-юйюань">Старый город: Юйюань</a></code></li>
+</ul>
+</li>
+</ol>
+<h2 id="дополнительно-ханчжоу">Дополнительно: Ханчжоу</h2>
+<div class="callout callout-info">
+<p class="callout-title"><strong>По желанию — однодневная поездка</strong> <code>решение 16.12.2026</code> — <a href="https://www.instagram.com/p/DXsFWa4Ed2d/">callmepartypoison</a></p>
+<p>С малышом тяжело: дорога туда-обратно ≈ 3 ч из лимита 6 ч. Только в сухой день, лучше из Citadines — до вокзала Hongqiao ближе.</p>
+</div>
+<ul>
+<li><strong>Поезд</strong> — <strong>Shanghai Hongqiao</strong> (上海虹桥) → <strong>Hangzhou East</strong> (杭州东): самые быстрые G-поезда ~45 мин, обычно 45 мин – 1 ч 15 мин, 2-й класс ~34–87 ¥ · больше 100 поездов в день · билеты по паспорту на Trip.com — <a href="https://chinafortravelers.com/tools/rail-map/shanghai-to-hangzhou/">China for Travelers</a>, <a href="https://www.trip.com/guide/train/shanghai-to-hangzhou-train.html">Trip.com</a> ⚠️ <code>тариф на младенца — при покупке</code></li>
+<li><strong>Западное озеро</strong> (西湖) — бесплатно · от Hangzhou East метро 1 до озера ~20 мин · мандаринки на воде</li>
+<li><strong>Чайные деревни Лунцзин</strong> (龙井村) и <strong>Мэйцзяу</strong> (梅家坞) — бесплатно, без ворот: террасы, деревенские чайные, чашка Лунцзина ~10 ¥ · от озера автобус 27 или Didi 20–30 мин · сбор чая — конец марта–апрель, зимой просто зелёные склоны · рядом <strong>Национальный музей чая</strong> (中国茶叶博物馆) — бесплатно, вт выходной — <a href="https://chinafortravelers.com/guides/longjing-tea-villages-hangzhou/">China for Travelers</a>, <a href="https://www.trip.com/guide/attraction/longjing-tea.html">Trip.com</a></li>
+<li><strong>Фэйлайфэн у храма Линъинь</strong> (灵隐飞来峰) — с 01.12.2025 бесплатно весь район, <strong>включая сам храм Линъинь</strong> <code>раньше 45 ¥ + 30 ¥ за вход в храм</code> · только по предварительной брони с реальным именем ✅ — <a href="https://www.news.cn/local/20261201/5a91642de9dc4ddb9b4ef350c6675bf5/c.html">Синьхуа</a>, <a href="https://m.huanqiu.com/article/4POSQgNfp1I">Huanqiu</a>, <a href="https://www.ehangzhou.gov.cn/2025-12/08/c_296285.htm">eHangzhou</a></li>
+<li><strong>Еда</strong> — в видео сетевое кафе: рисовая лапша с креветками ~70 ¥ ⚠️ <code>название не указано</code></li>
+</ul>
+<h1 id="еда">Еда</h1>
+<h2 id="как-искать-еду">Как искать еду</h2>
+<div class="callout callout-info">
+<p class="callout-title"><strong>Доставка в отель: Alipay → Ele.me</strong> — без отдельного приложения — <a href="https://www.instagram.com/p/DgC3WknhyYA/">roman_in_china</a></p>
+<ol>
+<li>В Alipay мини-приложение <strong>Ele.me</strong> (饿了么), оно же <strong>Taobao Shangou</strong> (淘宝闪购) → Agree</li>
+<li>Адрес отеля и телефон <code>адрес по-китайски — на ресепшене</code></li>
+<li>Ресторан, корзина, проверить сумму</li>
+<li>Комментарий курьеру (备注): <code>请勿打电话，放在前台</code> — «не звоните, оставьте на ресепшене» → <a href="#китайские-слова">Китайские слова</a></li>
+<li>Оплата Alipay, забрать на ресепшене</li>
+</ol>
+</div>
+<p><strong>Пекинская утка в отель</strong> — <a href="https://www.instagram.com/p/DgCZV4hTbhX/">parapanam</a> <code>вечер прилёта, если нет сил</code></p>
+<ol>
+<li><strong>Meituan</strong> (美团) → <strong>外卖</strong> (доставка) <code>или через Alipay, как Ele.me</code></li>
+<li>Поиск <strong>北京烤鸭</strong></li>
+<li>Набор по картинкам, по числу человек; в видео на двоих <strong>~50 ¥</strong></li>
+<li><strong>收货地址</strong> — отель и номер апартаментов · <strong>联系电话</strong> — телефон</li>
+<li>Курьер оставит в лобби; робот-доставщик привезёт к двери</li>
+</ol>
+<p><strong>Продукты с доставкой</strong> — <a href="https://www.instagram.com/p/De7UkGRxYvC/">yanslvv.cn</a> <code>тоже на день прилёта</code></p>
+<ul>
+<li><strong>小象超市</strong> (Xiaoxiang Supermarket) в <strong>Meituan</strong> (美团) — быстро, недорого: молоко 1,5 л — 10 ¥ (~1,4 €), куриная грудка 800 г — 10,5 ¥ (~1,4 €), помидоры 500 г — 7 ¥ (~1 €), 30 яиц — 22 ¥ (~3 €)</li>
+<li><strong>ALDI</strong> — много готовой еды · <strong>盒马鲜生</strong> (Hema) — большой выбор, дороже · <strong>Ole'</strong> — дорого, хорошее мясо, стейки, морепродукты. Подгузники и детская еда → <a href="#детские-товары-и-питание">Детские товары и питание</a></li>
+</ul>
+<p><strong>Русские продукты: «Российский национальный павильон»</strong> (俄罗斯国家馆, Made in Russia) — <a href="https://www.instagram.com/p/DgZ5WwCIHnK/">imxiaoyaya</a></p>
+<ul>
+<li>Хлеб <code>дают попробовать</code>, молоко «Село Зелёное», овсянка, плавленый сыр, пломбир, «Алёнка», икра, конфеты</li>
+<li>Ближе всего — Хункоу: 1563–1567 North Sichuan Rd <code>上海市虹口区四川北路1563-1567号</code>, тел. и WeChat 18721806422</li>
+<li>Далеко: Миньхан <code>七宝青年路282</code>, Баошань <code>牡丹江路1287弄1号1F-02室</code>, Цзядин <code>清河路2号1幢1层-4</code>, <code>民主街185弄1-2号</code> ⚠️ <code>часы не указаны</code></li>
+</ul>
+<p><strong>Доставка без острого, 15–30 ¥</strong> — <a href="https://www.instagram.com/p/Dghf5zfsuvN/">im_valieva</a> <code>блогер из Харбина: искать в Meituan, в Шанхае есть не всё</code></p>
+<ul>
+<li><strong>米村拌饭</strong> (Micun Banfan) — рис с мясом в горшочке, 照烧鸡腿肉拌饭 <code>курица терияки</code> ~20 ¥ → <a href="#сети-по-всему-городу">Сети по всему городу</a></li>
+<li><strong>牛约堡</strong> (Niu Yue Bao) — бургеры с говядиной, комбо на двоих; в Шанхае есть — <a href="https://m.tuniu.com/g10322965/around-spot/">tuniu</a></li>
+<li><strong>正居鲜面</strong> — лапша в бульоне с большой куриной ножкой (大个儿鸡腿) ⚠️ <code>в Шанхае не нашла</code></li>
+<li><strong>浣熊鲜生</strong> — фруктовые десерты с йогуртом и маракуйей ⚠️ <code>в Шанхае не нашла</code></li>
+<li><strong>蜜雪冰城</strong> (Mixue) — дешёвый молочный чай с тапиокой, по всему Китаю</li>
+<li><strong>暖燕•姨妈热饮•现炖燕窝</strong> — горячие согревающие напитки при месячных и ласточкино гнездо, в термопакете, не приторно — искать в приложении доставки — <a href="https://www.instagram.com/p/Df302f8SICc/">iiiamli</a></li>
+</ul>
+<p><a href="https://www.instagram.com/p/DeV6ZOcmJPE/">tati_nechvolod</a>, <a href="https://www.instagram.com/p/Dd_9mosAFtj/?img_index=1">lapalapeich</a>, <a href="https://guide.michelin.com/en/shanghai-municipality/shanghai/restaurants">гид Michelin</a>, <a href="https://rachelgouk.com/michelin-guide-shanghai-2026-starred-restaurants-bib-gourmands/">Michelin 2026 — список</a>, <a href="https://rachelgouk.com/listings/blossom-by-amazing-chinese-cuisine/">Blossom</a></p>
+<h2 id="сети-по-всему-городу">Сети по всему городу</h2>
+<p><em>Завтраки, выпечка, сладости</em></p>
+<ul>
+<li><strong>Пекарни-кафе:</strong> Tous les Jours (多乐之日) <code>корейская, много точек</code>, 原麦山丘 (Wheat Hill) <code>пекинская, шейки с йогуртом</code> ⚠️ <code>точки — Amap</code> — <a href="https://www.instagram.com/p/Dgplq2IiRYl/">sssvyataya</a></li>
+</ul>
+<p><em>Кофе и чай</em></p>
+<ul>
+<li><strong>Кофе, кроме Luckin и Starbucks:</strong> Peet's Coffee <code>американская, просторно</code>, Manner Coffee <code>шанхайская</code> — <a href="https://www.instagram.com/p/Dgplq2IiRYl/">sssvyataya</a></li>
+<li><strong>Чай:</strong> Molly Tea; <strong>Chagee</strong> (霸王茶姬) <code>персиковый улун, чай в пакетиках; термокружки по провинциям Китая, есть шанхайская — сувенир</code> — <a href="https://www.threads.com/@lienaa.wu/post/DgMCqjvEnRU">lienaa.wu</a>; <strong>ChaPanda</strong> (茶百道) — <a href="https://www.instagram.com/p/Dgplq2IiRYl/">sssvyataya</a></li>
+</ul>
+<p><em>Обеды и ужины</em></p>
+<ul>
+<li><strong>Haidilao</strong> (海底捞) — хот-пот, отличный сервис, детские стулья. Вечером и в выходные очередь 1,5–3 ч — идти в будни днём — <a href="https://www.instagram.com/p/DarxIExpZlc/">alena_muteva</a>, <a href="https://www.instagram.com/p/DfHvVtlsFcw/">kargopoltsevaaaa</a></li>
+<li><strong>山缓缓</strong> (Shan Huanhuan) — хот-пот в «горном» стиле: дикие травы, грибы, говядина, от ~150 ¥ · по желанию — <a href="https://www.instagram.com/p/DfRcHp2xutv/">il520li</a>, <a href="https://www.jiemian.com/article/11286800.html">Jiemian</a></li>
+<li><strong>Domino's</strong> (达美乐), <strong>Pizza Hut</strong> (必胜客) — привычное, доставка через Meituan</li>
+<li><strong>Sushi Express</strong> — суши на ленте</li>
+<li><strong>米村拌饭</strong> (Micun Banfan) — китайско-корейская: рис с мясом и суп от 15 ¥, чек ~35 ¥ — <a href="https://www.instagram.com/p/Dd3uH-nPmMn/">babich_china</a>, <a href="https://www.instagram.com/p/DdyysSnOugk/">medvedveter</a></li>
+<li><strong>Super Model</strong> (超模厨房) — боулы, мясо, овощи, салаты · сеть, точки: Maotai Rd <code>茅台路</code>, Lingkong, Changzhong Rd ⚠️ <code>ближайшую — Amap</code> — <a href="https://www.threads.com/@vbkvnk/post/DfsCltHkT8g">vbkvnk</a>, <a href="https://m.tuniu.com/g9278967/around-spot/">Tuniu</a></li>
+</ul>
+<h2 id="еда-без-адреса--искать-в-amap">Еда без адреса — искать в Amap</h2>
+<ul>
+<li><strong>Osushi</strong> (料理郎寿司) — конвейерные суши в японском стиле в центре: заказ через терминал, на экране видно готовку и доставку; тарелки — в окошко в столе, за 5 тарелок розыгрыш; общий стол или места поодиночке · ~60 ¥ на человека за 6 блюд с купоном Douyin <code>ваучер 72 ¥ за 100 ¥</code> ⚠️ <code>адреса нет, на картах находят с трудом — искать 料理郎寿司 в Amap</code> — <a href="https://www.instagram.com/p/DVSYmNcDmog/">sanyu_ch</a></li>
+<li><strong>WHITE &amp; SOLID</strong> (白实生奶油工坊) — торты на сливках, «самый несладкий», целиком и кусочками с фруктами; навынос и доставка, по пятницам акции, очереди · искать 白实生奶油工坊 <code>пост рекламный</code> — <a href="https://www.instagram.com/p/DctGUdzzPTo/">in__n_out_</a>, <a href="https://weibo.com/2/detail/comos:niuptaz7470262">Weibo</a></li>
+<li><strong>鑫月咖啡馆</strong> — традиционные китайские пельмени — <a href="https://www.instagram.com/p/Df1CzV_oJxc/">marytravelekb</a></li>
+</ul>
+<h2 id="детские-товары-и-питание">Детские товары и питание</h2>
+<div class="callout callout-info">
+<p class="callout-title"><strong>Подгузники и питание</strong> — в маленьких магазинах у дома их нет, только супермаркеты и доставка</p>
+</div>
+<table>
+<thead>
+<tr>
+<th>Где</th>
+<th>Что купить</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>City'super (IAPM)</td>
+<td>импортные пюре, снеки, смеси, подгузники</td>
+</tr>
+<tr>
+<td>Ole' (Jing'an Kerry Centre)</td>
+<td>то же, премиум</td>
+</tr>
+<tr>
+<td>Carrefour, Walmart, Hema</td>
+<td>подгузники крупными пачками: Pampers, Merries, Moony</td>
+</tr>
+<tr>
+<td>Kidswant (孩子王), BabyCare</td>
+<td>всё детское</td>
+</tr>
+<tr>
+<td>Meituan, Ele.me через Alipay</td>
+<td>доставка в отель за 30–60 мин → <a href="#как-искать-еду">Как искать еду</a></td>
+</tr>
+<tr>
+<td>Аптеки, Watsons</td>
+<td>салфетки, кремы</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Размер ребёнка — <strong>в кг</strong>; слова → <a href="#китайские-слова">Китайские слова</a>; нишевые магазины — в районах, блок «Для детей» — <a href="https://milesxlab.github.io/ChinaOps/docs/04-Parenting-Patch/diapers-and-stores">ChinaOps</a></li>
+</ul>
+<div class="callout callout-info">
+<p class="callout-title"><strong>Детское питание</strong> <code>15–16 мес. — 3-я ступень (3阶, 13–16 мес.), к концу поездки ближе к 4-й (17–24)</code></p>
+<p><a href="https://www.instagram.com/p/DegvbCnNKgW/">ohhowtomasha</a> — мама малыша, живёт в Китае. Крупы, овощи, мясо есть везде — не везти</p>
+<ol>
+<li><strong>Ступени 1–5</strong> (阶): 1 — 6–9 мес., 2 — 10–12, <strong>3 — 13–16</strong>, 4 — 17–24, 5 — 25–36; крупная цифра на упаковке — брать <strong>3</strong> <code>отраслевой стандарт 2026</code></li>
+<li><strong>Йогурт в пауче</strong> <strong>光合星球 BabyPantry</strong> (еда BabyCare), «宝宝清香酸奶»: молоко A2, <strong>без сахара, без холодильника</strong>, 6 мес.+, ~10 ¥ за 80 г — на прогулку</li>
+<li><strong>Без сахара:</strong> китайские йогурты почти всегда сладкие — искать <strong>婴标</strong> (детский стандарт) и <strong>0蔗糖</strong> (без сахарозы). В Meituan есть греческие без сахара</li>
+<li>
+<p><strong>英氏 Enoulite</strong> — крупнейший бренд прикорма: каши, лапша, пюре, печенье. Каша с железом 维C加铁米粉 — 1-я ступень, нам <strong>3阶 五谷配方米粉</strong>; рисовые палочки-печенье; <strong>детская лапша 婴幼儿冲冲面</strong> — залить, размешать, 30 с, мяса и овощей &gt;50%, 13 мес.+ <code>в номере с чайником</code><br />
+⚠️ Жалобы на отдельные партии 英氏 (включения, плесень) — проверять срок и упаковку — <a href="https://post.smzdm.com/p/a0343qvw/">SMZDM</a></p>
+</li>
+<li>
+<p><strong>力诚宝宝 Reecen Baby 纯海苔片</strong> — детские чипсы из морской капусты</p>
+</li>
+<li><strong>Где:</strong> 孩子王 Kidswant (доставка из магазина ~30 мин через приложение), BabyCare, Hema, Meituan/Ele.me → <a href="#как-искать-еду">Как искать еду</a></li>
+</ol>
+<p><strong>Слова:</strong> 宝宝辅食 прикорм · 婴标 детский стандарт · 0蔗糖 без сахарозы · 3阶 3-я ступень · 米粉 каша · 面条 лапша · 酸奶 йогурт</p>
+</div>
+<p><a href="https://www.bjnews.com.cn/detail/1783473685129037.html">Синьцзинбао</a>, <a href="https://www.cnsoc.org/notice/files/@CmsXh_ca20a65c-85c7-4d29-9867-a838cc1fa69b.pdf">CNSOC</a>, <a href="https://item.jd.com/product/BdmD2bF7HTjYGaX2B3RMfQ.html">JD — BabyPantry</a>, <a href="https://post.smzdm.com/p/az8lxe50/">SMZDM — Kidswant</a></p>
+<div class="callout callout-note">
+<p class="callout-title">Нишевые европейские детские бренды в духе Mon Chou Concept (Тбилиси) из видео <a href="https://www.instagram.com/p/Df_14pHsCmG/">lovealena_</a>: каталки Baghera, часы Mini Kyomo, косметика Minois Paris — сами бренды в Шанхае не нашлись</p>
+</div>
+<h1 id="шопинг">Шопинг</h1>
+<h2 id="tax-free">Tax-free</h2>
+<div class="callout callout-info">
+<p class="callout-title"><strong>Как вернуть налог</strong> — <a href="https://english.shanghai.gov.cn/en-Individuals-ShoppingandTaxRefund-Departuretaxrefund/20260813/469b30ac4ff348b8ac3a1259f0e12d23.html">правительство Шанхая</a>, <a href="https://www.instagram.com/p/De0u_BNyhPn/">lubovs_averina</a></p>
+<ol>
+<li>Магазины с вывеской <strong>Tax Free / 离境退税</strong>, от <strong>200 ¥ в одном магазине за день</strong></li>
+<li><strong>Чек (发票) и бланк возврата</strong> — хранить вместе</li>
+<li>Вещи не использовать, вывезти за 90 дней</li>
+<li>Пудун: таможня → паспортный контроль → <strong>стойка возврата в зоне вылета</strong></li>
+<li>Возвращают <strong>~9%</strong> — наличными, на карту или в Alipay</li>
+<li>Бывает возврат сразу при покупке <code>即买即退 — спросить на кассе</code><br />
+Заложить время в день вылета</li>
+</ol>
+</div>
+<h2 id="торговые-центры">Торговые центры</h2>
+<p><a href="https://www.threads.com/@alexey_golikov/post/DfkWbksjQYn">alexey_golikov</a> <code>бренды проверять в Amap — магазины часто переезжают</code></p>
+<p><em>Средний сегмент</em></p>
+<ul>
+<li><strong>HKRI Taikoo Hui</strong> (兴业太古汇) — Цзинъань · 789 West Nanjing Rd · метро West Nanjing Rd (2/12/13) · Louis Vuitton, Chanel, COS, lululemon, Starbucks Reserve Roastery, NikeSKIMS · 250+ брендов, зелёная стена на фасаде</li>
+<li><strong>K11 Art Mall</strong> (K11购物艺术中心) — Хуанпу · 300 Huaihai Middle Rd · метро South Huangpi Rd (1) · Max Mara, Yohji Yamamoto, ICICLE, POP MART, BANDAI · арт-пространство, нишевые дизайнеры на B2</li>
+<li><strong>Global Harbor</strong> (环球港) — Путо · 3300 North Zhongshan Rd · метро Jinshajiang Rd (3/4/13) · lululemon, adidas, New Balance, Ralph Lauren, H&amp;M · 400+ брендов, купола; игровая PoPome → <a href="#север-хункоу-северный-бунд-путо">Север: Хункоу, Северный Бунд, Путо</a></li>
+<li><strong>Super Brand Mall</strong> (正大广场) — Луцзяцзуй · 168 Lujiazui West Rd · метро Lujiazui (2) · Zara, Uniqlo, Muji, SEPHORA, MINISO, POP MART · 13 этажей, вид на телебашню, практичный семейный ТЦ у набережной</li>
+</ul>
+<p><em>Масс-маркет</em></p>
+<ul>
+<li><strong>Century Link</strong> (世纪汇广场) — Пудун · 1192 Century Ave · метро Century Ave (2/4/6/9) · Zara, H&amp;M, Urban Revivo, Muji, Nike, Decathlon, Anta · подземный этаж «старый Шанхай»</li>
+<li><strong>Neo Young 6</strong> (新六百YOUNG) — Сюйхуэй · 932 Hengshan Rd · метро Xujiahui (1/9/11), выход 13 · MUSINSA Standard, SMTOWN, флагман MUJI, POP MART, LEGO, Talking Tom Heroes <code>игровая</code> · открыт в 04.2026 на месте универмага Pacific, больше половины магазинов — первые в Шанхае или Китае, ставка на семьи с детьми — <a href="https://m.thepaper.cn/detail/33120287">The Paper</a>, <a href="https://c.m.163.com/news/sub/T1531790758874.html">NetEase</a> ✅</li>
+<li><strong>Qipu Road Market</strong> (七浦路服装市场) — оптово-розничный рынок одежды: джинсы, куртки, обувь, футболки от 20–30 ¥; торговаться, цену завышают в 2–3 раза · Qipu Rd · метро Tiantong Rd (10/12)</li>
+<li><strong>AP Plaza</strong> (亚太盛汇) — «рынок подделок» в метро: сумки, часы, чемоданы, игрушки; торговаться · станция Science and Technology Museum (2)</li>
+</ul>
+<p><em>Люкс</em></p>
+<ul>
+<li><strong>Shanghai IFC</strong> (上海国金中心) — Луцзяцзуй · 8 Century Ave · метро Lujiazui (2) · выход на набережную</li>
+<li><strong>Plaza 66</strong> (恒隆广场) — Цзинъань · 1266 West Nanjing Rd · метро West Nanjing Rd · обновлён в 2026; детская одежда на 4 этаже → <a href="#цзинъань">Цзинъань</a></li>
+<li><strong>iAPM</strong> (环贸iapm) — 999 Huaihai Middle Rd · метро South Shaanxi Rd (1/10/12) · Apple Store, Onitsuka Tiger, % Arabica, M Stand · до 23:00</li>
+<li><strong>Taikoo Li Qiantan</strong> (前滩太古里) — Пудун · 500 Dongyu Rd · метро Oriental Sports Center (6/8/11) · под открытым небом, террасы, зелень</li>
+</ul>
+<h2 id="магазины-по-районам">Магазины по районам</h2>
+<p><strong>French Concession и Хуайхай-роуд</strong></p>
+<p>Маршрут по Huaihai Middle Rd: Songmont, Gentle Monster + Tamburins, Uniqlo, VS + Charles &amp; Keith, H&amp;M, Muva, Masonprince, Pane, Flower Knows — <a href="https://www.instagram.com/p/Df8-9IUIKoB/?img_index=2">zhenyachka_cn</a></p>
+<p><img alt="" loading="lazy" src="img/huaihai_shopping_map.jpg" width="600" /></p>
+<ul>
+<li><strong>Adidas Originals</strong> — обязательно. Главный флагман Originals, один из трёх в Китае: первыми — новинки, лимитки, модели только для Китая (кроссовки ANFU с «安福», вещи шанхайского дизайн-центра Adidas), ассортимент обновляется чаще · 322 Anfu Rd <code>安福路322号</code>, у Wukang Rd, бывший кинотеатр Yongle · 10:00–22:00 <code>данные 07.2025</code>. Ещё концепт-стор в Zhangyuan (张园), Цзинъань — «новый китайский стиль», с 12.2025 ⚠️ <code>номер дома — Amap</code> — <a href="https://english.shanghai.gov.cn/en-TrendyStores/20251230/205e7ec5808f4f12a950019b6e577136.html">english.shanghai.gov.cn</a>, <a href="https://www.instagram.com/p/Dfl6usfoBd5/">gabril_irina</a>, <a href="https://www.citynewsservice.cn/articles/cns/lifestyle/first-in-china/7kr5dd8n">City News Service</a>, <a href="https://eu.36kr.com/en/p/3301856504699656">36Kr</a>, <a href="https://hbx.com/women/brands/adidas-originals/adidas-anfu-trainers-core-white-core-black-silver-metallic">HBX</a>, <a href="https://news.adidas.com/BRANDS/adidas-presents--power-of-three-at-shanghai-fashion-week/s/d9b9f2c6-053c-4382-9fe2-78e27289eb6f">adidas News</a></li>
+<li><strong>Pane</strong> — обувь · Huaihai Middle Rd 523; первый флагман — 22 Yongyuan Rd, Цзинъань — <a href="https://www.instagram.com/p/DasuifvKdp5/">alena_muteva</a>, <a href="https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai">SmartShanghai</a></li>
+<li><strong>MUVA</strong> — кожаные сумки, можно собрать свою, втрое дешевле, чем в России; винтажные модели, необычные подвески · TX Huaihai — <a href="https://www.instagram.com/p/DcWcCgYqZpZ/">mariyapavv</a>, <a href="https://www.instagram.com/p/DfYy0M3qZ4E/">elizavetachaika</a></li>
+<li><strong>Songmont</strong> — китайские кожаные сумки, по блогеру Бернар Арно купил сразу две · 817–821 Huaihai Middle Rd, у Maoming South Rd <code>квартал HAUS NOWHERE и Pane</code> — <a href="https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai">SmartShanghai</a>, <a href="https://www.instagram.com/p/DecMWSYS34_/">inst</a>, <a href="https://www.instagram.com/p/DfYy0M3qZ4E/">elizavetachaika</a></li>
+<li><strong>ICICLE</strong> (之禾) — одежда из натуральных тканей, средне-премиум. <strong>ICCF Garden Store</strong>: две виллы 1920-х в саду, ICICLE и CARVEN, ресторан SILEX, галерея, книжный, кафе · 2 Hengshan Rd, Сюйхуэй <code>衡山路2号</code> · 10:00–21:00; ещё Super Brand Mall, 3 этаж, и Shimao на Нанкинской — <a href="https://www.instagram.com/p/DfZb3CzOha5/">alena_muteva</a>, <a href="https://eu.icicle.com/en/storelocator/iccf-garden">ICICLE</a></li>
+<li><strong>to summer</strong> (观夏) — ароматы: духи, свечи, мыло, кремы; «Три чая» — парфюм, не чай. Крем от 120 ¥, парфюм 498–998 ¥, вся коллекция на 1 этаже · 111 Hunan Rd, у Wukang Rd — <a href="https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-">alexey_golikov</a>, <a href="https://www.smartshanghai.com/articles/shopping/the-address-please-9-instagram-famous-shops-in-shanghai">SmartShanghai</a></li>
+<li><strong>Danxie</strong> (淡写) — милые сувениры: 365 цветов, по одному на день года — вещи со «своим» цветком и бесплатной гравировкой; магниты, блокноты, аксессуары, косметика · 814 Lane 1–7 / 816 Lane 1–58 Huaihai Middle Rd, у Guotai Apartment; 244 Anfu Rd · 9:00–22:00 — <a href="https://www.instagram.com/p/DftnWZhzgrS/">lolapi.me</a></li>
+<li><strong>Big Gallery</strong> — игрушки и сувениры про искусство: blind box <strong>«Великие художники»</strong> и Museum Bandits, Фрида Кало, мягкие игрушки, магниты; ~29–299 ¥ · 595 Huaihai Middle Rd <code>淮海中路595号</code> · метро Huaihai Middle Rd (13), выход 1, или Jiaotong University (11), выходы 6/7 — <a href="https://www.instagram.com/p/DgWmsrMhxus/">my_shanghaidiary</a></li>
+<li><strong>Шоколадная фабрика-магазин с домом Укан</strong> из шоколада: варят на глазах, плитки, шоколадное пиво · 328 Wulumuqi Middle Rd <code>上海市静安区乌鲁木齐中路328号</code> — <a href="https://www.instagram.com/p/Dcp5wlUM0pT/">alena_muteva</a></li>
+<li><strong>Uniqlo</strong> — <strong>новый флагман</strong>, 1–3 этажи Huaihai 755 <code>переехал, старые гиды ведут не туда</code> · для такси: <code>上海市黄浦区淮海中路755号 淮海755 1-3层</code> — <a href="https://www.instagram.com/p/Dfj8hxujkpa/">mariakadyrova_shanghai</a>, <a href="https://www.instagram.com/p/DfjTUg_hhHF/">kwustories</a></li>
+<li><strong>STAPLE</strong> — нью-йоркский стритвир с <strong>голубем</strong>, первый магазин вне Нью-Йорка, с 30.10.2025 · 538 Huaihai Middle Rd <code>淮海中路538号</code> — <a href="https://www.instagram.com/p/DeT6ZdajPAK/">leva_cheng</a>, <a href="https://www.smartshanghai.com/venue/34426/staple_huaihai_zhong_lu">SmartShanghai</a></li>
+<li><strong>Masonprince</strong> — стритвир, «огненный» и «ледяной» этажи · 528 Huaihai Middle Rd ⚠️ <code>данные 06.2024</code> — <a href="https://en.sww.sh.gov.cn/2024-06/06/c_426820.htm">sww.sh.gov.cn</a></li>
+<li><strong>Ader Error</strong> — корейский бренд, первый флагман в Китае Ader Error Shanghai Space с огромным <strong>далматинцем</strong> у входа — фототочка; второй магазин в IFC ⚠️ <code>адрес флагмана — Amap «Adererror Shanghai Space»</code> — dokolina, <a href="https://www.citynewsservice.cn/articles/cns/lifestyle/first-in-china/rkl5w03n">City News Service</a>, <a href="https://jingdaily.com/intels/2026-06/01/ader-error-opens-2nd-shanghai-store-at-ifc">Jing Daily</a></li>
+<li><strong>Lost in Echo</strong> — шанхайский бренд: обувь, сумки, одежда · Anfu Rd ⚠️ <code>номер дома — Amap</code> — <a href="https://en.jiemian.com/article/13998876.html">Jiemian</a></li>
+<li><strong>ROSY DOEDIAN DRIP</strong> — одежда бренда актрисы Чжао Лусы: женский повседневный ретро, принты и вышивка с таксами, сумки, аксессуары, мерч. Внутри — две <strong>гигантские таксы</strong> в серебристых очках на диване, уши и хвосты двигаются <code>фото с малышом</code> · флагман открылся 29.09.2026 · 188 Anfu Rd <code>上海市徐汇区安福路188号</code> — <a href="https://www.instagram.com/p/DguoOacJihA/">china_guide</a>, <a href="https://finance.eastmoney.com/a/202612063948485885.html">Eastmoney</a> ✅<ul>
+<li>Главный магазин бренда <strong>ROSYDOEDIAN</strong> (товары для дома, игрушки, мерч с таксами Doe и Дянь) — 758 Julu Rd <code>巨鹿路758号</code>, открытие в декабре 2026 ⚠️ <code>проверить, открылся ли</code> — <a href="https://m.winshang.com/news742310.html">Winshang</a></li>
+</ul>
+</li>
+<li><strong>Niko and...</strong> — японский лайфстайл, три этажа · Huaihai Rd</li>
+<li><strong>All your colors</strong> · Xiangyang South Rd 259 — <a href="https://www.instagram.com/p/Dcgg2JpM2Kp/">alena_muteva</a></li>
+<li>Сапоги, очки, рюкзаки · Wulumuqi Middle Rd 336</li>
+<li><strong>Tamburins</strong> — парфюмерия, в HAUS NOWHERE</li>
+<li><strong>Drunk Rabbit</strong> ⚠️ <code>название из видео dokolina, не нашлось — Amap и Xiaohongshu</code></li>
+<li><strong>Urban Revivo</strong> (UR) — китайский масс-маркет уровня Zara, «главная любовь» автора pospelife; флагман «Urban Theatre» бюро Jakob + MacFarlane · 688 Huaihai Middle Rd, 1 этаж <code>淮海中路688号华狮688广场1层</code> · 10:00–22:00 ⚠️ <code>SmartShanghai давно не обновлял</code> — <a href="https://www.smartshanghai.com/venue/19881/urban_revivo_joffre_688">SmartShanghai</a>, <a href="https://www.archdaily.com/974595/urban-revivo-store-jakob-plus-macfarlane-architects">ArchDaily</a>, <a href="https://www.instagram.com/p/DfUKxQXoI-Z/">pospelife</a></li>
+<li><strong>ONE MOMENT</strong> (OM) — «складской» магазин молодёжной женской одежды в духе Brandy Melville: огромные залы, вещи по цветам, новинки каждую неделю; платья и верхняя одежда ~400–800 ¥ (~55–110 €); шанхайский, с 2023: ретро, банты, кружево, оборки · флагман 1 200 м², 3 этажа, Parkson, 918 Huaihai Middle Rd <code>淮海中路918号 淮海百盛</code>; ещё Gate M, West Bund Dream Center — <a href="https://m.winshang.com/news738801.html">Winshang</a>, <a href="https://m.winshang.com/news735285.html">Winshang</a>, <a href="https://www.instagram.com/p/DfUKxQXoI-Z/">pospelife</a></li>
+<li><strong>Basement FG</strong> (BF) — «складской» магазин молодёжной женской одежды в духе Brandy Melville: огромные залы, вещи по цветам, новинки каждую неделю; стритвир и база ~60–300 ¥ (~8–40 €); пекинский, американский стритвир и oversize, размеры свободнее Brandy Melville; особняк 1932 года, связанный с Ду Юэшэном · 82 Xinle Rd, у Xiangyang North Rd <code>新乐路82号</code> · пн–пт 11:00–21:30, сб–вс 11:00–22:00 ⚠️ <code>данные 2024</code> — <a href="https://www.smartshanghai.com/venue/32387/basement_fg">SmartShanghai</a>, <a href="https://m.thepaper.cn/newsDetail_forward_33408414">The Paper</a>, <a href="https://www.instagram.com/p/DfUKxQXoI-Z/">pospelife</a></li>
+<li><strong>Old Order</strong> — модные кроссовки с 2019, много моделей, хит SKATER-001 · TX Huaihai, 523 Huaihai Middle Rd <code>淮海中路523号</code> ⚠️ <code>магазин в ТЦ — Amap</code> — <a href="https://m.winshang.com/news737985.html">Winshang</a>, <a href="https://www.instagram.com/p/Df7qoTnKNOa/">elizavetachaika</a>, <a href="https://www.instagram.com/p/DY5ATy5tCxL/">minaeva.anna</a>, <a href="https://old-order.com/pages/about-us">old-order.com</a></li>
+</ul>
+<p><strong>Синьтяньди и Тяньцзыфан</strong></p>
+<ul>
+<li><strong>Gentle Monster</strong> — очки · Xintiandi и HAUS NOWHERE</li>
+<li><strong>Blan Bunny</strong> — чай и сухофрукты, магазин «Алиса в Стране чудес» с зайцами: чай в жестяных банках ~50–100 ¥, сервизы, дегустация, сувениры, магниты · Тяньцзыфан, 3–6 Lane 210 Taikang Rd <code>泰康路210弄3-6号</code>; ещё Panlong Tiandi и ТЦ EKA, 535 Jinqiao Rd <code>район Green Court</code> — <a href="https://www.instagram.com/p/DfzNULTP09e/">mishlentoday</a>, <a href="https://english.shanghai.gov.cn/en-SpecialtyShoppingAreas/20250806/744a5d61cd9644279abbac8f34678416.html">english.shanghai.gov.cn</a>, <a href="https://www.smartshanghai.com/listings/tea">SmartShanghai</a></li>
+</ul>
+<p><strong>Бунд и Нанкинская улица</strong></p>
+<ul>
+<li><strong>Shanghai First Food Store</strong> (上海市第一食品商店) — гастроном с 1954 года, на 1 этаже бренды-долгожители: <strong>печенье-бабочка</strong> как в Park Hotel, но без многочасовой очереди, 15–60 ¥ за коробку; рулетики Ms. Juan хранятся 3 дня · 720 East Nanjing Rd <code>南京东路720号</code> <code>очереди перед Китайским Новым годом, в наши даты — нет</code> — <a href="https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-">alexey_golikov</a>, <a href="https://m.jiemian.com/article/14009893.html">Цземянь</a> ✅</li>
+<li><strong>Сюэхуасу</strong> (雪花酥, snowflake crisp) — <strong>мягкая молочная нуга с печеньем</strong>, орехами, сухофруктами, на развес, вкусы от клубники до матчи. Норма 40–60 ¥ за 500 г (на фото 草莓芒果雪花酥 — 41,8 ¥), 80–100 ¥ — дорого. Выгоднее в First Food и в Юйюане <code>одним нравится, другим нет</code> — <a href="https://www.threads.com/@_sweetyyy__/post/Df3zp8KjlRC">_sweetyyy__</a></li>
+</ul>
+<p><img alt="" loading="lazy" src="img/xuehuasu.jpg" width="250" /></p>
+<ul>
+<li><strong>White Rabbit</strong> — конфеты «Белый кролик», мороженое за 8 ¥, банки-телебашни, коробка с 12 вкусами, 20–100 ¥ · флагман East Nanjing Rd 409 <code>南京东路409号</code>, ещё First Food <code>большое ассорти многим «не зашло» — начать с маленькой пачки; другие везут по 4</code> — <a href="https://www.threads.com/@_sweetyyy__/post/Df3zp8KjlRC">_sweetyyy__</a>, <a href="https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-">alexey_golikov</a></li>
+<li><strong>Shen Dacheng</strong> (沈大成) — рисовые сладости с 1875 года. Коробка «万事大吉»: 4 вида пирожных (бобовая паста, матча, манго, финик), 30–60 ¥, плотные — едут в чемодане. Зелёные шарики (青团) живут 2 дня — съесть на месте · 636 East Nanjing Rd <code>南京东路636号</code>, 7:00–21:30 <code>часы — старые данные SmartShanghai</code> — <a href="https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-">alexey_golikov</a>, <a href="https://www.smartshanghai.com/venue/14217/shen_dacheng_nanjing_dong_lu">SmartShanghai</a> ✅</li>
+<li><strong>M&amp;M's World</strong> — два этажа, стена из 169 трубок, 40–150 ¥; персональные M&amp;M's с фото или надписью — платно, хороший сувенир · 829 East Nanjing Rd, Shimao G09 — <a href="https://www.instagram.com/p/DdOkz6-yaMt/">patipaco</a></li>
+<li><strong>LEGO Store People's Square</strong> — флагман: модели из миллионов деталей, Восточная жемчужина, панорама Шанхая <code>ребёнку посмотреть</code> · Shimao Festival City, 1 этаж, 829 East Nanjing Rd <code>南京东路829号</code> ⚠️ <code>сверить в Amap</code> — <a href="https://www.instagram.com/p/DeT6ZdajPAK/">leva_cheng</a>, <a href="https://www.lego.com/aboutus/news/2019/october/lego-store-peoples-square">LEGO</a>, <a href="https://www.smartshanghai.com/venue/16997/lego_flagship_shanghai_shimao_festival_city">SmartShanghai</a></li>
+<li><strong>Green Train</strong> (绿皮火车茶礼) — чай в жестянке-вагоне, от 50 ¥, лёгкий, не бьётся · Hongyi Plaza, 299 East Nanjing Rd <code>南京东路299号 宏伊国际广场</code>; ещё Shimao Plaza 2F и Юйюань ⚠️ <code>какой открыт — Amap</code> — <a href="https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-">alexey_golikov</a>, <a href="https://gs.ctrip.com/html5/you/travels/2/4159498.html">Ctrip</a></li>
+<li><strong>Shanghai Story</strong> (上海故事) — шёлковые платки 100–1 000 ¥: спрашивать тутовый шёлк 桑蚕丝, читать этикетку до оплаты; ещё рынок Silk King · Nanjing Rd ⚠️ <code>номер дома — Amap</code> — <a href="https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-">alexey_golikov</a></li>
+<li><strong>Pop Mart</strong> — игрушки и blind box, два флагмана: HY Plaza, 288 East Nanjing Rd · Shimao Festival City, 829 East Nanjing Rd — <a href="https://english.shanghai.gov.cn/en-TrendyStores/20251205/c6eb98d2b2224f2dbd4d009ac0a5d040.html">правительство Шанхая</a></li>
+<li><strong>Hirono</strong> (小野) — первый в мире магазин персонажа Pop Mart, «аптека для настроения»: фигурки, blind box, одежда, украшения, пледы, кофе, выставка · ТЦ 中环广场 (Shanghai Central Plaza), Huaihai Middle Rd ⚠️ <code>этаж — Amap «Hirono小野 中环广场»</code> — <a href="https://www.instagram.com/p/DfwcxeigFT7/">nanakang___</a>, <a href="https://m.jiemian.com/article/12383575.html">Цземянь</a></li>
+<li><strong>Huawei</strong> — глобальный флагман в историческом здании Hardoon, East Nanjing Rd — <a href="https://www.citynewsservice.cn/articles/xm5gb0rk">City News Service</a></li>
+<li><strong>Anta</strong> (安踏) — крупнейший китайский спортбренд, кроссовки · флагман на пешеходной East Nanjing Rd ⚠️ <code>номер дома — Amap</code>; ANTAZERO на Wukang Rd, Anta Guanjun в IAPM — <a href="https://www.instagram.com/p/Df7qoTnKNOa/">elizavetachaika</a>, <a href="https://frameweb.com/project/anta-flagship-store-shanghai">Frame</a>, <a href="https://wwwen.ipe.org.cn/GreenSupplyChain/BrandStoryDetail.aspx?id=104">IPE</a>, <a href="https://www.prc-magazine.com/gensler-partners-with-anta-official-sportwear-partner-of-the-beijing-winter-olympics/">PRC</a></li>
+<li><strong>W.Management</strong> (WM) — «складской» магазин молодёжной женской одежды в духе Brandy Melville: огромные залы, вещи по цветам, новинки каждую неделю; Y2K, американское ретро; ~60–300 ¥ (~8–40 €); из Нинбо/Ханчжоу, с 2023, «сладко-дерзкий» стиль, размеры S, M, L и свободный F · Нанкинская ⚠️ <code>адрес — Amap</code> — <a href="https://eu.36kr.com/zh/p/3854347434398980">36Kr</a>, <a href="https://m.thepaper.cn/newsDetail_forward_33408414">The Paper</a>, <a href="https://www.instagram.com/p/DfUKxQXoI-Z/">pospelife</a></li>
+</ul>
+<p><strong>Народная площадь</strong></p>
+<ul>
+<li><strong>Печенье-бабочка</strong> (蝴蝶酥) Park Hotel (国际饭店), с 1930-х: пачка из 5 штук ~32 ¥, до 6 пачек в руки, хранится ~10 дней. Очередь от часа и больше — с ребёнком лучше в First Food (Нанкинская, выше) · пекарня 帆声饼屋, 28 Huanghe Rd <code>黄河路28号</code>, угол West Nanjing Rd — <a href="https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-">alexey_golikov</a>, <a href="https://news.ifeng.com/c/8wU8oPZMuYL">ifeng</a> ✅</li>
+<li><strong>Магазин Шанхайского музея</strong> — деревянные телебашни-конструкторы, латунные пластины с городом, блокноты, открытки, 20–200 ¥ · <strong>в Museum East:</strong> 1 этаж, восточный холл у главного входа, с кафе — <a href="https://www.hisheji.com/?p=195813">hisheji</a> · ещё магазин в старом здании, 201 People's Ave <code>人民大道201号</code> — туда не идём — <a href="https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-">alexey_golikov</a></li>
+<li><strong>Donguri Republic</strong> (橡子共和国) — магазин студии Ghibli · Raffles City, B1, 268 Xizang Middle Rd <code>西藏中路268号来福士广场B1</code> · 10:00–22:00 ⚠️ <code>данные 2020</code>; ещё Metro City, 1 этаж (Сюйцзяхуэй) — <a href="https://www.smartshanghai.com/venue/15562/donguri_republic_xizang_nan_lu">SmartShanghai</a>, <a href="https://english.shanghai.gov.cn/en-TrendyStores/20250508/7184255d94d0477cbe756edd4516ff75.html">правительство Шанхая</a></li>
+<li><strong>Twinkle Color</strong> — мультибренд китайской косметики, мини-версии люкса дешевле бутиков · Raffles City — <a href="https://www.drrachelho.com/blog/best-shanghai-china-beauty-stores/">Dr Rachel Ho</a></li>
+</ul>
+<p><strong>Юйюань</strong></p>
+<ul>
+<li><strong>Грушевые леденцы</strong> (梨膏糖) — травяные леденцы Старого города с XIX века, 4 жестяные банки в наборе, 20–30 ¥ за банку, хранятся месяцами · 41 Wenchang Rd <code>文昌路41号</code>, у сада ⚠️ <code>адрес из поста</code> — <a href="https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-">alexey_golikov</a>, <a href="https://m.huanqiu.com/article/9CaKrnK1QkN">Синьминь</a></li>
+<li><strong>Виниловый кофе</strong> — дрип-кофе в упаковке-пластинке, набор с кружкой и книжкой о кофе Шанхая, 60–150 ¥; бренд 遇见风之阁, его «一本上海» — в шорт-листе «Шанхайский подарок 2026» · 33 Jiuxiaochang Rd <code>旧校场路33号</code>, рынок на Fangbang Middle Rd — <a href="https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-">alexey_golikov</a>, <a href="https://www.shobserver.cn/sgh/detail?id=4088310">Shanghai Observer</a> ✅</li>
+</ul>
+<p><strong>Луцзяцзуй</strong></p>
+<ul>
+<li><strong>MINISO Pink</strong> — флагман с огромным медведем · Super Brand Mall, 3 этаж</li>
+</ul>
+<p><strong>Цзинъань</strong></p>
+<ul>
+<li><strong>Улица Юнъюань</strong> (永源路, Yongyuan Rd) — 500 м между West Nanjing Rd и Yuyuan Rd, 5 мин от метро Jing'an Temple: первые магазины и флагманы местных брендов, поп-апы, газон посередине; по блогеру — лучше сюда, чем на Zara и аутлеты ✅<ul>
+<li><strong>Pane</strong> — первый флагман · 22 Yongyuan Rd</li>
+<li><strong>Conceive by Cotemp</strong> — первый офлайн-флагман Cotemp, вещи в основном 1 000–2 000 ¥ (135–270 €)</li>
+<li>Ещё Onitsuka Tiger, Team China, теннисный HEAD ⚠️ <code>HEAD — по кадрам видео</code></li>
+<li><code>в комментариях: в Pane очередь ~30 мин в выходные после обеда и в праздники; одежда на любителя, футболки «по 8 тыс. ₽»</code></li>
+<li><a href="https://www.instagram.com/p/DeMk4VdPRDV/">meewmoore</a>, <a href="https://english.shanghai.gov.cn/en-FirstStores/20260128/7272bffab0814ae6adf3cb19cf4f578a.html">правительство Шанхая</a>, <a href="https://www.citynewsservice.cn/service/dk4xernz">City News Service</a>, <a href="https://monocle.com/fashion/where-to-shop-in-shanghai-15-retailers-for-fashion-furniture-and-more/">Monocle</a></li>
+</ul>
+</li>
+<li><strong>NikeSKIMS</strong> — первый в Китае магазин женской спортивной линии Nike и SKIMS, временный, до 02.2027: одежда, обувь, аксессуары, подгонка по фигуре; леггинсы 799 ¥ (~108 €), топ 499 ¥ (~67 €) · HKRI Taikoo Hui, N130+N134, 366 Shimen 1st Rd <code>静安区石门一路366号</code> — <a href="https://www.instagram.com/p/DghU1sENQjV/">dariaaa.sel</a>, <a href="https://cn.chinadaily.com.cn/a/202609/16/WS6aaa13ffe4b09a165c78a63f.html">China Daily</a>, <a href="https://m.jiemian.com/article/15161279.html">Цземянь</a> ✅</li>
+<li><strong>PUMA Motorsport Concept Store</strong> — первый в мире: Ferrari, McLaren, Aston Martin, BMW M, Porsche, симуляторы F1, экипировка Хэмилтона и Леклера, кроссовки с автографом Шумахера; открыт 28.11.2026 · 197 Maoming North Rd, квартал шикумэнь <code>上海市静安区茂名北路197号</code> — <a href="https://www.instagram.com/p/DgaXIddN8kd/">adilgazy_</a>, <a href="https://fashionunited.com/news/retail/puma-expands-motorsport-presence-with-permanent-shanghai-flagship/2026120176021">FashionUnited</a> ✅</li>
+<li><strong>Shushu/Tong</strong> — китайский дизайнер: женственная одежда с рюшами и огромными бантами, носят Оливия Родриго и Сабрина Карпентер · флагман: 2 этаж, JC Plaza, 1225 West Nanjing Rd; ещё Labelhood, 796 Julu Rd — <a href="https://www.instagram.com/p/DehRQ_iqwnX/">elizavetachaika</a>, <a href="https://www.fzine.com/fashion/shanghai-clothes-shopping">FZINE</a>, <a href="https://monocle.com/fashion/where-to-shop-in-shanghai-15-retailers-for-fashion-furniture-and-more/">Monocle</a></li>
+<li><strong>Onitsuka Tiger</strong> — улица Юнъюань (永源路)</li>
+</ul>
+<p><strong>Север: Путо</strong></p>
+<ul>
+<li><strong>BENLAI</strong> (本来) <code>аналог Uniqlo</code> — базовая одежда из технологичных тканей: дышит, быстро сохнет, не промокает, не мнётся; есть детская линия · ТЦ 1000 Trees (天安千树), уровень L, 600 Moganshan Rd ⚠️ <code>магазинов несколько — ближайший в Amap</code> — <a href="https://www.instagram.com/p/DdEaRJZtobO/">elenaotuk_</a>, <a href="https://m.winshang.com/news734056.html">Winshang</a></li>
+</ul>
+<p><strong>Запад</strong></p>
+<ul>
+<li><strong>Тяньшаньский чайный рынок</strong> — тысячи сортов чая и посуда</li>
+<li><strong>G3studio</strong> (快乐冠军大头贴) — плёночные камеры на сувенир 148, 168 и 188 ¥, необычные сувениры, фотобудка, кофе с вашим фото · 1361 Yuyuan Rd, Чаннин <code>愚园路1361号</code> · метро Zhongshan Park, выход 8, ~330 м — <a href="https://www.instagram.com/p/DbsvK0CSvvq/">il520li</a></li>
+</ul>
+<p><strong>Пудун, далеко: Гаоцяо</strong></p>
+<ul>
+<li><strong>Лепёшки Gaoqiao</strong> (高桥松饼) — слоёные, с бобовой пастой, рецепт 1920-х, 8–38 ¥, очень хрупкие — только в ручную кладь · старая улица Гаоцяо (浦东新区高桥老街), магазины 王泰和 и 正兴 ⚠️ <code>далеко — поискать в First Food</code> — <a href="https://www.threads.com/@alexey_golikov/post/Df7ieJwDdd-">alexey_golikov</a></li>
+</ul>
+<p><strong>Китайские бренды в ТЦ</strong> — <a href="https://www.threads.com/@kulbaeva_/post/Df2PyZAlFDS">kulbaeva_</a></p>
+<ul>
+<li><strong>Bosideng</strong> (波司登) — пуховики и куртки, хвалят; флагман на East Nanjing Rd открыт после ремонта 25.10.2025 ⚠️ <code>номер дома — Amap</code> — <a href="https://www.bosideng.com/en/news/detail/122.html">Bosideng</a>. Ещё советуют пуховики <strong>Snow Flying</strong> (雪中飞) и <strong>YAYA</strong> (鸭鸭) ⚠️</li>
+<li><strong>MO&amp;Co.</strong> — как Massimo Dutti · <strong>JNBY</strong> (江南布衣) — необычные вещи, детская линия <strong>jnby by JNBY</strong> — <a href="https://jingdaily.com/luxury-childrens-brands-chinese-mothers/">Jing Daily</a> · <strong>361°</strong> — спорт</li>
+<li><strong>SANFU</strong> (三福) — бижутерия и серебро; сеть модных мелочей для молодёжи: одежда, косметика, аксессуары, игрушки — <a href="https://brandwiki.lazada.sg/sanfu/">Lazada Brandwiki</a></li>
+<li><strong>Neva Hu</strong> — молодёжная одежда ⚠️ · <strong>Amansa</strong> — масс-маркет, дороговато, но хорошо ⚠️ <code>оба в поиске не нашлись — Amap</code></li>
+<li>Urban Revivo, ICICLE, Qingzhi — выше</li>
+</ul>
+<h2 id="открытки-домой">Открытки домой</h2>
+<ul>
+<li>Открытка и марка <strong>5–6 ¥</strong> <code>в комментариях — клеят на 6 ¥, уточнить</code> в любом <strong>China Post</strong> (中国邮政), часто это сувенирная лавка с вывеской</li>
+<li>Индекс точно, адрес <strong>по-английски</strong>, в любой <strong>зелёный</strong> ящик China Post</li>
+<li>В Москву и Петербург от 3 недель, в регионы 3–4 месяца</li>
+<li>Красивые открытки — главпочтамт на Сучжоу, там же Музей почты → <a href="#прогулочные-маршруты">Прогулочные маршруты</a></li>
+<li><a href="https://www.threads.com/@dafna_ger/post/DgDO3zfkZVO">dafna_ger</a> и комментарии</li>
+</ul>
+<h2 id="клиники">Клиники</h2>
+<ul>
+<li><strong>Shanghai United Family Hospital</strong> — 1139 Xianxia Rd <code>24/7, педиатрия, английский</code></li>
+<li><strong>ParkwayHealth</strong> — 1376 West Nanjing Rd</li>
+</ul>
+  </main>
+</div>
+<button class="to-top" aria-label="Наверх" onclick="window.scrollTo({top: 0})">↑</button>
+<div class="toast" role="status"></div>
+<script>
+(function () {
+  var main = document.querySelector("main");
+
+  // Подпись под заголовком на сайте
+  var meta = document.createElement("p");
+  meta.className = "meta screen-only";
+  meta.textContent = "Собрано 19.12.2026 из REPORT.md";
+  var h1 = main.querySelector("h1");
+  if (h1) h1.after(meta);
+
+  // Внешние ссылки — в новой вкладке
+  main.querySelectorAll('a[href^="http"]').forEach(function (a) {
+    a.target = "_blank"; a.rel = "noopener";
+  });
+
+  // Широкие таблицы прокручиваются внутри блока
+  main.querySelectorAll("table").forEach(function (t) {
+    var w = document.createElement("div"); w.className = "table-wrap";
+    t.parentNode.insertBefore(w, t); w.appendChild(t);
+  });
+
+  // Нажатие на иероглифы копирует их, как плагин hanzi-copy в Obsidian
+  var cjk = /[㐀-鿿豈-﫿](?:[㐀-鿿豈-﫿　-〿＀-￯0-9A-Za-z\-–·]*[㐀-鿿豈-﫿　-〿＀-￯])?/g;
+  var walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT, {
+    acceptNode: function (n) {
+      return n.parentNode.closest("a, script, style") || !/[㐀-鿿]/.test(n.nodeValue)
+        ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+    }
+  });
+  var nodes = [];
+  while (walker.nextNode()) nodes.push(walker.currentNode);
+  nodes.forEach(function (node) {
+    var text = node.nodeValue, frag = document.createDocumentFragment(), last = 0, m;
+    cjk.lastIndex = 0;
+    while ((m = cjk.exec(text))) {
+      if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+      var s = document.createElement("span"); s.className = "hz"; s.textContent = m[0];
+      frag.appendChild(s); last = m.index + m[0].length;
+    }
+    if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+    node.parentNode.replaceChild(frag, node);
+  });
+  var toast = document.querySelector(".toast"), timer;
+  function notify(msg) {
+    toast.textContent = msg; toast.classList.add("show");
+    clearTimeout(timer); timer = setTimeout(function () { toast.classList.remove("show"); }, 1400);
+  }
+  main.addEventListener("click", function (e) {
+    var el = e.target.closest(".hz");
+    if (!el || !navigator.clipboard) return;
+    navigator.clipboard.writeText(el.textContent).then(function () { notify("Скопировано: " + el.textContent); });
+  });
+
+  // Оглавление: закрыть на телефоне после перехода, подсветить текущий раздел
+  var nav = document.querySelector("nav.toc");
+  nav.addEventListener("click", function (e) { if (e.target.closest("a")) document.body.classList.remove("nav-open"); });
+  var links = {};
+  nav.querySelectorAll("a").forEach(function (a) { links[decodeURIComponent(a.hash.slice(1))] = a; });
+  var current;
+  var spy = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (!en.isIntersecting || !links[en.target.id]) return;
+      if (current) current.classList.remove("active");
+      current = links[en.target.id]; current.classList.add("active");
+      var r = current.getBoundingClientRect(), nr = nav.getBoundingClientRect();
+      if (r.top < nr.top || r.bottom > nr.bottom) current.scrollIntoView({ block: "center" });
+    });
+  }, { rootMargin: "-60px 0px -75% 0px" });
+  main.querySelectorAll("h1[id], h2[id]").forEach(function (h) { spy.observe(h); });
+
+  var top = document.querySelector(".to-top");
+  window.addEventListener("scroll", function () { top.classList.toggle("show", window.scrollY > 800); }, { passive: true });
+})();
+</script>
+</body>
+</html>
